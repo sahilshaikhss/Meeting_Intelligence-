@@ -1,6 +1,6 @@
 import "dotenv/config";
 import crypto from "node:crypto";
-import { openAsBlob } from "node:fs";
+import { existsSync, openAsBlob } from "node:fs";
 import { mkdir, unlink } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -10,21 +10,25 @@ import multer from "multer";
 
 const sourceDir = dirname(fileURLToPath(import.meta.url));
 const projectRoot = resolve(sourceDir, "../../..");
-process.loadEnvFile?.(join(projectRoot, ".env"));
+if (existsSync(join(projectRoot, ".env"))) process.loadEnvFile?.(join(projectRoot, ".env"));
+const production = process.env.NODE_ENV === "production";
+const demoMode = process.env.MEETING_DEMO_MODE === "1";
+if (production && !process.env.SESSION_SECRET) throw new Error("Set SESSION_SECRET before starting the production API.");
 const app = express();
 const PORT = Number(process.env.API_PORT || 4000);
 const WORKER_URL = process.env.WORKER_URL || "http://127.0.0.1:8000";
 const departments = new Set(["GenAI", "MLOps", "Solutions", "Product"]);
-const uploadDir = join(projectRoot, "data", ".uploads");
+const uploadDir = process.env.MEETING_UPLOAD_DIR || join(projectRoot, "data", ".uploads");
 await mkdir(uploadDir, { recursive: true });
 
 app.use(express.json({ limit: "2mb" }));
+if (production) app.set("trust proxy", 1);
 app.use(session({
   name: "meeting-intelligence.sid",
   secret: process.env.SESSION_SECRET || crypto.randomBytes(32).toString("hex"),
   resave: false,
   saveUninitialized: false,
-  cookie: { httpOnly: true, sameSite: "lax", secure: false, maxAge: 8 * 60 * 60 * 1000 }
+  cookie: { httpOnly: true, sameSite: "lax", secure: production, maxAge: 8 * 60 * 60 * 1000 }
 }));
 
 const upload = multer({
@@ -91,21 +95,29 @@ async function forwardUpload(req, endpoint, fields) {
     error.status = 400;
     throw error;
   }
-  const form = new FormData();
-  const blob = await openAsBlob(req.file.path, { type: req.file.mimetype || "application/octet-stream" });
-  form.append("file", blob, req.file.originalname);
-  for (const [key, value] of Object.entries(fields)) form.append(key, String(value));
   try {
+    const form = new FormData();
+    const blob = await openAsBlob(req.file.path, { type: req.file.mimetype || "application/octet-stream" });
+    form.append("file", blob, req.file.originalname);
+    for (const [key, value] of Object.entries(fields)) form.append(key, String(value));
     return await workerRequest(endpoint, { method: "POST", body: form });
   } finally {
     await unlink(req.file.path).catch(() => {});
   }
 }
 
+app.get("/api/ready", asyncRoute(async (_req, res) => {
+  await workerRequest("/health", { signal: AbortSignal.timeout(4000) });
+  res.json({ status: "ready" });
+}));
+
 app.get("/api/health", (_req, res) => res.json({ status: "ok", service: "api" }));
+app.get("/api/config", (_req, res) => res.json({ demo: demoMode }));
 
 app.post("/api/auth/login", (req, res) => {
-  const { role, department, password, name } = req.body || {};
+  const { role, password, name } = req.body || {};
+  const department = demoMode ? "Solutions" : req.body?.department;
+  if (demoMode && role !== "employee") return sendError(res, 403, "Host access is unavailable in the demo.");
   if (!["host", "employee"].includes(role) || !departments.has(department)) {
     return sendError(res, 400, "Choose a valid role and department.");
   }
@@ -247,11 +259,17 @@ app.get("/api/chat/filters", requireRole(["employee", "host"]), asyncRoute(async
   res.json(await workerRequest("/chat/filters?department=" + encodeURIComponent(user.department)));
 }));
 app.get("/api/chat/sessions", requireRole(["employee", "host"]), asyncRoute(async (req, res) => {
+  if (demoMode) return res.json(req.session.demoChats || []);
   const user = req.user;
   res.json(await workerRequest("/chat/sessions?department=" + encodeURIComponent(user.department)));
 }));
 
 app.post("/api/chat/sessions", requireRole(["employee", "host"]), asyncRoute(async (req, res) => {
+  if (demoMode) {
+    const session = { session_id: crypto.randomUUID(), title: "New conversation", updated_at: Date.now(), is_pinned: 0, turns: [] };
+    req.session.demoChats = [...(req.session.demoChats || []), session];
+    return res.json({ session_id: session.session_id });
+  }
   const user = req.user;
   res.json(await workerRequest("/chat/sessions", {
     method: "POST",
@@ -261,17 +279,43 @@ app.post("/api/chat/sessions", requireRole(["employee", "host"]), asyncRoute(asy
 }));
 
 app.patch("/api/chat/sessions/:sessionId", requireRole(["employee", "host"]), asyncRoute(async (req, res) => {
+  if (demoMode) {
+    const chats = req.session.demoChats || [];
+    const chat = chats.find(item => item.session_id === req.params.sessionId);
+    if (!chat) return sendError(res, 404, "Chat session not found.");
+    if (req.body.action === "delete") req.session.demoChats = chats.filter(item => item !== chat);
+    else if (req.body.action === "pin") chat.is_pinned = chat.is_pinned ? 0 : 1;
+    else if (req.body.action === "rename") chat.title = String(req.body.title || "").trim().slice(0, 100) || chat.title;
+    else return sendError(res, 400, "Unknown chat session action.");
+    return res.json({ ok: true });
+  }
   const user = req.user;
   const path = "/chat/sessions/" + encodeURIComponent(req.params.sessionId) + "?department=" + encodeURIComponent(user.department);
   res.json(await workerRequest(path, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...req.body, department: user.department }) }));
 }));
 app.get("/api/chat/sessions/:sessionId", requireRole(["employee", "host"]), asyncRoute(async (req, res) => {
+  if (demoMode) {
+    const chat = (req.session.demoChats || []).find(item => item.session_id === req.params.sessionId);
+    return chat ? res.json({ session_id: chat.session_id, turns: chat.turns }) : sendError(res, 404, "Chat session not found.");
+  }
   const user = req.user;
   const path = "/chat/sessions/" + encodeURIComponent(req.params.sessionId) + "?department=" + encodeURIComponent(user.department);
   res.json(await workerRequest(path));
 }));
 
 app.post("/api/chat/sessions/:sessionId/turns", requireRole(["employee", "host"]), asyncRoute(async (req, res) => {
+  if (demoMode) {
+    const chat = (req.session.demoChats || []).find(item => item.session_id === req.params.sessionId);
+    if (!chat) return sendError(res, 404, "Chat session not found.");
+    const result = await workerRequest("/chat/demo/turns?department=Solutions", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ ...req.body, user_name: req.user.name })
+    });
+    chat.turns.push({ id: crypto.randomUUID(), query: req.body.query, answer: result.answer, chunks: result.sources, elapsed: result.elapsed });
+    chat.title = chat.title === "New conversation" ? String(req.body.query).slice(0, 80) : chat.title;
+    chat.updated_at = Date.now();
+    return res.json(result);
+  }
   const user = req.user;
   const path = "/chat/sessions/" + encodeURIComponent(req.params.sessionId) + "/turns?department=" + encodeURIComponent(user.department);
   res.json(await workerRequest(path, {
@@ -287,7 +331,12 @@ app.use((error, _req, res, _next) => {
   res.status(status).json({ error: error.code === "LIMIT_FILE_SIZE" ? "File is larger than the 500 MB upload limit." : error.message });
 });
 
-app.listen(PORT, "127.0.0.1", () => {
+if (production) {
+  const dist = join(projectRoot, "frontend", "dist");
+  app.use(express.static(dist));
+  app.get(["/", "/chat", "/host"], (_req, res) => res.sendFile(join(dist, "index.html")));
+}
+app.listen(PORT, production ? "0.0.0.0" : "127.0.0.1", () => {
   console.log("Meeting Intelligence API listening at http://127.0.0.1:" + PORT);
 });
 

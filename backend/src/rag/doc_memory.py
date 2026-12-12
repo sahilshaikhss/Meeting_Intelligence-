@@ -2,7 +2,7 @@ from datetime import datetime
 import glob
 import json
 import os
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 import re
 import time
 from src.rag.meeting_memory import _get_chroma_collection
@@ -208,6 +208,11 @@ def list_accessible_company_docs(department: str) -> list[dict]:
             with open(abs_p, "r", encoding="utf-8") as f:
                 data = json.load(f)
             if data.get("department") in ("Company-Wide", department):
+                if data.get("file_path"):
+                    filename = PureWindowsPath(data["file_path"]).name
+                    local_file = BASE_DATA_DIR / "company_docs" / "files" / filename
+                    if local_file.is_file():
+                        data["file_path"] = str(local_file)
                 data["manifest_path"] = abs_p
                 docs.append(data)
         except Exception:

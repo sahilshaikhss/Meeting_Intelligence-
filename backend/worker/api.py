@@ -2,7 +2,7 @@ from __future__ import annotations
 import asyncio, json, logging, os, re, shutil, threading, time, traceback, uuid
 from datetime import datetime
 from urllib.request import Request, urlopen
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 from typing import Any
 from dotenv import load_dotenv
 from groq import Groq
@@ -10,7 +10,9 @@ from fastapi import FastAPI, File, Form, HTTPException, UploadFile
 from pydantic import BaseModel, Field
 
 ROOT = Path(__file__).resolve().parents[2]
-DATA_DIR = ROOT / "data"
+DATA_DIR = Path(os.environ.get("MEETING_DATA_DIR", ROOT / "data"))
+UPLOAD_DIR = Path(os.environ.get("MEETING_UPLOAD_DIR", DATA_DIR / ".uploads"))
+TEMP_AUDIO = os.getenv("MEETING_EPHEMERAL_AUDIO") == "1"
 load_dotenv(ROOT / ".env")
 os.environ["MEETING_DATA_DIR"] = str(DATA_DIR)
 os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
@@ -19,7 +21,6 @@ logging.disable(logging.INFO)
 
 from src.audio.audio_store import ensure_department_dirs, ingest_local_audio_path
 from src.chat.history_store import append_turn, create_session, delete_session, list_sessions, load_turns, remove_turns_for_meeting, rename_session, toggle_pin_session
-from src.meeting.recorder import record_meeting_windows
 from src.meeting.summarizer import SYSTEM_SECURITY_PROMPT, answer_meeting_query, _sanitize_for_external_llm, _validate_user_query
 from src.meeting.transcriber import transcribe_to_txt
 from src.meeting.transcript_refiner import refine_and_structure_transcript
@@ -202,17 +203,20 @@ def _run_pipeline(job_id: str, audio_path: Path, department: str, title: str, me
 
         stage_started = time.perf_counter()
         _log_pipeline(job_id, department, "STEP 1/4 - AUDIO", f"Importing {audio_path.stat().st_size / (1024 * 1024):.2f} MB")
-        audio_record, duplicate = ingest_local_audio_path(
-            department, audio_path, preferred_filename=preferred_audio_name
-        )
-        stored_audio = Path(audio_record["audio_path"])
+        if TEMP_AUDIO:
+            stored_audio, duplicate = audio_path, False
+        else:
+            audio_record, duplicate = ingest_local_audio_path(
+                department, audio_path, preferred_filename=preferred_audio_name
+            )
+            stored_audio = Path(audio_record["audio_path"])
         raw_path = dirs["raw_transcripts"] / (file_id + "_raw.txt")
         transcript_path = dirs["refined_transcripts"] / (file_id + ".txt")
         report_path = dirs["summaries"] / (file_id + "_report.json")
         _save_meeting_asset(file_id, {
             "department": department, "title": title, "meeting_date": meeting_date,
             "stt_engine": stt_engine, "llm_provider": llm_provider,
-            "audio_path": str(stored_audio.resolve()), "capture_path": str(audio_path.resolve()),
+            "audio_path": None if TEMP_AUDIO else str(stored_audio.resolve()), "capture_path": None if TEMP_AUDIO else str(audio_path.resolve()),
             "raw_transcript_path": str(raw_path.resolve()),
             "transcript_path": str(transcript_path.resolve()), "report_path": str(report_path.resolve()),
             "pipeline_status": "processing", "stage": "audio_saved",
@@ -226,6 +230,8 @@ def _run_pipeline(job_id: str, audio_path: Path, department: str, title: str, me
             wav_path=str(stored_audio), txt_path=str(raw_path), stt_engine=stt_engine,
             meeting_date=meeting_date, meeting_time=datetime.now().strftime("%H:%M:%S"), meeting_title=title
         )
+        if TEMP_AUDIO:
+            audio_path.unlink(missing_ok=True)
         _save_meeting_asset(file_id, {"pipeline_status": "processing", "stage": "transcribed"})
         _log_pipeline(job_id, department, "STEP 2/4 - TRANSCRIPTION", f"Transcript saved as {raw_path.name}; {time.perf_counter() - stage_started:.2f}s")
 
@@ -287,8 +293,8 @@ def _run_pipeline(job_id: str, audio_path: Path, department: str, title: str, me
             meeting_date_override=meeting_date, summaries_dir=str(dirs["summaries"])
         )
         _save_meeting_asset(file_id, {
-            "department": department, "audio_path": str(stored_audio.resolve()),
-            "capture_path": str(audio_path.resolve()), "raw_transcript_path": str(raw_path.resolve()),
+            "department": department, "audio_path": None if TEMP_AUDIO else str(stored_audio.resolve()),
+            "capture_path": None if TEMP_AUDIO else str(audio_path.resolve()), "raw_transcript_path": str(raw_path.resolve()),
             "transcript_path": str(transcript_path.resolve()), "report_path": str(report_path.resolve()),
             "title": title, "meeting_date": meeting_date, "stt_engine": stt_engine,
             "llm_provider": llm_provider, "pipeline_status": "completed", "stage": "indexed",
@@ -330,7 +336,7 @@ def _run_pipeline(job_id: str, audio_path: Path, department: str, title: str, me
                 _active_meeting_ids.discard(file_id)
         try:
             resolved = audio_path.resolve()
-            temporary_roots = [DATA_DIR / ".uploads", DATA_DIR / ".runtime"]
+            temporary_roots = [UPLOAD_DIR, DATA_DIR / ".runtime"]
             if any(resolved.is_relative_to(root.resolve()) for root in temporary_roots) and resolved.is_file():
                 resolved.unlink(missing_ok=True)
         except (OSError, RuntimeError, ValueError):
@@ -347,6 +353,7 @@ def _run_recording(job_id: str, audio_path: Path, stop_path: Path, options: dict
     global _recording
     try:
         _log_pipeline(job_id, options["department"], "STEP 1/4 - AUDIO", "Recording microphone and system audio; click Stop to begin processing")
+        from src.meeting.recorder import record_meeting_windows
         record_meeting_windows(str(audio_path), stop_flag_path=str(stop_path), mute_flag_path=options["mute_path"], status_callback=_publish_recording_status)
         if not audio_path.exists() or audio_path.stat().st_size <= 44:
             raise RuntimeError("No usable audio was saved. Check the microphone and system-audio devices.")
@@ -370,7 +377,7 @@ def _read_meetings(department: str) -> list[dict[str, Any]]:
             meta = report.get("metadata", {})
             if meta.get("department") != department:
                 continue
-            transcript_name = Path(meta.get("source_transcript", "")).name
+            transcript_name = PureWindowsPath(meta.get("source_transcript", "")).name
             transcript_path = transcript_dir / transcript_name
             meetings.append({
                 "meeting_id": transcript_path.stem if transcript_name else report_path.stem.replace("_report", ""),
@@ -561,6 +568,8 @@ def health():
 @app.post("/recording/start")
 def start_recording(payload: dict[str, Any]):
     global _recording
+    if TEMP_AUDIO or os.name != "nt":
+        raise HTTPException(status_code=400, detail="Use browser recording or upload a meeting file.")
     if _recording and _recording["thread"].is_alive():
         raise HTTPException(status_code=409, detail="A recording is already active.")
     department = _department(str(payload.get("department", "")))
@@ -628,18 +637,25 @@ async def upload_meeting(
         raise HTTPException(status_code=400, detail="Upload a supported audio file.")
     if stt_engine not in {"groq", "deepgram", "azure"} or llm_provider not in {"groq", "azure_openai"}:
         raise HTTPException(status_code=400, detail="Unknown processing provider.")
-    upload_dir = DATA_DIR / ".uploads"
+    upload_dir = UPLOAD_DIR
     upload_dir.mkdir(parents=True, exist_ok=True)
     audio_path = upload_dir / (str(uuid.uuid4()) + suffix)
-    content = await file.read()
-    if not content:
-        raise HTTPException(status_code=400, detail="The uploaded file is empty.")
-    audio_path.write_bytes(content)
-    title = title.strip()[:120] or "Meeting"
-    job_id = _new_job("upload", department, title)
-    _set_job(job_id, status="queued", message="Upload received", stage=1, stage_label="Audio received")
-    thread = threading.Thread(target=_run_pipeline, args=(job_id, audio_path, department, title, meeting_date, stt_engine, llm_provider), daemon=True)
-    thread.start()
+    try:
+        with audio_path.open("xb") as output:
+            while chunk := await file.read(1024 * 1024):
+                output.write(chunk)
+        if not audio_path.stat().st_size:
+            raise HTTPException(status_code=400, detail="The uploaded file is empty.")
+        title = title.strip()[:120] or "Meeting"
+        job_id = _new_job("upload", department, title)
+        _set_job(job_id, status="queued", message="Upload received", stage=1, stage_label="Audio received")
+        thread = threading.Thread(target=_run_pipeline, args=(job_id, audio_path, department, title, meeting_date, stt_engine, llm_provider), daemon=True)
+        thread.start()
+    except BaseException:
+        audio_path.unlink(missing_ok=True)
+        raise
+    finally:
+        await file.close()
     return {"job_id": job_id, "status": "queued"}
 
 @app.get("/jobs/{job_id}")
@@ -895,6 +911,20 @@ def add_chat_turn(session_id: str, department: str, payload: ChatRequest):
     owned = any(row["session_id"] == session_id for row in list_sessions(department, limit=200))
     if not owned:
         raise HTTPException(status_code=404, detail="Chat session not found.")
+    result = _answer_chat(department, payload)
+    append_turn(session_id, department, {
+        "query": payload.query, "answer": result["answer"], "chunks": result["sources"],
+        "elapsed": result["elapsed"], "confidence": result["confidence"],
+        "timestamp": datetime.now().strftime("%H:%M"),
+        "date_filter": payload.date_filter, "llm_label": payload.llm_provider
+    })
+    return result
+
+@app.post("/chat/demo/turns")
+def demo_chat_turn(department: str, payload: ChatRequest):
+    return _answer_chat(_department(department), payload)
+
+def _answer_chat(department: str, payload: ChatRequest):
     source_filter = {
         "All Sources (Meetings + Docs)": None,
         "Company & Dept Docs Only": "company_doc",
@@ -942,11 +972,6 @@ def add_chat_turn(session_id: str, department: str, payload: ChatRequest):
         "rerank_score": item.get("rerank_score", 0), "text": item.get("text", "")[:700]
     } for item in chunks]
     confidence = int(max([float(item.get("rerank_score", 0)) for item in sources] or [0]) * 100)
-    append_turn(session_id, department, {
-        "query": payload.query, "answer": answer, "chunks": sources, "elapsed": elapsed,
-        "confidence": confidence, "timestamp": datetime.now().strftime("%H:%M"),
-        "date_filter": payload.date_filter, "llm_label": payload.llm_provider
-    })
     return {"answer": answer, "sources": sources, "elapsed": elapsed, "confidence": confidence}
 
 

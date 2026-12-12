@@ -77,6 +77,8 @@ export function Topbar({ user, onLogout, compact = false }: { user?: User; onLog
 
 export function LoginPanel({ role, onLogin }: { role: Role; onLogin: (user: User) => void }) {
   const { theme } = useAppearance();
+  const [demo, setDemo] = useState(false);
+  useEffect(() => { api<{ demo: boolean }>("/config").then(result => setDemo(result.demo)).catch(() => {}); }, []);
   const [department, setDepartment] = useState("GenAI");
   const [name, setName] = useState("");
   const [password, setPassword] = useState("");
@@ -114,7 +116,7 @@ export function LoginPanel({ role, onLogin }: { role: Role; onLogin: (user: User
       <p className="muted">Sign in with your department access to continue.</p>
       <form onSubmit={submit} className="login-form">
         {role === "employee" && <label>Your name<input value={name} onChange={e => setName(e.target.value)} placeholder="Name shown in chat" /></label>}
-        <label>Department<select value={department} onChange={e => setDepartment(e.target.value)}>{departments.map(item => <option key={item}>{item}</option>)}</select></label>
+        {demo ? <p>Solutions demo workspace</p> : <label>Department<select value={department} onChange={e => setDepartment(e.target.value)}>{departments.map(item => <option key={item}>{item}</option>)}</select></label>}
         <label>Access code<input type="password" autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} required /></label>
         {error && <div className="inline-error">{error}</div>}
         <button className="button primary full" disabled={busy}>{busy ? <Loader2 className="spin" size={17} /> : null}{busy ? "Checking access…" : "Continue"}<span className="button-arrow">↗</span></button>
