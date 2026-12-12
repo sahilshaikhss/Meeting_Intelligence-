@@ -8,7 +8,7 @@ env/
 ENV/
 node_modules/
 **/node_modules/
-apps/web/dist/
+frontend/dist/
 dist/
 build/
 __pycache__/

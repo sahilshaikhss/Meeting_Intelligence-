@@ -4,13 +4,13 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const root = fileURLToPath(new URL("../", import.meta.url));
+const root = fileURLToPath(new URL("../../", import.meta.url));
 const windows = process.platform === "win32";
 const python = existsSync(join(root, ".venv", "Scripts", "python.exe")) ? join(root, ".venv", "Scripts", "python.exe") : "python";
 const commands = [
-  { name: "API", command: process.execPath, args: ["--watch", "apps/api/src/server.js"] },
-  { name: "WORKER", command: python, args: ["-u", "-m", "uvicorn", "apps.worker.api:app", "--host", "127.0.0.1", "--port", "8000", "--no-access-log", "--log-level", "warning"] },
-  { name: "WEB", command: process.execPath, args: [join(root, "node_modules/vite/bin/vite.js"), "--host", "127.0.0.1"], cwd: "apps/web" }
+  { name: "API", command: process.execPath, args: ["--watch", "backend/api/src/server.js"] },
+  { name: "WORKER", command: python, args: ["-u", "-m", "uvicorn", "backend.worker.api:app", "--host", "127.0.0.1", "--port", "8000", "--no-access-log", "--log-level", "warning"] },
+  { name: "WEB", command: process.execPath, args: [join(root, "node_modules/vite/bin/vite.js"), "--host", "127.0.0.1"], cwd: "frontend" }
 ];
 const children = [];
 let stopping = false;
@@ -24,7 +24,7 @@ async function assertPortFree(port) {
 }
 
 function start(item) {
-  const child = spawn(item.command, item.args, { cwd: item.cwd ? join(root, item.cwd) : root, env: { ...process.env, PYTHONPATH: root }, stdio: "inherit", windowsHide: true });
+  const child = spawn(item.command, item.args, { cwd: item.cwd ? join(root, item.cwd) : root, env: { ...process.env, PYTHONPATH: [root, join(root, 'backend')].join(windows ? ';' : ':') }, stdio: "inherit", windowsHide: true });
   child.on("error", (error) => console.error("[" + item.name + "] " + error.message));
   child.on("exit", (code) => {
     if (code && !stopping) {
