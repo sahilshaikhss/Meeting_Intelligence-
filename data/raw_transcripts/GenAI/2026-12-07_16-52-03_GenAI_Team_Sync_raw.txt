@@ -1,0 +1,38 @@
+============================================================
+MEETING DATE  : 2026-12-07 (December 07, 2026)
+MEETING TIME  : 16:52:03
+MEETING TITLE : Team Sync
+AUDIO SOURCE  : 371ca469-dc0a-4567-a7f2-b4aeebf45298.mp3
+STT ENGINE    : Groq Free (whisper-large-v3) (7.41s)
+============================================================
+
+[2026-12-07 | Team Sync | 0.0s-4.0s] YOU (HOST): Meet Newsnex, an AI news classifier built with Flask.
+[2026-12-07 | Team Sync | 0.0s-4.0s] MEET PARTICIPANT: Meet Newsnex, an AI news classifier built with Flask.
+[2026-12-07 | Team Sync | 4.6s-6.1s] YOU (HOST): Here is app.py.
+[2026-12-07 | Team Sync | 4.6s-6.1s] MEET PARTICIPANT: Here is app.py.
+[2026-12-07 | Team Sync | 6.8s-7.9s] YOU (HOST): I run it in the terminal.
+[2026-12-07 | Team Sync | 6.8s-7.9s] MEET PARTICIPANT: I run it in the terminal.
+[2026-12-07 | Team Sync | 8.5s-11.1s] YOU (HOST): Flask starts on local host port 5000.
+[2026-12-07 | Team Sync | 8.5s-11.1s] MEET PARTICIPANT: Flask starts on local host port 5000.
+[2026-12-07 | Team Sync | 11.7s-14.8s] YOU (HOST): I paste the address in the browser, and Newsnex is live.
+[2026-12-07 | Team Sync | 11.7s-14.8s] MEET PARTICIPANT: I paste the address in the browser, and Newsnex is live.
+[2026-12-07 | Team Sync | 15.4s-17.9s] YOU (HOST): I paste a sports story and click classify.
+[2026-12-07 | Team Sync | 15.4s-17.9s] MEET PARTICIPANT: I paste a sports story and click classify.
+[2026-12-07 | Team Sync | 18.6s-22.0s] YOU (HOST): The model says sport 99.6%.
+[2026-12-07 | Team Sync | 18.6s-22.0s] MEET PARTICIPANT: The model says sport 99.6%.
+[2026-12-07 | Team Sync | 22.0s-23.7s] YOU (HOST): Now a software story.
+[2026-12-07 | Team Sync | 22.0s-23.7s] MEET PARTICIPANT: Now a software story.
+[2026-12-07 | Team Sync | 24.2s-26.9s] YOU (HOST): Prediction, tech 77%.
+[2026-12-07 | Team Sync | 24.2s-26.9s] MEET PARTICIPANT: Prediction, tech 77%.
+[2026-12-07 | Team Sync | 26.9s-30.1s] YOU (HOST): Next, a Parliament story about a transport bill.
+[2026-12-07 | Team Sync | 26.9s-30.1s] MEET PARTICIPANT: Next, a Parliament story about a transport bill.
+[2026-12-07 | Team Sync | 30.6s-34.1s] YOU (HOST): The model predicts politics with 47% confidence.
+[2026-12-07 | Team Sync | 30.6s-34.1s] MEET PARTICIPANT: The model predicts politics with 47% confidence.
+[2026-12-07 | Team Sync | 34.6s-36.4s] YOU (HOST): Lower score, so less sure.
+[2026-12-07 | Team Sync | 34.6s-36.4s] MEET PARTICIPANT: Lower score, so less sure.
+[2026-12-07 | Team Sync | 37.1s-38.8s] YOU (HOST): Last, an entertainment story.
+[2026-12-07 | Team Sync | 37.1s-38.8s] MEET PARTICIPANT: Last, an entertainment story.
+[2026-12-07 | Team Sync | 39.4s-41.3s] YOU (HOST): Entertainment, 91%.
+[2026-12-07 | Team Sync | 39.4s-41.3s] MEET PARTICIPANT: Entertainment, 91%.
+[2026-12-07 | Team Sync | 41.3s-42.6s] YOU (HOST): That's News Next.
+[2026-12-07 | Team Sync | 41.3s-42.6s] MEET PARTICIPANT: That's News Next.

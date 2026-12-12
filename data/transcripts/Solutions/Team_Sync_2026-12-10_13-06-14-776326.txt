@@ -1,0 +1,8 @@
+============================================================
+MEETING DATE  : 2026-12-10 (December 10, 2026)
+MEETING TIME  : 13:06:14
+MEETING TITLE : Team Sync
+AUDIO SOURCE  : Team_Sync_2026-12-10_13-06-14-776326.wav
+STT ENGINE    : Groq Free (whisper-large-v3) (0.49s)
+============================================================
+

@@ -1,0 +1,30 @@
+# Core & Audio
+numpy>=1.26.0
+scipy>=1.11.0
+python-dotenv>=1.0.0
+imageio-ffmpeg>=0.5.1
+
+# API and document processing
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.20
+groq>=0.13.0
+pypdf>=5.0.0
+python-docx>=1.1.0
+
+# OS-Specific Audio Capture
+pyaudiowpatch>=0.2.12.6; sys_platform == "win32"
+sounddevice>=0.4.6; sys_platform != "win32"
+
+# Paid Cloud Stack (Deepgram Nova-3 + Gemini 3.8 Flash)
+deepgram-sdk>=7.20.0
+google-genai>=3.6.1
+
+# Free Local Stack (Faster-Whisper + Ollama)
+faster-whisper>=1.2.1
+ollama>=0.3.3
+pyannote.audio>=3.0.0
+
+# Cross-Meeting Vector Memory (ChromaDB + Local Embeddings)
+chromadb>=0.5.5
+sentence-transformers>=3.0.1

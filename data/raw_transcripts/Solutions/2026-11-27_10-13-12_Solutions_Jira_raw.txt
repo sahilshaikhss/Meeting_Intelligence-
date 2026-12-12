@@ -1,0 +1,531 @@
+============================================================
+MEETING DATE  : 2026-11-27 (November 27, 2026)
+MEETING TIME  : 10:13:12
+MEETING TITLE : Jira
+AUDIO SOURCE  : e547cce4-3ed1-499e-a728-5f9905146b77.mp3
+STT ENGINE    : Azure AI Speech (centralindia) (60.55s)
+============================================================
+
+[2026-11-27 | Jira | 0.5s-3.6s] YOU (HOST): Kikiya Jobi hum kam kare Delhi.
+[2026-11-27 | Jira | 0.5s-3.6s] MEET PARTICIPANT: Kikya Jopi hum kam kare Delhi.
+[2026-11-27 | Jira | 4.5s-6.1s] YOU (HOST): What's so iterace who rakiya?
+[2026-11-27 | Jira | 4.5s-6.1s] MEET PARTICIPANT: What's iterace who rakya?
+[2026-11-27 | Jira | 6.5s-7.6s] YOU (HOST): Oskajo tracker.
+[2026-11-27 | Jira | 6.5s-7.6s] MEET PARTICIPANT: Oskajo tracker.
+[2026-11-27 | Jira | 8.8s-11.6s] YOU (HOST): Kikiya man was correct correct parte who kia.
+[2026-11-27 | Jira | 8.8s-11.6s] MEET PARTICIPANT: Kikya man was correct correct parte who kya.
+[2026-11-27 | Jira | 12.3s-13.6s] YOU (HOST): Ye chick karnikili.
+[2026-11-27 | Jira | 12.3s-13.6s] MEET PARTICIPANT: Ye chick karnikili.
+[2026-11-27 | Jira | 14.9s-16.1s] YOU (HOST): I'm jeera use karte.
+[2026-11-27 | Jira | 14.9s-16.1s] MEET PARTICIPANT: I'm Jira use karte.
+[2026-11-27 | Jira | 16.4s-16.6s] YOU (HOST): Okay.
+[2026-11-27 | Jira | 16.4s-16.6s] MEET PARTICIPANT: Okay.
+[2026-11-27 | Jira | 60.7s-79.6s] MEET PARTICIPANT: Guys on it very sight seek to update children where a PC both the hang or IP screen visible Yes, okay, okay
+[2026-11-27 | Jira | 60.7s-60.9s] YOU (HOST): Okay.
+[2026-11-27 | Jira | 60.9s-64.5s] YOU (HOST): Guys are on it very sights.
+[2026-11-27 | Jira | 72.1s-73.4s] YOU (HOST): Screen visible.
+[2026-11-27 | Jira | 78.5s-78.9s] YOU (HOST): Okay.
+[2026-11-27 | Jira | 79.2s-79.6s] YOU (HOST): Okay.
+[2026-11-27 | Jira | 84.9s-87.5s] YOU (HOST): Put on a word file queue new open.
+[2026-11-27 | Jira | 85.9s-87.5s] MEET PARTICIPANT: word file queue new open.
+[2026-11-27 | Jira | 97.3s-98.4s] YOU (HOST): Take it up to come.
+[2026-11-27 | Jira | 97.4s-98.4s] MEET PARTICIPANT: Take it up to come.
+[2026-11-27 | Jira | 99.2s-100.1s] MEET PARTICIPANT: Topic start karte.
+[2026-11-27 | Jira | 99.2s-100.1s] YOU (HOST): Topic start karte.
+[2026-11-27 | Jira | 101.0s-103.5s] MEET PARTICIPANT: Subse pale topic at Amara my team.
+[2026-11-27 | Jira | 101.0s-103.5s] YOU (HOST): Subse pale topic at Amara my team.
+[2026-11-27 | Jira | 104.3s-105.0s] MEET PARTICIPANT: Keep up.
+[2026-11-27 | Jira | 104.4s-105.0s] YOU (HOST): Keep up.
+[2026-11-27 | Jira | 107.6s-110.1s] YOU (HOST): Up real time may up akale company karteo.
+[2026-11-27 | Jira | 107.6s-110.2s] MEET PARTICIPANT: Up real time me up akele kamne karteo.
+[2026-11-27 | Jira | 111.5s-116.5s] YOU (HOST): Apkajo team a host team may let's say first member Akka project manager.
+[2026-11-27 | Jira | 111.5s-112.4s] MEET PARTICIPANT: Apkajo team meh.
+[2026-11-27 | Jira | 112.6s-116.5s] MEET PARTICIPANT: Most team meh let's say first member Akka project manager.
+[2026-11-27 | Jira | 118.7s-119.0s] YOU (HOST): Okay.
+[2026-11-27 | Jira | 118.7s-119.0s] MEET PARTICIPANT: Okay.
+[2026-11-27 | Jira | 121.2s-125.6s] YOU (HOST): First member a project manager of considered Peroki is person co.
+[2026-11-27 | Jira | 121.2s-125.6s] MEET PARTICIPANT: First member a project manager of considered Peroki is person co.
+[2026-11-27 | Jira | 128.0s-132.6s] YOU (HOST): He has a data scientist is in co 8 to 10 years experiencing.
+[2026-11-27 | Jira | 128.0s-132.6s] MEET PARTICIPANT: Yeah, the data scientist is in co 8 to 10 years experiencing.
+[2026-11-27 | Jira | 132.7s-133.0s] YOU (HOST): Okay.
+[2026-11-27 | Jira | 132.7s-133.0s] MEET PARTICIPANT: Okay.
+[2026-11-27 | Jira | 134.1s-135.2s] YOU (HOST): Yes, she's a manager.
+[2026-11-27 | Jira | 134.1s-135.2s] MEET PARTICIPANT: Yes, she's a manager.
+[2026-11-27 | Jira | 135.8s-138.2s] YOU (HOST): He is your project manager.
+[2026-11-27 | Jira | 135.8s-138.2s] MEET PARTICIPANT: He is your project manager.
+[2026-11-27 | Jira | 140.9s-141.4s] YOU (HOST): Then second.
+[2026-11-27 | Jira | 140.9s-147.8s] MEET PARTICIPANT: Then second, up kitty merit a business analyst ticket.
+[2026-11-27 | Jira | 143.3s-147.8s] YOU (HOST): Up Kitty merit a business analyst ticket.
+[2026-11-27 | Jira | 148.6s-151.3s] YOU (HOST): Abyss business analysts come character.
+[2026-11-27 | Jira | 148.6s-151.3s] MEET PARTICIPANT: Abhis business analysts come character.
+[2026-11-27 | Jira | 152.3s-154.4s] MEET PARTICIPANT: If for example, may a client to.
+[2026-11-27 | Jira | 152.3s-154.3s] YOU (HOST): If, for example, may a client to.
+[2026-11-27 | Jira | 155.4s-155.7s] MEET PARTICIPANT: Okay.
+[2026-11-27 | Jira | 157.5s-162.8s] YOU (HOST): May a client to Muji qui program developed curriculina.
+[2026-11-27 | Jira | 157.5s-162.6s] MEET PARTICIPANT: May a client to Muji kui program developer killing.
+[2026-11-27 | Jira | 162.7s-164.3s] MEET PARTICIPANT: I feel good algorithm.
+[2026-11-27 | Jira | 162.9s-164.3s] YOU (HOST): Yeah, feel good algorithm.
+[2026-11-27 | Jira | 164.3s-167.0s] MEET PARTICIPANT: Yeah, feel good.
+[2026-11-27 | Jira | 164.3s-167.0s] YOU (HOST): Yeah, feel good.
+[2026-11-27 | Jira | 167.0s-168.6s] YOU (HOST): Requirement to meripas.
+[2026-11-27 | Jira | 167.0s-168.5s] MEET PARTICIPANT: Requirement in my pass.
+[2026-11-27 | Jira | 168.8s-170.5s] YOU (HOST): Kiju Moody fulfilled Karwana.
+[2026-11-27 | Jira | 168.8s-170.5s] MEET PARTICIPANT: Kijo Muji fulfilled Karwana.
+[2026-11-27 | Jira | 170.6s-175.6s] YOU (HOST): So may I was clearly up to charge Kanwana up company go or a return may up.
+[2026-11-27 | Jira | 170.6s-175.2s] MEET PARTICIPANT: To me, I was clearly up to charge Kanwana, a company go or a return may.
+[2026-11-27 | Jira | 176.5s-204.2s] YOU (HOST): Requirement who provide karugi for example menapko could X amount forward Kia or hammer a deal okia Kimujay up GPT ka next model Means I was cooper calm karo or I would provide karo ticket so it's a contract okay to age of business analyst a person character Kid your client
+[2026-11-27 | Jira | 176.5s-204.2s] MEET PARTICIPANT: Requirement who provide karugi for example menapko could X amount forward Kia or hamara deal okia Kimujay up GPT ka next model Means house cooper calm karo or I would provide karo ticket so it's a contract okay to age of business analyst a person character Kid your client
+[2026-11-27 | Jira | 205.6s-233.0s] YOU (HOST): communication karta hai ki apko kiya cha ye casei requirement app ki or hamare team ko bata hai hamare team ko bata tao ki client ka bolna si ki un ko XYZ functionality cha ye asa model un ko cha ye ki so is business analyst ne kiya communication kiya client ki saat me or team ki saat me taki proper coordination ho
+[2026-11-27 | Jira | 205.6s-233.0s] MEET PARTICIPANT: communication karta hai ki apko kiya chai ye casei requirement aap ki or hamare team ko bata hai hamare team ko bataao ki client ka bolna si ki un ko XYZ functionality chai ye asa model un ko chai ye ki so is business analyst ne kiya communication kiya client ki saat me or team ki saat me taki proper coordination ho
+[2026-11-27 | Jira | 233.4s-237.0s] YOU (HOST): Or Joe output client which I a very hum provide karangi.
+[2026-11-27 | Jira | 233.4s-237.0s] MEET PARTICIPANT: Or Joe output client which I a very hum provide karangi.
+[2026-11-27 | Jira | 237.3s-239.5s] YOU (HOST): So that is the job of business analyst.
+[2026-11-27 | Jira | 237.3s-239.5s] MEET PARTICIPANT: So that is the job of business analyst.
+[2026-11-27 | Jira | 242.3s-244.5s] YOU (HOST): Then up it may.
+[2026-11-27 | Jira | 242.3s-244.5s] MEET PARTICIPANT: Then up it may.
+[2026-11-27 | Jira | 245.9s-247.0s] YOU (HOST): Data engineer to home.
+[2026-11-27 | Jira | 245.9s-247.0s] MEET PARTICIPANT: Data engineer to home.
+[2026-11-27 | Jira | 255.6s-258.4s] YOU (HOST): We are the designation here not necessary.
+[2026-11-27 | Jira | 255.6s-258.4s] MEET PARTICIPANT: We are the designation here not necessary.
+[2026-11-27 | Jira | 260.0s-266.4s] YOU (HOST): every company make same he woka abab bata na value ki apko dos alka experience in three years experience.
+[2026-11-27 | Jira | 260.0s-266.4s] MEET PARTICIPANT: every company make same he woka abab bata na value ki apko dos alka experience in three years experience.
+[2026-11-27 | Jira | 267.3s-278.4s] YOU (HOST): So just stop prepare karlo ki apkiti makon kon presente or us according other he seen a poocher interview mesa koi pusheda nay usually like in other informal discussion ho.
+[2026-11-27 | Jira | 267.3s-278.4s] MEET PARTICIPANT: So just stop prepare karlo ki apkiti make con con present or us according other he seen a poocher interview mesa koi pusheda nay usually like in other informal discussion ho.
+[2026-11-27 | Jira | 279.5s-287.8s] YOU (HOST): They have got team size kesa kia to each is apko pata una chaye kapkit teammates ko ne un ka kam kia.
+[2026-11-27 | Jira | 279.5s-287.8s] MEET PARTICIPANT: You have got team size kesa kia to each is ako pata una chaye kiapkit teammates ko ne un ka kam kia.
+[2026-11-27 | Jira | 289.3s-289.8s] YOU (HOST): Then.
+[2026-11-27 | Jira | 289.3s-289.8s] MEET PARTICIPANT: Then.
+[2026-11-27 | Jira | 299.8s-300.8s] YOU (HOST): Data scientist.
+[2026-11-27 | Jira | 299.8s-300.8s] MEET PARTICIPANT: Data scientist.
+[2026-11-27 | Jira | 302.2s-303.6s] YOU (HOST): That is you, you are.
+[2026-11-27 | Jira | 302.2s-304.6s] MEET PARTICIPANT: That is you, you are.
+[2026-11-27 | Jira | 304.4s-305.0s] YOU (HOST): Or ako.
+[2026-11-27 | Jira | 305.9s-308.3s] YOU (HOST): Near three years experience arrived.
+[2026-11-27 | Jira | 305.9s-308.3s] MEET PARTICIPANT: Near three years experience arrived.
+[2026-11-27 | Jira | 313.6s-314.2s] YOU (HOST): Yes or no?
+[2026-11-27 | Jira | 313.6s-314.2s] MEET PARTICIPANT: Yes or no?
+[2026-11-27 | Jira | 314.6s-314.9s] MEET PARTICIPANT: Yes, sir.
+[2026-11-27 | Jira | 314.9s-315.0s] YOU (HOST): Yeah.
+[2026-11-27 | Jira | 314.9s-315.0s] MEET PARTICIPANT: Yeah.
+[2026-11-27 | Jira | 315.8s-316.2s] MEET PARTICIPANT: Yeah.
+[2026-11-27 | Jira | 315.9s-316.2s] YOU (HOST): Yeah.
+[2026-11-27 | Jira | 316.3s-318.2s] YOU (HOST): Good developers here.
+[2026-11-27 | Jira | 316.3s-318.2s] MEET PARTICIPANT: Good developers here.
+[2026-11-27 | Jira | 318.2s-319.3s] YOU (HOST): DevOps team over.
+[2026-11-27 | Jira | 318.2s-319.3s] MEET PARTICIPANT: DevOps team over.
+[2026-11-27 | Jira | 322.2s-323.0s] YOU (HOST): DevOps team.
+[2026-11-27 | Jira | 322.2s-323.0s] MEET PARTICIPANT: DevOps team.
+[2026-11-27 | Jira | 323.0s-324.2s] YOU (HOST): Yeah, developer.
+[2026-11-27 | Jira | 323.0s-324.2s] MEET PARTICIPANT: Yeah, developer.
+[2026-11-27 | Jira | 324.3s-324.7s] YOU (HOST): Okay.
+[2026-11-27 | Jira | 327.8s-327.9s] YOU (HOST): team.
+[2026-11-27 | Jira | 327.8s-328.1s] MEET PARTICIPANT: Ticker.
+[2026-11-27 | Jira | 329.4s-335.4s] MEET PARTICIPANT: Day ops team Kakarti Akka code manage Karti a different environment by productions by Ugra.
+[2026-11-27 | Jira | 329.4s-338.2s] YOU (HOST): Day ops team Kakarti Akka code manage Karti a different environment by productions by Ogre was up she's a DevOps team managed Karti.
+[2026-11-27 | Jira | 335.9s-338.2s] MEET PARTICIPANT: Wasab Chisse DevOps team manage Karti.
+[2026-11-27 | Jira | 338.6s-340.9s] MEET PARTICIPANT: I will miss Akka roll a data scientist.
+[2026-11-27 | Jira | 338.7s-340.9s] YOU (HOST): I will miss Akka roll a data scientist.
+[2026-11-27 | Jira | 341.6s-347.6s] YOU (HOST): Baki Akka Sat colleague Joe Kamkaray unka alagalak roll a.
+[2026-11-27 | Jira | 341.6s-346.0s] MEET PARTICIPANT: Baki Akka sath colleague Joe Kamkaray unka alagalak roll a.
+[2026-11-27 | Jira | 347.6s-352.2s] YOU (HOST): So you have got team kijis team kisat me up calm career.
+[2026-11-27 | Jira | 347.6s-352.2s] MEET PARTICIPANT: So you have got team kijis team kisat me up calm career.
+[2026-11-27 | Jira | 354.1s-357.3s] MEET PARTICIPANT: Every person ko kuchana kuch hamne work a lot ki aay.
+[2026-11-27 | Jira | 354.1s-357.1s] YOU (HOST): Every person who kuchana could show him name work a lot key.
+[2026-11-27 | Jira | 357.8s-359.6s] YOU (HOST): Okay, chobi senior manager aka.
+[2026-11-27 | Jira | 357.8s-359.6s] MEET PARTICIPANT: Okay, chobi senior manager aapka.
+[2026-11-27 | Jira | 360.7s-362.1s] YOU (HOST): To you know name work a lot key.
+[2026-11-27 | Jira | 360.7s-362.3s] MEET PARTICIPANT: So you know name work a lot ki aay.
+[2026-11-27 | Jira | 365.5s-367.2s] YOU (HOST): So just take example.
+[2026-11-27 | Jira | 365.5s-368.9s] MEET PARTICIPANT: So just take example ki liye.
+[2026-11-27 | Jira | 368.8s-370.4s] YOU (HOST): I make work defined karte.
+[2026-11-27 | Jira | 368.9s-370.4s] MEET PARTICIPANT: I make work defined karte.
+[2026-11-27 | Jira | 370.8s-370.9s] YOU (HOST): Yeah.
+[2026-11-27 | Jira | 370.8s-370.9s] MEET PARTICIPANT: Yeah.
+[2026-11-27 | Jira | 372.1s-377.9s] YOU (HOST): But the baku jira learn karnai to muji ako question ako je task dena padega or what task up case.
+[2026-11-27 | Jira | 372.1s-373.7s] MEET PARTICIPANT: Mazabaku jira learn karnai.
+[2026-11-27 | Jira | 373.8s-377.7s] MEET PARTICIPANT: So mu ji apko kuchina kuchi task dena padega or what task kaap ka
+[2026-11-27 | Jira | 378.2s-385.2s] YOU (HOST): done as a data scientist workflow is killing a just example Killiam.
+[2026-11-27 | Jira | 379.6s-385.2s] MEET PARTICIPANT: as a data scientist workflow can never lie is killing a just example Killiam.
+[2026-11-27 | Jira | 386.0s-389.2s] YOU (HOST): They can get a quick work assigned here.
+[2026-11-27 | Jira | 386.0s-389.2s] MEET PARTICIPANT: They can get up quick work assigned here.
+[2026-11-27 | Jira | 389.2s-394.2s] YOU (HOST): Let's say customer retention analysis guide projector.
+[2026-11-27 | Jira | 389.2s-394.3s] MEET PARTICIPANT: Let's say customer retention analysis guide projector.
+[2026-11-27 | Jira | 396.7s-399.8s] MEET PARTICIPANT: A project could be also take it is just example.
+[2026-11-27 | Jira | 396.8s-399.8s] YOU (HOST): A project could be also take it is just example.
+[2026-11-27 | Jira | 406.2s-408.5s] YOU (HOST): Customer retention analysis.
+[2026-11-27 | Jira | 406.2s-408.5s] MEET PARTICIPANT: Customer retention analysis.
+[2026-11-27 | Jira | 410.6s-411.2s] YOU (HOST): Abysmic.
+[2026-11-27 | Jira | 410.6s-412.0s] MEET PARTICIPANT: Abyss make out a subset.
+[2026-11-27 | Jira | 411.2s-414.8s] YOU (HOST): Let's say key up go.
+[2026-11-27 | Jira | 413.0s-414.8s] MEET PARTICIPANT: Let's say key up go.
+[2026-11-27 | Jira | 416.3s-417.2s] YOU (HOST): Data collector.
+[2026-11-27 | Jira | 416.3s-417.2s] MEET PARTICIPANT: Data collector.
+[2026-11-27 | Jira | 420.9s-422.1s] YOU (HOST): Collect did it.
+[2026-11-27 | Jira | 420.9s-422.1s] MEET PARTICIPANT: Collect did it.
+[2026-11-27 | Jira | 425.7s-427.5s] YOU (HOST): That is your data preparation.
+[2026-11-27 | Jira | 425.7s-427.5s] MEET PARTICIPANT: That is your data preparation.
+[2026-11-27 | Jira | 428.4s-431.1s] YOU (HOST): Data collector can prepare because the owner, right?
+[2026-11-27 | Jira | 428.4s-431.1s] MEET PARTICIPANT: Data collector can prepare me, right?
+[2026-11-27 | Jira | 434.2s-434.8s] YOU (HOST): Yes or no?
+[2026-11-27 | Jira | 434.2s-434.8s] MEET PARTICIPANT: Yes or no?
+[2026-11-27 | Jira | 437.6s-438.3s] YOU (HOST): Yes, yes.
+[2026-11-27 | Jira | 437.6s-438.3s] MEET PARTICIPANT: Yes, yes.
+[2026-11-27 | Jira | 439.7s-445.0s] YOU (HOST): Okay, then one of the most important data, right?
+[2026-11-27 | Jira | 439.7s-445.0s] MEET PARTICIPANT: Okay, then one of the most important data, right?
+[2026-11-27 | Jira | 448.1s-453.2s] YOU (HOST): Then I'm a task me like he build baseline models.
+[2026-11-27 | Jira | 448.1s-453.2s] MEET PARTICIPANT: Then I'm a task me like he build baseline models.
+[2026-11-27 | Jira | 460.6s-464.8s] YOU (HOST): Then you'll be result to visualize.
+[2026-11-27 | Jira | 460.6s-464.8s] MEET PARTICIPANT: Then you'll be result to visualize.
+[2026-11-27 | Jira | 464.8s-466.1s] MEET PARTICIPANT: Karnika calm.
+[2026-11-27 | Jira | 465.0s-470.3s] YOU (HOST): It is just task.
+[2026-11-27 | Jira | 466.6s-470.4s] MEET PARTICIPANT: It is just task.
+[2026-11-27 | Jira | 470.9s-496.4s] YOU (HOST): or gesam hap deke malaki action ame jira me kaam kase karna my team my actual job company join karunga abapni jitna be theoretical pada abdu programming practice career daily study career wapko show me karna vaap kam me karna actually to wo kam actual me kase hota hai mo hum up deking a a video work it is just sample up
+[2026-11-27 | Jira | 470.9s-496.4s] MEET PARTICIPANT: or gesam hap deke malaki action ame jira me kaam kesikar na mere team my actual job company join karunga abapni jitna bhi theoretical pada up to programming practice career daily study career wapko show me karna vaap kam bikarna actual me to wo kam actual me kesi hota mo hum up deking a a video work it is just sample up
+[2026-11-27 | Jira | 496.9s-498.0s] YOU (HOST): Not necessary.
+[2026-11-27 | Jira | 496.9s-498.0s] MEET PARTICIPANT: Not necessary.
+[2026-11-27 | Jira | 498.0s-499.6s] YOU (HOST): Kiako exactly.
+[2026-11-27 | Jira | 498.0s-499.6s] MEET PARTICIPANT: Kiapko exactly.
+[2026-11-27 | Jira | 499.6s-504.9s] MEET PARTICIPANT: It's depends on your role and responsibility.
+[2026-11-27 | Jira | 499.6s-504.9s] YOU (HOST): I say it's depends on your role and responsibility.
+[2026-11-27 | Jira | 505.4s-505.8s] YOU (HOST): Okay.
+[2026-11-27 | Jira | 505.4s-508.2s] MEET PARTICIPANT: OK, lock me up.
+[2026-11-27 | Jira | 506.6s-508.2s] YOU (HOST): Lock me up.
+[2026-11-27 | Jira | 508.2s-511.1s] YOU (HOST): Presentation car worker is your model of new banaya.
+[2026-11-27 | Jira | 508.2s-511.1s] MEET PARTICIPANT: Presentation car worker is your model apne banaya.
+[2026-11-27 | Jira | 512.2s-514.6s] YOU (HOST): Oscar demo bidena parta client ko.
+[2026-11-27 | Jira | 512.2s-514.6s] MEET PARTICIPANT: Oscar demo bidena parta client ko.
+[2026-11-27 | Jira | 515.6s-519.4s] YOU (HOST): Kuch case may wo this person they create kia wo demo krate.
+[2026-11-27 | Jira | 515.6s-519.4s] MEET PARTICIPANT: Kuch case may wo this person they create kia wo demo krte.
+[2026-11-27 | Jira | 520.1s-524.8s] YOU (HOST): Kuch case may you do business analyst a demo krate.
+[2026-11-27 | Jira | 520.1s-522.9s] MEET PARTICIPANT: Kuch case may you do business analyst.
+[2026-11-27 | Jira | 523.8s-524.5s] MEET PARTICIPANT: You demo krte.
+[2026-11-27 | Jira | 525.8s-533.5s] YOU (HOST): Or which case may just senior up manager who present karte key what they have built it up take on somewhat.
+[2026-11-27 | Jira | 525.8s-533.5s] MEET PARTICIPANT: or which case may just senior up manager who present karte key what they have built it up take on somewhat.
+[2026-11-27 | Jira | 535.7s-536.7s] MEET PARTICIPANT: Yeah, come here.
+[2026-11-27 | Jira | 535.8s-536.7s] YOU (HOST): I can come here.
+[2026-11-27 | Jira | 540.7s-543.9s] YOU (HOST): There's a quote which task meals at that ticket.
+[2026-11-27 | Jira | 540.7s-542.9s] MEET PARTICIPANT: There's a quote which task me.
+[2026-11-27 | Jira | 552.2s-553.7s] YOU (HOST): Learning for.
+[2026-11-27 | Jira | 603.3s-608.2s] YOU (HOST): up cool actually which come
+[2026-11-27 | Jira | 604.2s-608.2s] MEET PARTICIPANT: actually come
+[2026-11-27 | Jira | 665.0s-675.4s] YOU (HOST): You Or muji push information say captain I create PPD Yeah, I use case it to is ma'am AI use curry, right?
+[2026-11-27 | Jira | 665.1s-667.6s] MEET PARTICIPANT: Or muji push information sake after nine.
+[2026-11-27 | Jira | 668.9s-669.7s] MEET PARTICIPANT: Create PPD.
+[2026-11-27 | Jira | 671.0s-672.1s] MEET PARTICIPANT: Yeah, Mara use case.
+[2026-11-27 | Jira | 673.4s-674.8s] MEET PARTICIPANT: So is ma'am AI use
+[2026-11-27 | Jira | 679.8s-681.8s] YOU (HOST): Hello, yes, yes
+[2026-11-27 | Jira | 679.8s-680.2s] MEET PARTICIPANT: Hello.
+[2026-11-27 | Jira | 681.2s-681.6s] MEET PARTICIPANT: Yes sir.
+[2026-11-27 | Jira | 681.6s-681.9s] MEET PARTICIPANT: Yes sir.
+[2026-11-27 | Jira | 683.0s-683.2s] MEET PARTICIPANT: Okay.
+[2026-11-27 | Jira | 683.9s-689.2s] MEET PARTICIPANT: So end user kill ya kya concepte end user ko kya karnai self.
+[2026-11-27 | Jira | 683.9s-686.7s] YOU (HOST): To end user kill a concept.
+[2026-11-27 | Jira | 687.8s-688.7s] YOU (HOST): In user cook.
+[2026-11-27 | Jira | 691.0s-692.4s] MEET PARTICIPANT: Upload files.
+[2026-11-27 | Jira | 691.1s-692.3s] YOU (HOST): Upload files.
+[2026-11-27 | Jira | 694.2s-697.9s] MEET PARTICIPANT: And you end user a is end user.
+[2026-11-27 | Jira | 694.2s-697.9s] YOU (HOST): And you end user is end user.
+[2026-11-27 | Jira | 699.6s-702.8s] YOU (HOST): Self file upload Karnai or output Camila.
+[2026-11-27 | Jira | 699.6s-702.9s] MEET PARTICIPANT: Self file upload karnai or scout put camilega.
+[2026-11-27 | Jira | 706.3s-708.4s] YOU (HOST): PPT take a use case.
+[2026-11-27 | Jira | 706.4s-708.4s] MEET PARTICIPANT: PPT take a use case.
+[2026-11-27 | Jira | 712.1s-715.5s] MEET PARTICIPANT: In user could you PPT Kayi for automatic Banega care?
+[2026-11-27 | Jira | 712.2s-719.3s] YOU (HOST): In user code to PPT chaya automatic manga kaya osne upko file top name model create gear right.
+[2026-11-27 | Jira | 716.0s-719.4s] MEET PARTICIPANT: Osnay up to file top name model create here, right?
+[2026-11-27 | Jira | 720.4s-722.4s] YOU (HOST): So yeah, a capacity use cases.
+[2026-11-27 | Jira | 720.4s-722.3s] MEET PARTICIPANT: So yeah, up capacity use case.
+[2026-11-27 | Jira | 723.7s-727.8s] MEET PARTICIPANT: Uh, may let's say Mary, the back me idea.
+[2026-11-27 | Jira | 723.7s-727.9s] YOU (HOST): A may let's say may the back me idea.
+[2026-11-27 | Jira | 728.7s-731.1s] MEET PARTICIPANT: Key may in user co.
+[2026-11-27 | Jira | 728.7s-740.7s] YOU (HOST): Key may in user who is a feature provide karunga it is civil set raw files upload karangi or may unco means ready made.
+[2026-11-27 | Jira | 731.6s-745.2s] MEET PARTICIPANT: As a feature provide karunga, it just save, save raw files upload karunga or may unco means readymade PPT wove creator kadega.
+[2026-11-27 | Jira | 741.2s-745.2s] YOU (HOST): PPT will create karke diga.
+[2026-11-27 | Jira | 746.4s-748.9s] YOU (HOST): With the help of AI, yay use case.
+[2026-11-27 | Jira | 746.4s-749.0s] MEET PARTICIPANT: With the help of AI, yay use cases.
+[2026-11-27 | Jira | 750.0s-751.8s] MEET PARTICIPANT: Abhay meri demak my idea.
+[2026-11-27 | Jira | 750.0s-751.7s] YOU (HOST): Abhay Mary Dimak my idea.
+[2026-11-27 | Jira | 752.9s-754.8s] YOU (HOST): Or let's say.
+[2026-11-27 | Jira | 753.0s-753.7s] MEET PARTICIPANT: Let's say make.
+[2026-11-27 | Jira | 756.5s-756.9s] YOU (HOST): Hello.
+[2026-11-27 | Jira | 756.5s-756.8s] MEET PARTICIPANT: Hello.
+[2026-11-27 | Jira | 759.6s-761.1s] YOU (HOST): OK, so.
+[2026-11-27 | Jira | 759.7s-761.1s] MEET PARTICIPANT: OK, so.
+[2026-11-27 | Jira | 761.8s-766.7s] MEET PARTICIPANT: Abhi meto engineer scientist na data scientist name.
+[2026-11-27 | Jira | 761.9s-762.4s] YOU (HOST): Abhi.
+[2026-11-27 | Jira | 763.0s-766.8s] YOU (HOST): Metal engineer scientist, data scientist name.
+[2026-11-27 | Jira | 767.2s-772.8s] MEET PARTICIPANT: So muji ka kana partica maine aapke company kisar approach kiya maine is business analyst.
+[2026-11-27 | Jira | 767.3s-796.2s] YOU (HOST): So muji kapana partica meni aapke company kisat approach kia menace business analyst is your maritime meta business analyst in case our discussion kia ki meri remark mesa idea kia akmuji is a push banakar de sakti okia which is a developer sakti okia model vagira to business analyst nikapia meri sub communicate kia mena mera idea business analyst kisat share kia ki muje sa project
+[2026-11-27 | Jira | 773.8s-776.5s] MEET PARTICIPANT: Ajo Mariti mete business analyst.
+[2026-11-27 | Jira | 776.8s-778.2s] MEET PARTICIPANT: In case our discussion kiya.
+[2026-11-27 | Jira | 778.6s-779.7s] MEET PARTICIPANT: He made remark my SIDI.
+[2026-11-27 | Jira | 779.7s-781.4s] MEET PARTICIPANT: Kiya aap muji.
+[2026-11-27 | Jira | 781.8s-784.0s] MEET PARTICIPANT: Isa puch banakar de sakte okya.
+[2026-11-27 | Jira | 784.7s-784.9s] MEET PARTICIPANT: Puch a.
+[2026-11-27 | Jira | 785.9s-787.8s] MEET PARTICIPANT: Isa developed or sakte okya model vagira.
+[2026-11-27 | Jira | 788.3s-791.0s] MEET PARTICIPANT: So business analyst nikapia may saap communicate kiya.
+[2026-11-27 | Jira | 791.4s-796.2s] MEET PARTICIPANT: Many Mira idea business analyst is a chair Kia Kimu Jaisa project.
+[2026-11-27 | Jira | 796.2s-809.1s] MEET PARTICIPANT: Yeah, it's a model Banakar Chaiyapse the business analyst na ye sub cheese a licker akai s an a key receipt Unga communication whoever hame orally batadia.
+[2026-11-27 | Jira | 797.3s-824.2s] YOU (HOST): It's a model Banakar Chaiyapse to business analysts na ye sub chisen licker akai SA niki receipt Unga communication whoever hame orally batadia ye sub chisen document o tae a client ka use case ka requirement ka was according different files create karta business analyst or wo cheesy I may jira mad karta
+[2026-11-27 | Jira | 809.4s-821.1s] MEET PARTICIPANT: Yes up cheese a document of that a client ka use case K requirement guy was according different files create karta business analyst or wove cheese a
+[2026-11-27 | Jira | 822.5s-824.2s] MEET PARTICIPANT: I mean Jira may add Karta.
+[2026-11-27 | Jira | 825.6s-826.1s] MEET PARTICIPANT: Kika.
+[2026-11-27 | Jira | 827.4s-828.1s] YOU (HOST): Client cook.
+[2026-11-27 | Jira | 827.4s-828.2s] MEET PARTICIPANT: Client cook.
+[2026-11-27 | Jira | 828.1s-830.2s] YOU (HOST): I expected a what's up?
+[2026-11-27 | Jira | 828.2s-832.1s] MEET PARTICIPANT: I expected a what's up to the detail mainly correct.
+[2026-11-27 | Jira | 830.7s-831.5s] YOU (HOST): She's a detailed me.
+[2026-11-27 | Jira | 831.5s-834.0s] YOU (HOST): Lick it up there who say user story bolte again.
+[2026-11-27 | Jira | 832.1s-833.1s] MEET PARTICIPANT: I will say user story.
+[2026-11-27 | Jira | 833.1s-833.5s] MEET PARTICIPANT: Bolte again.
+[2026-11-27 | Jira | 833.9s-836.0s] MEET PARTICIPANT: I'm detail my putting a sub cheese one by one.
+[2026-11-27 | Jira | 834.1s-836.1s] YOU (HOST): Detail me putting a sub cheese one by one.
+[2026-11-27 | Jira | 837.6s-840.3s] MEET PARTICIPANT: So we use the story key for me is up to the lick.
+[2026-11-27 | Jira | 837.6s-841.1s] YOU (HOST): So who use the story key form may use sub cheese in lick it up there sir.
+[2026-11-27 | Jira | 840.3s-845.7s] MEET PARTICIPANT: Yeah, cookie after naiva gira or fill who use the story of co-assigned with that.
+[2026-11-27 | Jira | 842.0s-845.7s] YOU (HOST): Yeah cookie after naivagira or feel who use the story of co-assigned with that.
+[2026-11-27 | Jira | 846.3s-847.7s] MEET PARTICIPANT: Yaniki aka task.
+[2026-11-27 | Jira | 846.3s-849.8s] YOU (HOST): Yaniki apka task apus task become karteo.
+[2026-11-27 | Jira | 850.8s-856.1s] YOU (HOST): Kam honiki baat me who say reporting karteo which or you complete workflow.
+[2026-11-27 | Jira | 850.8s-852.9s] MEET PARTICIPANT: Kamhoniki Bahamil say reporting karteo.
+[2026-11-27 | Jira | 853.6s-856.1s] MEET PARTICIPANT: Which or of course you complete workflow.
+[2026-11-27 | Jira | 857.0s-872.6s] YOU (HOST): the way Jira handle karta okay Jira tool handle karta so use case clear a sabiko key actual use case kisable there yes sir okay so it is just one concept
+[2026-11-27 | Jira | 857.0s-858.9s] MEET PARTICIPANT: The way Jira handle karta.
+[2026-11-27 | Jira | 860.4s-862.0s] MEET PARTICIPANT: Jira tool handle karta.
+[2026-11-27 | Jira | 862.5s-866.8s] MEET PARTICIPANT: So use case clear a sabiko key actual use case kisable there.
+[2026-11-27 | Jira | 869.4s-869.8s] MEET PARTICIPANT: Yes, Sir.
+[2026-11-27 | Jira | 870.1s-872.6s] MEET PARTICIPANT: OK, so it is just one concept.
+[2026-11-27 | Jira | 874.2s-877.5s] YOU (HOST): Ki Jobi ako kiakam karnai functionality.
+[2026-11-27 | Jira | 875.1s-877.5s] MEET PARTICIPANT: Joby ako chakam karnai functionality.
+[2026-11-27 | Jira | 877.5s-891.9s] YOU (HOST): For example, a girl muja recharge karnai to mira client boliga ki muja isa platform provide karo ki gisse end user sibun ka mobile number at the ringe bank UPI provider ringe or plans select ringe.
+[2026-11-27 | Jira | 877.5s-891.9s] MEET PARTICIPANT: For example, a girl would recharge karnai to mirror client boligaki mujesa platform provide karo kijis say in user sirbun ka mobile number at the ring a bank UPI provide karangi or plan silicarangi.
+[2026-11-27 | Jira | 892.9s-896.9s] MEET PARTICIPANT: Yeah, Unkar Recharge Hodaiga to a cowgun killing a use case.
+[2026-11-27 | Jira | 893.0s-894.7s] YOU (HOST): Yeah, unka recharge ho jaiga.
+[2026-11-27 | Jira | 895.0s-897.0s] YOU (HOST): So ye kaoga unkili a use case.
+[2026-11-27 | Jira | 897.4s-903.8s] YOU (HOST): Abispe AI ka to rolling a liking mostly in every application.
+[2026-11-27 | Jira | 897.4s-903.8s] MEET PARTICIPANT: I wish me a car to rolling a liking mostly in every application.
+[2026-11-27 | Jira | 904.9s-915.1s] MEET PARTICIPANT: AI ka use horai, for example, agar, how many Instagram kai, consider ki example to pale deku hum sir pwap a post ad kar sakte de.
+[2026-11-27 | Jira | 904.9s-915.0s] YOU (HOST): AI can use hora, for example, other, how many Instagram kai consider key example to play the coham sir pop a post ad kersak today.
+[2026-11-27 | Jira | 915.7s-918.8s] YOU (HOST): Insta pay post videos with graya real share girl.
+[2026-11-27 | Jira | 915.7s-918.8s] MEET PARTICIPANT: Insta pay post videos vugira ya real share karo.
+[2026-11-27 | Jira | 919.5s-925.1s] MEET PARTICIPANT: Ab AI ka advancement kesa oge, wo upkili caption generate karke this data.
+[2026-11-27 | Jira | 920.3s-925.1s] YOU (HOST): AI can advancement case out there who up killing caption generate karke this data.
+[2026-11-27 | Jira | 925.5s-931.3s] MEET PARTICIPANT: Wapko audio according to your post, wapko audio be suggest kartai.
+[2026-11-27 | Jira | 925.5s-930.8s] YOU (HOST): Wapko audio according to your post
+[2026-11-27 | Jira | 932.7s-937.8s] YOU (HOST): So you can use of the AI OK or a type of use case here.
+[2026-11-27 | Jira | 932.7s-937.7s] MEET PARTICIPANT: So you can use of the AI OK or a type of use case here.
+[2026-11-27 | Jira | 941.8s-943.2s] YOU (HOST): To be yeah.
+[2026-11-27 | Jira | 941.8s-943.2s] MEET PARTICIPANT: To be yeah.
+[2026-11-27 | Jira | 944.3s-947.1s] YOU (HOST): So one important part can be.
+[2026-11-27 | Jira | 944.3s-947.1s] MEET PARTICIPANT: So one important part can be.
+[2026-11-27 | Jira | 948.6s-949.6s] YOU (HOST): You don't mirror work.
+[2026-11-27 | Jira | 948.6s-949.6s] MEET PARTICIPANT: You don't mirror work.
+[2026-11-27 | Jira | 952.0s-954.5s] YOU (HOST): Yes, I didn't make some hoga hosa.
+[2026-11-27 | Jira | 952.0s-954.5s] MEET PARTICIPANT: Yes, I did make some hoga hosa.
+[2026-11-27 | Jira | 956.8s-962.0s] YOU (HOST): You do much task me like PPT sorry end user file upload karega.
+[2026-11-27 | Jira | 956.8s-962.0s] MEET PARTICIPANT: You do much task me like PPT sorry end user file upload karega.
+[2026-11-27 | Jira | 962.5s-965.9s] YOU (HOST): Or up go PPT by output miligar.
+[2026-11-27 | Jira | 962.5s-965.9s] MEET PARTICIPANT: Or up go PPT by output miligar.
+[2026-11-27 | Jira | 966.3s-968.1s] YOU (HOST): He didn't make complete also take.
+[2026-11-27 | Jira | 966.3s-968.2s] MEET PARTICIPANT: He didn't make complete also take.
+[2026-11-27 | Jira | 970.5s-972.0s] YOU (HOST): Is it practically possible?
+[2026-11-27 | Jira | 970.6s-972.0s] MEET PARTICIPANT: Is it practically possible?
+[2026-11-27 | Jira | 972.8s-974.1s] YOU (HOST): No, no, no.
+[2026-11-27 | Jira | 972.8s-974.2s] MEET PARTICIPANT: No, no, no.
+[2026-11-27 | Jira | 974.4s-976.2s] MEET PARTICIPANT: Okay, I'm work.
+[2026-11-27 | Jira | 974.4s-976.2s] YOU (HOST): Okay, I'm work.
+[2026-11-27 | Jira | 976.2s-979.9s] MEET PARTICIPANT: Go set divide karte kimira pale apart, do star part.
+[2026-11-27 | Jira | 976.2s-976.7s] YOU (HOST): Go set.
+[2026-11-27 | Jira | 977.4s-980.0s] YOU (HOST): Divide karte kimira pale apart, do star part.
+[2026-11-27 | Jira | 982.0s-986.3s] YOU (HOST): So, it's a let's say key Mira, you fella work a second work in it.
+[2026-11-27 | Jira | 982.0s-986.3s] MEET PARTICIPANT: So, it's a let's say key Mira, you fella work a second work in it.
+[2026-11-27 | Jira | 986.8s-989.5s] YOU (HOST): Third work it I'll be made just a vague language use color.
+[2026-11-27 | Jira | 986.8s-989.5s] MEET PARTICIPANT: Third work a be made just a vague language use color.
+[2026-11-27 | Jira | 989.5s-997.3s] YOU (HOST): Okay, technical words may have to use Nikia just as a vague language keyword calm technical terms.
+[2026-11-27 | Jira | 989.5s-1012.8s] MEET PARTICIPANT: Okay, technical words may have to use Nikia just as a vague language keyword calm technical terms be hamagi pading a Let's say I say multiple calm hair up kitty me Up ye complete karnaki let's say moody chai two years one year One to two year
+[2026-11-27 | Jira | 997.3s-1002.8s] YOU (HOST): Be hamagi pading a of let's say I say multiple calm hair up kitty me.
+[2026-11-27 | Jira | 1005.0s-1012.8s] YOU (HOST): Up a complete karnaki let's say moody chai two years one year one to two year
+[2026-11-27 | Jira | 1017.4s-1017.5s] MEET PARTICIPANT: Okay.
+[2026-11-27 | Jira | 1017.4s-1017.8s] YOU (HOST): Okay.
+[2026-11-27 | Jira | 1017.5s-1018.7s] MEET PARTICIPANT: Okay, it's not Mirakami.
+[2026-11-27 | Jira | 1017.8s-1018.9s] YOU (HOST): Okay, now Mira Kama.
+[2026-11-27 | Jira | 1019.6s-1021.1s] YOU (HOST): Yay, complete karnikili.
+[2026-11-27 | Jira | 1019.7s-1021.1s] MEET PARTICIPANT: Yay, complete karnikili.
+[2026-11-27 | Jira | 1021.1s-1023.2s] MEET PARTICIPANT: Mere team co come say come.
+[2026-11-27 | Jira | 1021.1s-1023.2s] YOU (HOST): Mere team co come say come.
+[2026-11-27 | Jira | 1023.3s-1024.8s] YOU (HOST): Let's say six months like a guy.
+[2026-11-27 | Jira | 1023.3s-1024.9s] MEET PARTICIPANT: Let's say six months like a guy.
+[2026-11-27 | Jira | 1024.8s-1026.0s] YOU (HOST): Yeah, one year lagga.
+[2026-11-27 | Jira | 1024.9s-1027.5s] MEET PARTICIPANT: Yeah, one year lagaya, two years.
+[2026-11-27 | Jira | 1026.3s-1027.5s] YOU (HOST): Yeah, two years.
+[2026-11-27 | Jira | 1028.2s-1028.6s] YOU (HOST): Okay.
+[2026-11-27 | Jira | 1028.3s-1028.6s] MEET PARTICIPANT: Okay.
+[2026-11-27 | Jira | 1030.8s-1031.6s] YOU (HOST): To be.
+[2026-11-27 | Jira | 1030.9s-1031.6s] MEET PARTICIPANT: To a be.
+[2026-11-27 | Jira | 1034.7s-1041.3s] MEET PARTICIPANT: Client to her.
+[2026-11-27 | Jira | 1037.8s-1041.3s] YOU (HOST): Client to her.
+[2026-11-27 | Jira | 1043.0s-1044.3s] YOU (HOST): So easily make car.
+[2026-11-27 | Jira | 1043.0s-1044.3s] MEET PARTICIPANT: So easily make car.
+[2026-11-27 | Jira | 1064.3s-1065.5s] YOU (HOST): I'll be considered a row.
+[2026-11-27 | Jira | 1064.3s-1065.5s] MEET PARTICIPANT: I'll be considered the row.
+[2026-11-27 | Jira | 1065.5s-1066.7s] YOU (HOST): Yeah, cut your project.
+[2026-11-27 | Jira | 1065.5s-1066.7s] MEET PARTICIPANT: Yeah, cut your project.
+[2026-11-27 | Jira | 1068.0s-1070.3s] YOU (HOST): You project Alega two years, OK?
+[2026-11-27 | Jira | 1068.0s-1070.3s] MEET PARTICIPANT: You project Alega two years, OK.
+[2026-11-27 | Jira | 1073.4s-1074.2s] YOU (HOST): Two years.
+[2026-11-27 | Jira | 1073.4s-1074.2s] MEET PARTICIPANT: Two years.
+[2026-11-27 | Jira | 1075.2s-1076.5s] YOU (HOST): Up directly client name.
+[2026-11-27 | Jira | 1075.2s-1084.6s] MEET PARTICIPANT: Up directly client name I let's say when 2026 child right OK directly or 2028 many push Nevala.
+[2026-11-27 | Jira | 1076.8s-1077.7s] YOU (HOST): I let's say.
+[2026-11-27 | Jira | 1079.2s-1080.6s] YOU (HOST): 2026 child, right?
+[2026-11-27 | Jira | 1080.9s-1084.6s] YOU (HOST): OK, directly or 2028 many push navala.
+[2026-11-27 | Jira | 1085.0s-1085.8s] YOU (HOST): Mira come who gay.
+[2026-11-27 | Jira | 1085.0s-1085.8s] MEET PARTICIPANT: Mira come who gay.
+[2026-11-27 | Jira | 1085.8s-1090.6s] YOU (HOST): Yeah, you may not go which work with the other.
+[2026-11-27 | Jira | 1085.8s-1090.6s] MEET PARTICIPANT: Yeah, you may not go which work with the other.
+[2026-11-27 | Jira | 1090.9s-1091.6s] YOU (HOST): What task?
+[2026-11-27 | Jira | 1090.9s-1091.6s] MEET PARTICIPANT: What task?
+[2026-11-27 | Jira | 1091.6s-1093.9s] YOU (HOST): Why are you directly do salt?
+[2026-11-27 | Jira | 1091.6s-1095.1s] MEET PARTICIPANT: Why are you directly do salt ki badmi?
+[2026-11-27 | Jira | 1096.2s-1097.5s] YOU (HOST): So easily.
+[2026-11-27 | Jira | 1096.2s-1101.8s] MEET PARTICIPANT: So easily a.
+[2026-11-27 | Jira | 1101.8s-1103.3s] YOU (HOST): Amara Jitna be worker.
+[2026-11-27 | Jira | 1101.8s-1103.3s] MEET PARTICIPANT: Amara Jitna be worker.
+[2026-11-27 | Jira | 1104.6s-1106.4s] YOU (HOST): I'm distribute.
+[2026-11-27 | Jira | 1104.6s-1106.4s] MEET PARTICIPANT: I'm distribute.
+[2026-11-27 | Jira | 1110.4s-1111.2s] YOU (HOST): In days.
+[2026-11-27 | Jira | 1110.4s-1111.2s] MEET PARTICIPANT: In days.
+[2026-11-27 | Jira | 1116.8s-1118.6s] YOU (HOST): 1 to 15 days.
+[2026-11-27 | Jira | 1116.8s-1118.6s] MEET PARTICIPANT: 1 to 15 days.
+[2026-11-27 | Jira | 1125.7s-1129.1s] YOU (HOST): Then 16 to 30 days.
+[2026-11-27 | Jira | 1125.7s-1129.1s] MEET PARTICIPANT: Then 16 to 30 days.
+[2026-11-27 | Jira | 1131.9s-1134.6s] YOU (HOST): 31 to 45 days.
+[2026-11-27 | Jira | 1131.9s-1134.6s] MEET PARTICIPANT: 31 to 45 days.
+[2026-11-27 | Jira | 1134.7s-1137.0s] YOU (HOST): OK, so you don't duration it.
+[2026-11-27 | Jira | 1134.7s-1137.0s] MEET PARTICIPANT: OK, so you don't duration it.
+[2026-11-27 | Jira | 1137.6s-1143.6s] YOU (HOST): Pele pandaradin ka hoske baadme next 15 days, next 15 days.
+[2026-11-27 | Jira | 1137.6s-1143.6s] MEET PARTICIPANT: Pele pandaradin ka uske bad me next 15 days, next 15 days.
+[2026-11-27 | Jira | 1146.8s-1148.1s] YOU (HOST): Is a bolt a sprint.
+[2026-11-27 | Jira | 1146.8s-1150.9s] MEET PARTICIPANT: Is a bolt a sprint is a bolt a sprint.
+[2026-11-27 | Jira | 1149.2s-1150.9s] YOU (HOST): Is a bolt a sprint.
+[2026-11-27 | Jira | 1151.3s-1153.1s] YOU (HOST): This is our first technical world.
+[2026-11-27 | Jira | 1151.3s-1153.1s] MEET PARTICIPANT: This is our first technical world.
+[2026-11-27 | Jira | 1163.0s-1165.2s] YOU (HOST): Is a bolt a sprint key.
+[2026-11-27 | Jira | 1163.0s-1165.2s] MEET PARTICIPANT: Is a bolt a sprint key.
+[2026-11-27 | Jira | 1165.2s-1167.2s] YOU (HOST): We are working in the sprint.
+[2026-11-27 | Jira | 1165.2s-1167.2s] MEET PARTICIPANT: We are working in the sprint.
+[2026-11-27 | Jira | 1168.3s-1172.2s] MEET PARTICIPANT: Or a working class style of time framework with that.
+[2026-11-27 | Jira | 1173.2s-1177.3s] YOU (HOST): you have to work on.
+[2026-11-27 | Jira | 1176.0s-1177.3s] MEET PARTICIPANT: You have to work on.
+[2026-11-27 | Jira | 1179.0s-1180.3s] MEET PARTICIPANT: Agile or.
+[2026-11-27 | Jira | 1179.0s-1180.3s] YOU (HOST): Agile or.
+[2026-11-27 | Jira | 1186.2s-1187.4s] MEET PARTICIPANT: Scrum or Kanban.
+[2026-11-27 | Jira | 1186.3s-1187.4s] YOU (HOST): Scrum or Kanban.
+[2026-11-27 | Jira | 1190.5s-1196.0s] MEET PARTICIPANT: He is a guy to the deep mediking young agile scrum Kanban a guy.
+[2026-11-27 | Jira | 1190.5s-1197.8s] YOU (HOST): It is a guy to the deep mediking him agile scrum Kanban, you can fill up.
+[2026-11-27 | Jira | 1196.7s-1198.5s] MEET PARTICIPANT: Philal.
+[2026-11-27 | Jira | 1199.2s-1209.1s] YOU (HOST): Ki hamara ja worker who both dilta telegam ki dosa al teensa jubi apka project project ka duration let's say key three years, five years.
+[2026-11-27 | Jira | 1199.2s-1228.6s] MEET PARTICIPANT: Ki hamara ja worker who both dev ta telegam ki dosa al teens are jubi apka project project ka duration let's say key three years five years kitna be hosa taia depends on your functionality use cases whose kiu peri duration depend like that so we hamara ja work wo humne total 15 days of actual me care at that two weeks print right there
+[2026-11-27 | Jira | 1210.2s-1216.2s] YOU (HOST): Kidna be hosa taia depends on your functionality use cases whose cooperate duration depend right there.
+[2026-11-27 | Jira | 1218.8s-1219.3s] YOU (HOST): To be.
+[2026-11-27 | Jira | 1221.2s-1222.2s] YOU (HOST): Hamara ja worker.
+[2026-11-27 | Jira | 1222.3s-1228.6s] YOU (HOST): Wahamne total 15 days of actual me care at that two weeks print right there.
+[2026-11-27 | Jira | 1231.5s-1234.5s] YOU (HOST): two weeks standard sprint.
+[2026-11-27 | Jira | 1231.5s-1234.5s] MEET PARTICIPANT: Two weeks standard sprint.
+[2026-11-27 | Jira | 1235.3s-1237.1s] YOU (HOST): Which company make three weeks sky.
+[2026-11-27 | Jira | 1235.3s-1237.1s] MEET PARTICIPANT: Which company made three weeks guy.
+[2026-11-27 | Jira | 1238.8s-1240.4s] YOU (HOST): Which company may four weeks sky.
+[2026-11-27 | Jira | 1238.8s-1240.4s] MEET PARTICIPANT: Which company made four weeks guy.
+[2026-11-27 | Jira | 1244.1s-1252.9s] YOU (HOST): Like in up, sprint kidney.
+[2026-11-27 | Jira | 1244.1s-1247.2s] MEET PARTICIPANT: Like in up, up, sprint kidneyed sky.
+[2026-11-27 | Jira | 1249.8s-1250.5s] MEET PARTICIPANT: Dovika.
+[2026-11-27 | Jira | 1253.2s-1253.9s] YOU (HOST): Dovika.
+[2026-11-27 | Jira | 1258.7s-1294.4s] YOU (HOST): Monday ko apkas sprint start ogea TK Monday Tuesday Wednesday Thursday or Friday Up come Monday ko sprint start ogea Saturday Sunday kam nahi kartyam sir five working days retire to Mera sprint cup kata muga
+[2026-11-27 | Jira | 1258.7s-1260.9s] MEET PARTICIPANT: Monday ko abkas.
+[2026-11-27 | Jira | 1262.3s-1263.5s] MEET PARTICIPANT: Sprint start okay.
+[2026-11-27 | Jira | 1277.2s-1282.0s] MEET PARTICIPANT: Monday, Tuesday, Wednesday, Thursday or Friday.
+[2026-11-27 | Jira | 1283.7s-1285.7s] MEET PARTICIPANT: Up come Monday ko sprint start okay.
+[2026-11-27 | Jira | 1286.7s-1288.6s] MEET PARTICIPANT: Saturday, Sunday kam naikar tiam.
+[2026-11-27 | Jira | 1289.4s-1291.1s] MEET PARTICIPANT: Sir five working days retire.
+[2026-11-27 | Jira | 1292.7s-1294.4s] MEET PARTICIPANT: So Mera sprint cup katamoga.
+[2026-11-27 | Jira | 1299.4s-1299.5s] YOU (HOST): Okay.
+[2026-11-27 | Jira | 1299.4s-1299.5s] MEET PARTICIPANT: Okay.
+[2026-11-27 | Jira | 1299.5s-1300.9s] YOU (HOST): 10 days working, okay.
+[2026-11-27 | Jira | 1299.5s-1300.9s] MEET PARTICIPANT: 10 days working, okay.
+[2026-11-27 | Jira | 1302.0s-1303.3s] YOU (HOST): Mandako start water.
+[2026-11-27 | Jira | 1302.0s-1303.3s] MEET PARTICIPANT: Monday costar to water.
+[2026-11-27 | Jira | 1304.2s-1305.1s] YOU (HOST): Yeah, five units.
+[2026-11-27 | Jira | 1304.2s-1305.1s] MEET PARTICIPANT: Yeah, five units.
+[2026-11-27 | Jira | 1305.3s-1314.1s] YOU (HOST): One, two, three, four, five or next week of five units, one, two, three, four, five, but love kidney working day total.
+[2026-11-27 | Jira | 1305.3s-1314.1s] MEET PARTICIPANT: One, two, three, four, five or next week of five units, one, two, three, four, five, but love kidney working day total.
+[2026-11-27 | Jira | 1317.7s-1318.7s] YOU (HOST): 10 working days.
+[2026-11-27 | Jira | 1317.7s-1318.5s] MEET PARTICIPANT: 10 working.
+[2026-11-27 | Jira | 1324.1s-1352.4s] YOU (HOST): Okay, so two weeks may a particular task allocated based on your capacity key aapka team sites kitnai five people a 10 people a to us according Joby senior manager bogira ye person ko to the idea rita ki ye kaam kitne Dino me ho satay for example agar muje koi home constructor na
+[2026-11-27 | Jira | 1324.1s-1335.0s] MEET PARTICIPANT: Okay, so two weeks may a particular task allocated based on your capacity.
+[2026-11-27 | Jira | 1335.1s-1339.6s] MEET PARTICIPANT: He apt team sites kitnai, five people and 10 people.
+[2026-11-27 | Jira | 1340.1s-1347.6s] MEET PARTICIPANT: So us according Joby senior manager, Bogira ye person ko to the idea right there, ki ye kaam kitne Dino me ho sat there.
+[2026-11-27 | Jira | 1347.6s-1352.4s] MEET PARTICIPANT: For example, agar muje koi home constructor na.
+[2026-11-27 | Jira | 1353.2s-1355.8s] YOU (HOST): 2 BHK, yeah, 4 BHK constructor, right?
+[2026-11-27 | Jira | 1353.2s-1355.8s] MEET PARTICIPANT: 2 BHK, yeah, 4 BHK constructor, right?
+[2026-11-27 | Jira | 1357.4s-1379.5s] YOU (HOST): Those kaham estimate nikalte, ki usually 8 months laksat time, for you, 8 year laksat time, asam roughly estimate nikalte, where say, ki ye XYZ task, ye complete karne kili meritimko, let's say, three days lagiga, four days lagiga, so us according, hum task add karte.
+[2026-11-27 | Jira | 1357.4s-1379.5s] MEET PARTICIPANT: Those kaham estimate nikalte, ki usually 8 months laksat time, for you, 8 year laksat time, asam roughly estimate nikalte, where say, ki ye XYZ task, ye complete karne kili meritimko, let's say, three days lagiga, four days lagiga, so us according, hum task add karte.
+[2026-11-27 | Jira | 1380.8s-1407.9s] YOU (HOST): Likin hummi ka karna per day every 15 days kabadma report karna per day was a report term daily kartiki hummi kia kam kia likin escape at my demo at the pandaradin ki badmi plan to the kana per day ki hummi in pandra last ki pandaradin may not 1514 days may yaniki two weeks or usiko standard language may volteki hummi last print may XY
+[2026-11-27 | Jira | 1380.8s-1407.9s] MEET PARTICIPANT: Likin hummi ka karna per day every 15 days kabadma report karna per day was a report term daily kartiki hummi kia kam kia likin escape at my demo at the pandaradin kabadma plan to dikhana per day ki hummi in pandra last ki pandaradin may not 1514 days may yaniki two weeks or usiko standard language may volteki hummi last print may XY
+[2026-11-27 | Jira | 1408.9s-1438.2s] YOU (HOST): They'll come here you show karna for that client go Those sprinka concept clear is a Biko sprint kissable there Yes, sir, yes, spring ha sprint much love care a particular duration, okay, you mirror Consider for okay, this is my sprint Okay Sprint one
+[2026-11-27 | Jira | 1408.9s-1409.7s] MEET PARTICIPANT: They'll come here.
+[2026-11-27 | Jira | 1410.1s-1411.5s] MEET PARTICIPANT: You show Karna for that client.
+[2026-11-27 | Jira | 1413.8s-1417.1s] MEET PARTICIPANT: So sprinka concept clear is a big sprint kissable there.
+[2026-11-27 | Jira | 1419.6s-1420.0s] MEET PARTICIPANT: Yes, sir.
+[2026-11-27 | Jira | 1420.7s-1423.2s] MEET PARTICIPANT: Yes, spring has pretty much love.
+[2026-11-27 | Jira | 1423.2s-1425.5s] MEET PARTICIPANT: Yeah, a particular duration.
+[2026-11-27 | Jira | 1426.3s-1427.2s] MEET PARTICIPANT: Okay, you mirror.
+[2026-11-27 | Jira | 1429.7s-1431.8s] MEET PARTICIPANT: Consider for okay, this is my sprint.
+[2026-11-27 | Jira | 1434.7s-1435.2s] MEET PARTICIPANT: Okay.
+[2026-11-27 | Jira | 1437.2s-1438.2s] MEET PARTICIPANT: Sprint one.
+[2026-11-27 | Jira | 1439.8s-1442.2s] YOU (HOST): Abham Nay Maripas total.
+[2026-11-27 | Jira | 1439.8s-1442.2s] MEET PARTICIPANT: Abham Nay may pass total.
+[2026-11-27 | Jira | 1442.2s-1443.0s] YOU (HOST): Let's say key.
+[2026-11-27 | Jira | 1442.2s-1443.0s] MEET PARTICIPANT: Let's say key.
+[2026-11-27 | Jira | 1443.9s-1445.5s] YOU (HOST): One two thousand workers.
+[2026-11-27 | Jira | 1443.9s-1445.5s] MEET PARTICIPANT: One two thousand worker.
+[2026-11-27 | Jira | 1449.2s-1450.5s] YOU (HOST): Maripas total.
+[2026-11-27 | Jira | 1449.2s-1450.5s] MEET PARTICIPANT: May fast total.
+[2026-11-27 | Jira | 1452.1s-1453.9s] YOU (HOST): One to one thousand works.
+[2026-11-27 | Jira | 1452.1s-1453.9s] MEET PARTICIPANT: One to one thousand works.
+[2026-11-27 | Jira | 1455.4s-1456.8s] YOU (HOST): Abham Nikia Kiaki.
+[2026-11-27 | Jira | 1455.4s-1456.8s] MEET PARTICIPANT: Abham Nikia Kiaki.
+[2026-11-27 | Jira | 1457.5s-1459.7s] YOU (HOST): Based on your team.
+[2026-11-27 | Jira | 1457.5s-1459.7s] MEET PARTICIPANT: Based on your team.
+[2026-11-27 | Jira | 1460.7s-1461.5s] YOU (HOST): Insights.
+[2026-11-27 | Jira | 1460.7s-1461.5s] MEET PARTICIPANT: Insights.
+[2026-11-27 | Jira | 1461.8s-1463.6s] YOU (HOST): Kick it up engineer.
+[2026-11-27 | Jira | 1461.8s-1463.6s] MEET PARTICIPANT: Kick it up engineer.
+[2026-11-27 | Jira | 1463.6s-1466.3s] YOU (HOST): So data science data scientist kid name.
+[2026-11-27 | Jira | 1463.6s-1466.3s] MEET PARTICIPANT: So data science data scientist kid name.
+[2026-11-27 | Jira | 1469.4s-1473.9s] YOU (HOST): Aapne analysis kia Aapne means up to be senior manager analysis kia.
+[2026-11-27 | Jira | 1469.5s-1473.5s] MEET PARTICIPANT: Analysis Kia Apla means up to be senior manager analysis.
+[2026-11-27 | Jira | 1476.1s-1477.4s] YOU (HOST): Or up.
+[2026-11-27 | Jira | 1476.1s-1477.4s] MEET PARTICIPANT: Or up.
+[2026-11-27 | Jira | 1477.5s-1477.7s] YOU (HOST): Yeah.
+[2026-11-27 | Jira | 1477.5s-1477.7s] MEET PARTICIPANT: Yeah.
+[2026-11-27 | Jira | 1477.7s-1482.3s] YOU (HOST): The current screen may hum.
+[2026-11-27 | Jira | 1477.7s-1482.3s] MEET PARTICIPANT: The current screen may hum.
+[2026-11-27 | Jira | 1484.9s-1487.3s] YOU (HOST): Let's say key is seven task.
+[2026-11-27 | Jira | 1484.9s-1487.3s] MEET PARTICIPANT: Let's say key is seven task.
+[2026-11-27 | Jira | 1490.7s-1497.3s] YOU (HOST): Yeah, first task add here second task add clear essay total seven task add Kia.
+[2026-11-27 | Jira | 1490.7s-1492.5s] MEET PARTICIPANT: Yeah, first task at here.
+[2026-11-27 | Jira | 1493.0s-1497.3s] MEET PARTICIPANT: Second task at here is a total seven task at here.
+[2026-11-27 | Jira | 1498.0s-1499.5s] YOU (HOST): in the future.
+[2026-11-27 | Jira | 1499.5s-1501.0s] YOU (HOST): Abhamara goal character.
+[2026-11-27 | Jira | 1504.1s-1511.0s] YOU (HOST): 10 days may Jitna be calm humko allocate Kia sprint one may who say anyhow complete Kanai.
+[2026-11-27 | Jira | 1504.1s-1514.5s] MEET PARTICIPANT: 10 days may Jitna be calm humko allocate Kia sprint one may who say anyhow complete Kanai who say anyhow complete Kanai.
+[2026-11-27 | Jira | 1512.2s-1514.5s] YOU (HOST): who say anyhow complete Kanai.
+[2026-11-27 | Jira | 1515.8s-1518.8s] YOU (HOST): Abia Jubi manager senior manager.
+[2026-11-27 | Jira | 1515.8s-1518.8s] MEET PARTICIPANT: Abia Jubi manager senior manager.
+[2026-11-27 | Jira | 1519.0s-1520.1s] MEET PARTICIPANT: Yes, Aniki
+[2026-11-27 | Jira | 1526.0s-1527.9s] YOU (HOST): To the ratio, get a standard set of that.
+[2026-11-27 | Jira | 1526.0s-1547.4s] MEET PARTICIPANT: to the ratio we get a standard set of that about one day may keep me hours compass of you how many hours you can work eight hours right according to at least Indian lots of a gun ticket it
+[2026-11-27 | Jira | 1531.1s-1531.5s] YOU (HOST): About.
+[2026-11-27 | Jira | 1533.5s-1536.0s] YOU (HOST): One day may get me our compass of you.
+[2026-11-27 | Jira | 1536.4s-1537.8s] YOU (HOST): How many hours you can work?
+[2026-11-27 | Jira | 1540.8s-1545.7s] YOU (HOST): Eight hours right according to at least Indian lots of a gun ticket.
+[2026-11-27 | Jira | 1547.0s-1547.4s] YOU (HOST): Eight.

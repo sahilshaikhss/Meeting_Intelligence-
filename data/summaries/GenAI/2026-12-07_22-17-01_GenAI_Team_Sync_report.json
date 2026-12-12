@@ -1,0 +1,318 @@
+{
+  "meeting_summary": "The GenAI team sync covered a comprehensive range of topics including recording setup with OBS Studio, automation of peer review processes using Claude.md skills, and the adoption of semantic search for validation. The team explored ontology and knowledge graph concepts to better organize domain knowledge, selecting Neo4j as the primary graph database and integrating LLMs with knowledge graphs for AI applications. Discussions also focused on data extraction from research reports using Python, handling complex tables, and generating key insights such as strengths and weaknesses. The meeting concluded with plans for completing project code, using Due Diligence Questionnaires as input, generating heat maps, and establishing a robust technical architecture involving Python services, LangGraph, SQLite, and Neo4j, alongside detailed documentation and project setup guidance.",
+  "key_discussions": [
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "22.5s-47.0s",
+      "topic": "Recording Setup",
+      "discussion": "Discussed using OBS Studio for recording sessions with specific parameters to ensure proper recording within the cloud ecosystem."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "74.2s-100.9s",
+      "topic": "Self-effort and Project Work",
+      "discussion": "Emphasized the need for individuals to contribute actively to the project beyond what others do, highlighting that some tasks are outside the syllabus."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "411.5s-436.8s",
+      "topic": "Claude.md Files and Skills",
+      "discussion": "Explained the structure and purpose of Claude.md files, including skills, agents, and how they automate tasks like peer reviews and validations."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "568.1s-579.9s",
+      "topic": "Automation of Peer Review",
+      "discussion": "Described how peer review processes can be automated using skills that activate on specific triggers like PR reviews, improving workflow efficiency."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "721.2s-750.3s",
+      "topic": "Semantic Search Validation",
+      "discussion": "Discussed the use of semantic search to automatically validate code and tasks based on names and descriptions, reducing manual effort."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "908.1s-935.1s",
+      "topic": "Project folder structure and commit messages",
+      "discussion": "Discussed the organization of skills in folders and the use of commit messages and markdown files like skills.md and claude.md to document skills."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1084.5s-1107.1s",
+      "topic": "Claude.md file functionality",
+      "discussion": "Explained that claude.md loads context automatically into every conversation and can be configured to use strict TypeScript mode."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1195.0s-1218.8s",
+      "topic": "Introduction to ontology",
+      "discussion": "Introduced ontology, differentiating it from oncology, and described it as a structured definition of entities within a domain."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1253.9s-1367.0s",
+      "topic": "Ontology and its importance in knowledge organization",
+      "discussion": "Discussed ontology as a blueprint for organizing domain knowledge including entities, properties, relationships, and rules, and highlighted RAG's limitations in handling connections and relations."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1592.7s-1669.5s",
+      "topic": "Knowledge graph explanation",
+      "discussion": "Explained knowledge graph as a data model representing real-world information through entities and relationships, populating the structure defined by ontology with actual data."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1680.7s-1809.4s",
+      "topic": "Ontology and Knowledge Graph Design",
+      "discussion": "Explained ontology as a database schema and knowledge graph as a database storing interconnected records with semantic rules. Discussed examples involving doctors, patients, medicines, and diseases to illustrate the structure."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1814.4s-1890.4s",
+      "topic": "Graph-Based Data Structures",
+      "discussion": "Described graph-based data structures and their components such as nodes and edges. Introduced the concept of graph flags and how knowledge graphs can be used to generate AI responses."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1901.0s-2016.5s",
+      "topic": "Integration of LLM and Knowledge Graphs",
+      "discussion": "Discussed how to structure knowledge and interconnect it using embeddings and vector databases. Introduced the concept of combining LLMs with knowledge graphs to form a graph RAG structure for AI applications."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "2181.9s-2318.7s",
+      "topic": "Graph Database Options",
+      "discussion": "Focused on Neo4j as a primary graph database option and mentioned other alternatives like TigerGraph, Amazon Neptune, Azure Cosmos DB, and Spanner Graph. Discussed suitability and use cases for these databases."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "2401.3s-2545.7s",
+      "topic": "Entity and Relationship Modeling Example",
+      "discussion": "Used a fictional example involving characters and relationships to demonstrate how entities and their connections are modeled in a knowledge graph, including people, locations, and events."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "2546.2s-2595.9s",
+      "topic": "Entities and roles in the system",
+      "discussion": "Explained various characters and roles as entities in the system, using mythological examples like Lakshman, Vishwamitra, and Sita to illustrate relationships and roles."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "2699.2s-2759.5s",
+      "topic": "White coding and AI coding agents",
+      "discussion": "Introduced the concept of 'white coding' as a coding assistant and discussed how AI coding agents should be used effectively, emphasizing the need to understand and work with these tools."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "3017.6s-3161.1s",
+      "topic": "Research report processing and project goals",
+      "discussion": "Described the research reports as the final goal documents and outlined the project objective to generate key takeaways including strengths and weaknesses from these reports using AI and manual processes."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "3185.4s-3445.7s",
+      "topic": "Data extraction and validation process",
+      "discussion": "Discussed the extraction of data from research reports using Python code and the importance of validating extracted text, including handling tables and complex document structures."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "3539.2s-3632.8s",
+      "topic": "Table extraction logic and implementation",
+      "discussion": "Explored challenges in extracting data from tables, including handling uneven columns and bullet points, and confirmed the need to implement correct logic for accurate data extraction."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "3654.7s-3674.9s",
+      "topic": "Project code completion",
+      "discussion": "Host explained that most of the project code is already built and shared the plan to complete the remaining code using prompts."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "3912.0s-3924.3s",
+      "topic": "Due Diligence Questionnaire (DDQ)",
+      "discussion": "Introduced the DDQ as a document that will be used as input in the pipeline for processing research data."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "3982.1s-3996.7s",
+      "topic": "Heat map generation and comparison",
+      "discussion": "Discussed generating heat maps from research data and comparing new heat maps with older gold heat maps to analyze differences."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "4010.0s-4045.0s",
+      "topic": "Querying knowledge graphs",
+      "discussion": "Explained the use of Cypher query language for querying knowledge graphs, analogous to SQL for structured data."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "4103.9s-4126.9s",
+      "topic": "Quality verification and project completion",
+      "discussion": "Verified implementation and fixed quality issues; emphasized the need to complete the project in all aspects."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "4131.4s-4169.2s",
+      "topic": "Knowledge graph design",
+      "discussion": "Plan to create knowledge graphs from all 10 research reports to increase nodes and relationships for better analysis."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "4253.3s-4278.6s",
+      "topic": "Entity relationships and ticket generation",
+      "discussion": "Discussed the creation of nodes and relationships in the knowledge graph and the potential for generating thousands of tickets."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "4303.4s-4347.2s",
+      "topic": "Data ingestion and pipeline",
+      "discussion": "Explained ingestion of DDQ Excel files and other documents into the pipeline as inputs for processing."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "4385.1s-4408.2s",
+      "topic": "Pros and cons generation",
+      "discussion": "Plan to generate pros and cons from the comparison of heat maps and Excel sheet information."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "4468.5s-4488.4s",
+      "topic": "Review and correction process",
+      "discussion": "Described the process for researchers to review, evaluate, and correct data, including editing and recording changes."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "4515.9s-4524.9s",
+      "topic": "Technical Architecture",
+      "discussion": "Discussed Python services system using Kivy, LangGraph, SQLite, and Neo4j as core components."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "4608.2s-4615.5s",
+      "topic": "Knowledge Graph Generation",
+      "discussion": "Explained generating a knowledge graph to draft factor-wise strengths and weaknesses from DDQ input documents."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "5151.7s-5163.8s",
+      "topic": "Project Setup Requirements",
+      "discussion": "Mentioned the need for Neo4j credentials, open embedding models, and OpenAI API keys for project setup."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "5182.2s-5215.3s",
+      "topic": "Documentation and Agent Roles",
+      "discussion": "Discussed documentation detailing the number of agents, their roles, and enriching project flow information."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "5271.1s-5282.6s",
+      "topic": "Application Launch",
+      "discussion": "Described running the application using Streamlit and understanding the workflow."
+    }
+  ],
+  "decisions": [
+    "Use OBS Studio for recording sessions to ensure proper capture of meetings (YOU (HOST), 22.5s-47.0s)",
+    "Implement automation for peer review and validation processes using Claude.md skills files (YOU (HOST), 568.1s-579.9s)",
+    "Adopt semantic search for automatic validation of code and tasks to save manual effort (YOU (HOST), 721.2s-750.3s)",
+    "Use claude.md file to automatically load context into conversations (YOU (HOST), 1084.5s-1107.1s)",
+    "Adopt ontology and knowledge graph concepts to better organize domain knowledge and address RAG limitations (YOU (HOST), 1253.9s-1367.0s and 1592.7s-1669.5s)",
+    "Use Neo4j as the primary graph database for the project (YOU (HOST), 2181.9s-2318.7s)",
+    "Adopt a graph RAG structure combining LLM and knowledge graph for AI application (YOU (HOST), 2017.2s-2045.9s)",
+    "Use Python code with docx exchange library for extracting data from Word files (YOU (HOST), 3269.1s-3291.9s)",
+    "Implement logic to identify tables and handle serial numbers and bullet points correctly during extraction (YOU (HOST), 3446.6s-3503.3s)",
+    "Set up Python 3.12 environment for project setup (YOU (HOST), 2966.5s-2972.8s)",
+    "Host decided to complete the remaining project code using prompts and share progress for validation (3654.7s-3674.9s)",
+    "Due Diligence Questionnaire (DDQ) will be used as a key input document in the pipeline (3912.0s-3924.3s)",
+    "Knowledge graphs will be created from all 10 research reports to enhance nodes and relationships (4131.4s-4169.2s)",
+    "Cypher query language will be used for querying knowledge graphs, similar to SQL for structured data (4010.0s-4045.0s)",
+    "The project implementation was verified and quality issues fixed; project completion is required in all aspects (4103.9s-4126.9s)"
+  ],
+  "blockers_and_issues": [
+    "Need for proper recording setup to avoid issues with session capture",
+    "Manual effort currently required for validation and peer review processes",
+    "RAG approach lacks handling of connections and relations between entities, limiting its effectiveness.",
+    "Vector databases may not accept relationship data, necessitating the use of knowledge graphs to handle relationships effectively.",
+    "Challenges in extracting and aligning data from complex tables and bullet points in research reports",
+    "Manual contribution required for some extraction tasks due to limitations of current AI tools",
+    "Need to validate extracted text to ensure accuracy and proper alignment",
+    "Potential complexity and volume of tickets generated from knowledge graph nodes and relationships could be very large.",
+    "Missing files and incomplete data in Excel and handwritten notes may affect data enrichment and processing."
+  ],
+  "action_items": [
+    {
+      "task": "Set up OBS Studio with correct recording parameters for session recording",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Develop and implement skills files in Claude.md to automate peer review and validation",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Integrate semantic search validation for automatic checking of code and task descriptions",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Create Python environment with version 3.12 for project setup",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Develop and implement logic for table identification and data extraction including handling serial numbers and bullet points",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Use Python docx exchange library to extract text from Word research reports",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Validate extracted text and ensure alignment of key takeaways such as strengths and weaknesses",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Complete the remaining project code and validate once done",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Create knowledge graphs from all 10 research reports",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Ingest DDQ Excel files and other documents into the pipeline",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Generate heat maps and compare with older gold heat maps",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Review and correct researcher inputs and data",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Provide a list of commonly used graph databases with one-liner descriptions based on suitability",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    }
+  ],
+  "metadata": {
+    "department": "GenAI",
+    "project": "GenAI",
+    "meeting_title": "Team Sync",
+    "meeting_date": "2026-12-07",
+    "llm_provider": "azure_openai",
+    "source_transcript": "2026-12-07_22-17-01_GenAI_Team_Sync.txt"
+  }
+}

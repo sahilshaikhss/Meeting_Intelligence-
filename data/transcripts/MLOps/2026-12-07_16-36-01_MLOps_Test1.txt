@@ -1,0 +1,8 @@
+============================================================
+MEETING DATE  : 2026-12-07 (December 07, 2026)
+MEETING TIME  : 16:36:01
+MEETING TITLE : Test1
+AUDIO SOURCE  : e2d91778-a7a0-471b-80fb-efd0f1791d59.wav
+STT ENGINE    : Azure AI Speech (centralindia) (0.01s)
+============================================================
+

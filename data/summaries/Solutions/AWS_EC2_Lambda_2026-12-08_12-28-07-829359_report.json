@@ -1,0 +1,218 @@
+{
+  "meeting_summary": "The meeting series extensively covered the use of AWS SageMaker and AWS Lambda for developing, deploying, and integrating machine learning models. Discussions included creating and managing SageMaker notebook instances, handling model artifacts, and deploying models to endpoints for real-time inference. The team explored AWS Lambda functions for serverless compute, focusing on creating, testing, and integrating Lambda with SageMaker endpoints, including input parameter validation and JSON handling. Challenges such as serialization errors, deployment timeouts, and input formatting were addressed with proposed fixes and error handling improvements. The sessions concluded with plans to leverage SageMaker Studio features, manage EC2 instance types for development, and proceed with deployment and testing of integrated solutions.",
+  "key_discussions": [
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "43.0s-48.7s",
+      "topic": "Introduction to SageMaker",
+      "discussion": "Explained what SageMaker is and why it is required for machine learning model building and deployment."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "71.1s-120.8s",
+      "topic": "SageMaker capabilities",
+      "discussion": "Described SageMaker as a managed AWS service for end-to-end ML development including data preparation, model training, deployment, and monitoring."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "129.3s-212.7s",
+      "topic": "Notebook instance creation",
+      "discussion": "Discussed creating SageMaker notebook instances, opening Jupyter Lab, and installing necessary libraries for development."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "286.5s-379.4s",
+      "topic": "Model artifact management and deployment issues",
+      "discussion": "Covered storing model artifacts, creating inference.py file, handling import errors, and deployment timeout issues."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "721.6s-811.5s",
+      "topic": "AWS Lambda introduction and usage",
+      "discussion": "Introduced AWS Lambda as a serverless compute service to run code without managing servers, focusing on business logic rather than infrastructure."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "921.4s-951.2s",
+      "topic": "Creating Lambda function",
+      "discussion": "Demonstrated selecting Python runtime version and creating a Lambda function."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1008.5s-1036.5s",
+      "topic": "Lambda handler and event input",
+      "discussion": "Discussed Lambda handler function, event input parameter, and processing input data."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1583.4s-1605.4s",
+      "topic": "SageMaker endpoint creation and testing",
+      "discussion": "Discussed writing a simple Lambda function to create and test SageMaker endpoints using boto3."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1788.4s-1800.1s",
+      "topic": "Implementing logic to invoke SageMaker endpoint",
+      "discussion": "Explained implementing the logic to invoke the SageMaker endpoint within the Lambda function."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "2194.5s-2213.0s",
+      "topic": "Parameter types and validation",
+      "discussion": "Clarified expected data types for parameters like age and BMI, emphasizing float or integer types and validation."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "2395.6s-2398.2s",
+      "topic": "SageMaker endpoint integration",
+      "discussion": "Discussed passing JSON input to the SageMaker endpoint and handling the response."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "3030.8s-3051.0s",
+      "topic": "Serialization error",
+      "discussion": "Encountered 'unable to marshal response object' error due to Python set objects not being JSON serializable."
+    }
+  ],
+  "decisions": [
+    "Model successfully deployed to SageMaker endpoint (YOU (HOST), 705.3s-707.7s)",
+    "Use SageMaker endpoint for real-time production integration with front-end applications (YOU (HOST), 609.0s-624.6s)",
+    "Proceed further with AWS Lambda discussion after SageMaker deployment (YOU (HOST), 749.3s-750.3s)",
+    "Use AWS managed runtimes by default, switching to Python 3.13 for Lambda functions (YOU (HOST), 916.7s-919.0s)",
+    "Create Lambda functions using the AWS console selecting runtime and deploying code (YOU (HOST), 921.4s-951.2s)",
+    "Use event.get method to safely retrieve input parameters with default values (YOU (HOST), 1342.1s-1347.3s)",
+    "Deploy and test Lambda functions after code changes to verify execution (YOU (HOST), 1126.4s-1148.7s)",
+    "Use boto3 to create and connect to SageMaker endpoints (YOU (HOST), 1702.5s-1715.6s)",
+    "Implement Lambda function to invoke SageMaker endpoint with input parameters (YOU (HOST), 1788.4s-1800.1s)",
+    "Extract input parameters from event query string or body with validation (YOU (HOST), 1892.1s-1908.2s)",
+    "Expect age and BMI parameters as float or integer types (YOU (HOST), 2194.5s-2213.0s)",
+    "Provide default values for missing parameters in Lambda function (YOU (HOST), 2248.3s-2272.3s)",
+    "Set Lambda function timeout to 30 seconds (YOU (HOST), 2853.0s-2857.9s)",
+    "Use JSON format for input parameters including age, BMI, children, and smoker status (YOU (HOST), 2715.9s-2749.0s)",
+    "Round insurance price prediction to two decimal points before output (YOU (HOST), 2512.4s-2540.4s)",
+    "Deploy code changes and verify deployment before testing (YOU (HOST), 2638.1s-2651.5s)",
+    "Pass parameters via POST request to SageMaker endpoint (YOU (HOST), 2683.5s-2696.9s)",
+    "Decided to convert Python set objects to lists before returning in Lambda function to fix serialization error (YOU (HOST), 3627.3s-3645.2s)",
+    "Agreed to add try-except blocks for better error handling in the Lambda code (YOU (HOST), 3371.0s-3414.8s)",
+    "Plan to deploy code updates after fixing serialization and input formatting issues (YOU (HOST), 3430.9s-3432.5s)",
+    "Decided to test Lambda function with corrected input handling (YOU (HOST), 3834.6s-3853.1s)",
+    "Agreed to create SageMaker domain with single user setup and appropriate execution policies (YOU (HOST), 4209.5s-4217.1s)",
+    "Confirmed stopping and deleting SageMaker notebook instances as part of management (YOU (HOST), 4129.1s-4132.8s)",
+    "Decided to use SageMaker Studio features including Jupyter lab, Canvas, and code editor for development (YOU (HOST), 4293.8s-4336.2s)"
+  ],
+  "blockers_and_issues": [
+    "Import library missing causing deployment timeout issues",
+    "Uncertainty about API creation and missing files in inference.py",
+    "Need to ensure correct IAM role for notebook instance",
+    "Need to handle cases where input parameters are missing or not provided in the event",
+    "Ensuring correct data types (float vs integer) for input parameters before invoking SageMaker endpoint",
+    "Difficulty in correctly decoding JSON response from SageMaker endpoint",
+    "Need to handle Lambda function timeout and retries properly",
+    "Python set objects are not JSON serializable causing marshal errors in Lambda response",
+    "Incorrect input parameter formatting requiring all inputs as strings before conversion",
+    "Missing or incorrect exception handling in Lambda function code",
+    "Exception raised due to incorrect input parameter handling in Lambda function",
+    "Need to ensure correct passing of POST request JSON body and query parameters to avoid errors"
+  ],
+  "action_items": [
+    {
+      "task": "Fix import library issues in inference.py to resolve deployment timeout",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Create and configure SageMaker notebook instances with correct IAM roles",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Integrate SageMaker endpoint with front-end application for real-time production use",
+      "owner": "Front-end team",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Write and test Lambda function to create and invoke SageMaker endpoint with input parameters",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Implement input parameter extraction and validation logic in Lambda function",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Define default values for missing input parameters in Lambda function",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Implement JSON input parameter passing to SageMaker endpoint",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Set Lambda function timeout to 30 seconds and configure retry logic",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Round prediction results to two decimal points before returning output",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Deploy updated Lambda function code and verify deployment",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Test Lambda function with JSON input parameters for correctness",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Convert set objects to lists before returning in Lambda function",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Add try-except blocks for error handling in Lambda code",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Deploy updated Lambda function after fixes",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Test Lambda function with corrected input handling and insurance price data",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Set up SageMaker domain for single user with proper execution policies and internet access",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Manage SageMaker notebook instances by stopping and deleting as needed",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Utilize SageMaker Studio features including Jupyter lab, Canvas, and code editor for development",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    }
+  ],
+  "metadata": {
+    "department": "Solutions",
+    "project": "Solutions",
+    "meeting_title": "AWS_EC2_Lambda",
+    "meeting_date": "2026-12-08",
+    "llm_provider": "azure_openai",
+    "source_transcript": "AWS_EC2_Lambda_2026-12-08_12-28-07-829359.txt",
+    "refinement_warnings": []
+  }
+}

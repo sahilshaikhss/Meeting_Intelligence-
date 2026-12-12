@@ -1,0 +1,50 @@
+{
+  "meeting_summary": "The GenAI team sync focused on clarifying team roles and responsibilities, particularly emphasizing the roles of project managers, business analysts, data scientists, data engineers, and DevOps teams. The discussion highlighted the importance of communication between business analysts, clients, and internal teams to ensure proper coordination and requirement fulfillment. The team also discussed workflows, task assignments, and the use of Jira for task management. Additionally, the meeting covered the process of preparing and presenting project outputs, including demos by various team members or senior managers. The session aimed to align the team on practical work execution and collaboration within the company.",
+  "key_discussions": [
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "111.5s-138.2s",
+      "topic": "Team Roles and Experience",
+      "discussion": "Explained the team structure including project manager, business analyst, data scientist with 8-10 years experience, and their respective roles."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "176.5s-204.2s",
+      "topic": "Business Analyst Responsibilities",
+      "discussion": "Discussed how business analysts gather requirements from clients, communicate with the team, and ensure proper coordination for delivering the required functionality."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "428.4s-445.0s",
+      "topic": "Data Preparation and Modeling Tasks",
+      "discussion": "Outlined the data collector's role in data preparation and the data scientist's tasks such as building baseline models and visualizing results."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "470.9s-496.4s",
+      "topic": "Practical Work and Jira Usage",
+      "discussion": "Emphasized the importance of practical programming practice, daily study, and using Jira for task management to understand real work scenarios."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "508.2s-535.9s",
+      "topic": "Project Presentation and Demos",
+      "discussion": "Discussed how project demos are presented to clients, sometimes by the creator, business analyst, or senior manager depending on the case."
+    }
+  ],
+  "decisions": [
+    "Use Jira for task management and tracking (YOU (HOST), 14.9s-16.1s)",
+    "Business analyst to handle client communication and requirement coordination (YOU (HOST), 176.5s-204.2s)",
+    "Project demos to be presented by the creator, business analyst, or senior manager depending on the situation (YOU (HOST), 508.2s-535.9s)"
+  ],
+  "blockers_and_issues": [],
+  "action_items": [],
+  "metadata": {
+    "department": "GenAI",
+    "project": "GenAI",
+    "meeting_title": "Team Sync",
+    "meeting_date": "2026-11-27",
+    "llm_provider": "azure_openai",
+    "source_transcript": "2026-11-27_20-02-17_GenAI_Team_Sync.txt"
+  }
+}

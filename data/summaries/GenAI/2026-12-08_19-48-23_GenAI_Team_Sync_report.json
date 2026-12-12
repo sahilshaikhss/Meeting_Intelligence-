@@ -1,0 +1,64 @@
+{
+  "meeting_summary": "The GenAI team discussed the architecture and workflow of the MCP (Model Context Protocol) system, focusing on the roles of MCP Host, MCP Client, and the integration of various tools and services. They emphasized the importance of diagrams to understand the system flow and detailed how agents interact with MCP components and external services. The team also covered subscription processes, permissions, and connectivity with Google ecosystem services. Overall, the meeting aimed to clarify the MCP system's components and their interactions for better implementation.",
+  "key_discussions": [
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "0.0s-62.6s",
+      "topic": "MCP Client and Host roles",
+      "discussion": "Discussion on what comes first in the system, whether MCP Client or Host, and the need for diagrams to understand the architecture."
+    },
+    {
+      "speaker": "MEET PARTICIPANT",
+      "timestamp": "113.3s-139.6s",
+      "topic": "Definition of MCP Host",
+      "discussion": "Clarification that MCP Host is an application component and explanation of its role."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "180.1s-209.2s",
+      "topic": "System components after MCP Client",
+      "discussion": "Explanation of servers and tools that come after MCP Client, including managed services and other tools integration."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "541.3s-608.3s",
+      "topic": "Integration with Google ecosystem",
+      "discussion": "How MCP connects with Google services like Gmail, Google Drive, and Google Keep, including permission requirements for access."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "729.5s-804.4s",
+      "topic": "MCP Client and Host analogy",
+      "discussion": "Analogy comparing MCP Host to a chef and MCP Client to a waiter to explain the interaction between components and servers."
+    }
+  ],
+  "decisions": [
+    "Use diagrams first to understand MCP Client and Host roles (YOU (HOST), 45.6s-62.6s)",
+    "MCP system will connect to external tools and services via servers (YOU (HOST), 898.3s-903.3s)",
+    "MCP integration with Google ecosystem services requires permission checks before access (YOU (HOST), 590.4s-608.3s)"
+  ],
+  "blockers_and_issues": [
+    "Need for clear diagrams to understand MCP Client and Host architecture",
+    "Requirement for permission management to access Google ecosystem services"
+  ],
+  "action_items": [
+    {
+      "task": "Create and share diagrams explaining MCP Client and Host architecture",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Implement permission checks for accessing Google ecosystem services",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    }
+  ],
+  "metadata": {
+    "department": "GenAI",
+    "project": "GenAI",
+    "meeting_title": "Team Sync",
+    "meeting_date": "2026-12-08",
+    "llm_provider": "azure_openai",
+    "source_transcript": "2026-12-08_19-48-23_GenAI_Team_Sync.txt"
+  }
+}

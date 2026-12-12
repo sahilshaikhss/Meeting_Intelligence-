@@ -1,0 +1,46 @@
+{
+  "meeting_summary": "The team discussed the setup and configuration of AWS SageMaker notebooks, focusing on roles and permissions, particularly the importance of execution roles versus root access. They covered encryption options for notebooks and data at rest, as well as the process of creating and starting notebook instances, including the use of Jupyter notebooks and JupyterLab for development. The discussion also touched on cloning git repositories into the notebook environment and the managed nature of SageMaker services for development workflows.",
+  "key_discussions": [
+    {
+      "speaker": "MEET PARTICIPANT",
+      "timestamp": "0.6s-122.7s",
+      "topic": "AWS SageMaker Roles and Permissions",
+      "discussion": "Discussed the importance of execution roles in SageMaker, the difference between full access and execution roles, and the default root access provided to users in notebooks."
+    },
+    {
+      "speaker": "MEET PARTICIPANT",
+      "timestamp": "137.2s-176.8s",
+      "topic": "Notebook Encryption and Data Security",
+      "discussion": "Covered options for custom encryption of notebooks and data at rest, emphasizing security considerations for SageMaker notebooks."
+    },
+    {
+      "speaker": "MEET PARTICIPANT",
+      "timestamp": "178.4s-197.5s",
+      "topic": "Git Repository Integration and Notebook Creation",
+      "discussion": "Explained the ability to clone git repositories into notebook instances and the process of creating notebook instances in SageMaker."
+    },
+    {
+      "speaker": "MEET PARTICIPANT",
+      "timestamp": "200.3s-253.2s",
+      "topic": "Notebook Startup and Jupyter Environment",
+      "discussion": "Discussed the startup time for notebook instances, the availability of Jupyter notebooks and JupyterLab, and their use for end-to-end development in AWS cloud."
+    },
+    {
+      "speaker": "MEET PARTICIPANT",
+      "timestamp": "265.5s-353.6s",
+      "topic": "SageMaker Service Features",
+      "discussion": "Reviewed the fully managed nature of SageMaker services, highlighting development workflows using models and .ipynb files."
+    }
+  ],
+  "decisions": [],
+  "blockers_and_issues": [],
+  "action_items": [],
+  "metadata": {
+    "department": "GenAI",
+    "project": "GenAI",
+    "meeting_title": "Team Sync",
+    "meeting_date": "2026-12-06",
+    "llm_provider": "azure_openai",
+    "source_transcript": "2026-12-06_15-47-50_GenAI_Team_Sync.txt"
+  }
+}

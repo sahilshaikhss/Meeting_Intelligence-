@@ -1,0 +1,366 @@
+{
+  "meeting_summary": "The meeting comprehensively covered the implementation and management of AWS services including Bedrock, Elastic Beanstalk, CloudWatch, Rekognition, and Polly for building generative AI applications. Key topics included user onboarding, policy management, S3 bucket creation, data upload, embedding and vector storage strategies, and integration of AWS services with Python libraries. The team discussed chunking strategies for processing PDF data, embedding model selection (notably Novalight), and vector store creation using LangChain and AWS OpenSearch. Emphasis was placed on secure access via IAM policies, environment variable setup, and session management to ensure smooth operation and data security.",
+  "key_discussions": [
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "0.2s-87.7s",
+      "topic": "Introduction to AWS Bedrock",
+      "discussion": "Explained AWS Bedrock as a fully managed service for building generative AI applications using LLM models."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "88.7s-166.2s",
+      "topic": "Difference between AWS Bedrock and SageMaker",
+      "discussion": "Clarified that Bedrock is for interacting with LLM models and building generative applications, while SageMaker is for machine learning operations."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "186.2s-279.7s",
+      "topic": "User creation and policy attachment",
+      "discussion": "Discussed creating users, attaching policies, and accessing AWS Bedrock services and S3 buckets."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "291.3s-411.1s",
+      "topic": "S3 bucket creation and data upload",
+      "discussion": "Demonstrated creating S3 buckets and uploading client data files such as PDFs."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "521.8s-607.1s",
+      "topic": "Storing embeddings and vector databases",
+      "discussion": "Explained storing text data embeddings in S3 vectors, using AWS OpenSearch for vector database indexing, and managing policies for access."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "608.0s-614.9s",
+      "topic": "User onboarding policy",
+      "discussion": "Discussed onboarding policies for engineers and data scientists."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "705.9s-723.6s",
+      "topic": "Embedding and retrieval strategy",
+      "discussion": "Explained question embedding creation and retrieval using semantic similarity and MMR."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "737.4s-755.0s",
+      "topic": "Library installation",
+      "discussion": "Planned installation of boto3 and PyPDF libraries to interact with AWS services."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "773.0s-819.5s",
+      "topic": "S3 bucket and key setup",
+      "discussion": "Defined concepts of bucket, region, and key naming for project data storage."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "894.5s-1003.6s",
+      "topic": "Model selection",
+      "discussion": "Discussed selecting and utilizing AWS Bedrock LLM and embedding models, specifically Novalight."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1083.9s-1097.4s",
+      "topic": "AWS Access Keys Setup",
+      "discussion": "Explained how to use environment variables to store AWS access and secret keys securely."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1143.6s-1170.7s",
+      "topic": "AWS Session Creation and Service Connection",
+      "discussion": "Discussed creating AWS sessions to connect services like S3 and Bedrock runtime for LLM models."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1238.2s-1276.4s",
+      "topic": "User Identity and Credential Verification",
+      "discussion": "Focused on identifying which IAM user credentials are used for accessing AWS resources and verifying user permissions."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1362.7s-1418.0s",
+      "topic": "S3 Bucket Content Listing",
+      "discussion": "Demonstrated listing objects inside S3 buckets, checking for PDF files and their details."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1439.3s-1456.5s",
+      "topic": "PDF Handling in AWS Environment",
+      "discussion": "Discussed reading PDFs from S3 using Python libraries like PyPDF3 and PyPDF5."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1473.2s-1501.1s",
+      "topic": "Reading PDF files from S3",
+      "discussion": "Explained how to read PDF files from S3 buckets using get object and byte IO."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1761.0s-1796.2s",
+      "topic": "Data storage and access",
+      "discussion": "Discussed storing client data in S3 buckets and reading it via IAM user permissions."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1813.3s-1858.6s",
+      "topic": "Chunking strategy",
+      "discussion": "Discussed chunk size and chunk overlap, their importance in preserving boundary information, and typical values."
+    },
+    {
+      "speaker": "MEET PARTICIPANT",
+      "timestamp": "1922.5s-1951.8s",
+      "topic": "Experimenting with chunk sizes",
+      "discussion": "Shared experience of trying different chunk sizes from 1000 to 4000 to find optimal data capture."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1902.6s-1912.5s",
+      "topic": "Customizing chunk size",
+      "discussion": "Highlighted the need to customize chunk size based on data and experiment rather than fixed standards."
+    },
+    {
+      "speaker": "Host",
+      "timestamp": "2026-12-10 | 2005.4s-2015.0s",
+      "topic": "Data chunking strategy",
+      "discussion": "Discussed better capture of data size, headers, and chunk overlaps for efficient processing."
+    },
+    {
+      "speaker": "Host",
+      "timestamp": "2026-12-10 | 2133.9s-2138.1s",
+      "topic": "Embedding model recommendation",
+      "discussion": "Recommended using LangChain for document strategy and embedding management."
+    },
+    {
+      "speaker": "Host",
+      "timestamp": "2026-12-10 | 2149.4s-2177.4s",
+      "topic": "Embedding creation and AWS Bedrock integration",
+      "discussion": "Explained creating embeddings from chunks and establishing connection with AWS Bedrock."
+    },
+    {
+      "speaker": "Host",
+      "timestamp": "2026-12-10 | 2349.9s-2366.0s",
+      "topic": "Vector store and embedding dimensions",
+      "discussion": "Discussed defining vector stores and embedding dimensions depending on the embedding model."
+    },
+    {
+      "speaker": "Host",
+      "timestamp": "2026-12-10 | 2445.1s-2477.5s",
+      "topic": "Vector store creation and S3 bucket usage",
+      "discussion": "Covered creating vector stores using S3 buckets and session management for storage."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "2542.7s-2550.1s",
+      "topic": "Custom policy application",
+      "discussion": "Explained applying custom IAM policies for user access to S3 vectors."
+    },
+    {
+      "speaker": "MEET PARTICIPANT",
+      "timestamp": "2605.6s-2609.4s",
+      "topic": "S3 vector access permissions",
+      "discussion": "Discussed allowing S3 vector access with appropriate actions and resources."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "2857.5s-2864.5s",
+      "topic": "Creating vector index",
+      "discussion": "Demonstrated creating an index for vectors in the S3 bucket with specified data types."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "2912.2s-2930.7s",
+      "topic": "Distance metrics for embeddings",
+      "discussion": "Reviewed different distance metrics like cosine, Manhattan, and Euclidean for nearest neighbor searches."
+    }
+  ],
+  "decisions": [
+    "Use AWS Bedrock for building generative AI applications with LLMs (YOU (HOST), 0.2s-87.7s)",
+    "Use AWS SageMaker for machine learning operations (YOU (HOST), 149.8s-158.2s)",
+    "Create S3 buckets for storing client data and embeddings (YOU (HOST), 291.3s-411.1s)",
+    "Attach appropriate policies to users for accessing Bedrock and S3 buckets (YOU (HOST), 186.2s-279.7s)",
+    "Utilize AWS OpenSearch for vector database indexing (YOU (HOST), 556.3s-563.5s)",
+    "Decided to use Novalight model for LLM and embedding purposes (YOU (HOST), 951.8s-958.7s)",
+    "Agreed to install boto3 and PyPDF libraries for AWS service integration (YOU (HOST), 737.4s-755.0s)",
+    "Confirmed setup of S3 buckets with defined region and key naming conventions (YOU (HOST), 773.0s-819.5s)",
+    "Decided to implement semantic-based retrieval strategies including question similarity and MMR (YOU (HOST), 705.9s-723.6s)",
+    "Agreed to import necessary libraries and configure environment variables for AWS connection (YOU (HOST), 1025.4s-1052.1s)",
+    "Use environment variables to store AWS access and secret keys (YOU (HOST), 1083.9s)",
+    "Create AWS sessions to connect to S3 and Bedrock services (YOU (HOST), 1143.6s)",
+    "Verify IAM user identity and credentials before accessing AWS resources (YOU (HOST), 1238.2s)",
+    "List and check contents of S3 buckets for required files (YOU (HOST), 1362.7s)",
+    "Use PyPDF3 or PyPDF5 libraries to read PDF files from S3 (YOU (HOST), 1446.7s)",
+    "Use chunk size around 1000 characters with 15-20% overlap (YOU (HOST), 1861.2s-1866.8s)",
+    "Adopt an experimental approach to determine optimal chunk size rather than fixed values (YOU (HOST), 1902.6s-1903.6s)",
+    "Use LangChain for document strategy and embedding management (Host, 2133.9s)",
+    "Create embeddings from chunks and connect with AWS Bedrock for embedding models (Host, 2149.4s)",
+    "Define global constants and variables at the start of the script for embedding models and vector stores (Host, 2229.3s)",
+    "Use S3 buckets for storing vector data and manage sessions accordingly (Host, 2445.1s)",
+    "Customize S3 vector access with appropriate IAM policies (Host, 2528.7s)",
+    "Custom inline policies will be created and attached to users for S3 vector access (YOU (HOST), 2658.5s)",
+    "S3 buckets and vector indexes will be created with float32 data type and 1024 dimensions (YOU (HOST), 2900.7s)",
+    "Cosine distance metric will be used for approximate nearest neighbor searches, with options to change (YOU (HOST), 2931.7s)"
+  ],
+  "blockers_and_issues": [
+    "No questions or answers were raised regarding the difference between SageMaker and Bedrock, indicating possible lack of clarity.",
+    "Uncertainty about how to create buckets and upload data was briefly addressed by checking participant awareness.",
+    "Need to verify access permissions for users like Kapil to AWS services including S3 and SageMaker.",
+    "Requirement to properly set environment variables for AWS secret and access keys.",
+    "Clarification needed on how to manage multiple embedding and LLM models within the project.",
+    "Ensuring correct definition and usage of bucket, region, and key parameters for data storage.",
+    "Dependency on installing and configuring required libraries such as boto3 and PyPDF.",
+    "Need to confirm which IAM user credentials are being used for AWS resource access.",
+    "Ensuring correct policies are attached to users for access to AWS services.",
+    "Verifying presence and accessibility of PDF files in S3 buckets.",
+    "Uncertainty about the best chunk size and overlap for optimal data extraction.",
+    "Need to handle multiple PDFs and large volumes of data from S3 buckets.",
+    "Need to define appropriate chunk size and overlap for efficient data processing.",
+    "Ensuring correct embedding model dimension compatibility with vector store.",
+    "Managing session creation and access control for S3 vector storage.",
+    "Requirement to customize IAM policies for secure vector store access.",
+    "Manual creation of vector indexes is not preferred and should be automated in coding environment."
+  ],
+  "action_items": [
+    {
+      "task": "Create users and attach policies for AWS Bedrock and S3 bucket access",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Create S3 buckets and upload client data files",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Store embeddings in S3 vectors and create vector indexes using AWS OpenSearch",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Clarify differences between AWS Bedrock and SageMaker for team members",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Review and revise policies attached to users and buckets for proper access control",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Check and confirm user access permissions for AWS services.",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Install boto3 and PyPDF libraries for AWS integration.",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Set up environment variables for AWS secret and access keys.",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Define and configure S3 bucket, region, and key naming conventions.",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Select and configure Novalight model for embedding and LLM usage.",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Set environment variables for AWS access and secret keys",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Create and test AWS session connections for S3 and Bedrock",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Run commands to verify IAM user identity and permissions",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "List objects in S3 buckets and verify PDF file availability",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Install and use PyPDF3 or PyPDF5 library to read PDFs from S3",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Experiment with different chunk sizes and overlaps to optimize PDF data extraction.",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Implement PDF reading and text extraction using byte IO and page enumeration.",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Set up AWS S3 bucket access with appropriate IAM user permissions for client data.",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Implement chunking logic with defined chunk size and overlap",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Integrate LangChain for document and embedding strategy",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Create embeddings using AWS Bedrock and establish session connections",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Set up vector store in S3 bucket with proper session management",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Define and attach custom IAM policies for S3 vector access",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Create and attach custom inline IAM policies for S3 vector access for users like Kapil and Rakesh",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Create S3 buckets and vector indexes with specified data types and dimensions",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Implement distance metric selection for approximate nearest neighbor searches in vector store",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    }
+  ],
+  "metadata": {
+    "department": "Solutions",
+    "project": "Solutions",
+    "meeting_title": "AWS_Bedrock_Elastic_Beanstalk_CloudWatch_Rekognition_Polly",
+    "meeting_date": "2026-12-10",
+    "llm_provider": "azure_openai",
+    "source_transcript": "AWS_Bedrock_Elastic_Beanstalk_CloudWatch_Rekognition_Polly_2026-12-10_10-17-01-941482.txt",
+    "refinement_warnings": []
+  }
+}

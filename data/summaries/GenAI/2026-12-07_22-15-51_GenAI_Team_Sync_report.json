@@ -1,0 +1,28 @@
+{
+  "meeting_summary": "The meeting segment consists of an opening statement and a brief introduction by the host. No specific project details, discussions, or decisions were made during this segment.",
+  "key_discussions": [
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "0.8s-6.2s",
+      "topic": "Meeting Opening",
+      "discussion": "The host initiated the meeting and started recording."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "7.5s-9.6s",
+      "topic": "Introduction",
+      "discussion": "The host gave a brief introductory statement."
+    }
+  ],
+  "decisions": [],
+  "blockers_and_issues": [],
+  "action_items": [],
+  "metadata": {
+    "department": "GenAI",
+    "project": "GenAI",
+    "meeting_title": "Team Sync",
+    "meeting_date": "2026-12-07",
+    "llm_provider": "azure_openai",
+    "source_transcript": "2026-12-07_22-15-51_GenAI_Team_Sync.txt"
+  }
+}

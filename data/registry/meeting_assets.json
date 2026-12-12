@@ -1,0 +1,267 @@
+{
+  "2026-12-06_15-47-50_GenAI_Team_Sync": {
+    "department": "GenAI",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\c1ef0d42-301a-48ae-a9f3-9248be1e46d5.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.uploads\\c1ef0d42-301a-48ae-a9f3-9248be1e46d5.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\2026-12-06_15-47-50_GenAI_Team_Sync_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\2026-12-06_15-47-50_GenAI_Team_Sync.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\2026-12-06_15-47-50_GenAI_Team_Sync_report.json"
+  },
+  "2026-12-07_15-57-10_GenAI_Self": {
+    "department": "GenAI",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\ae421107-6cfa-4c7c-a052-d053bb3b5a7c.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\ae421107-6cfa-4c7c-a052-d053bb3b5a7c.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\2026-12-07_15-57-10_GenAI_Self_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\2026-12-07_15-57-10_GenAI_Self.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\2026-12-07_15-57-10_GenAI_Self_report.json"
+  },
+  "2026-12-07_16-35-46_MLOps_Test1": {
+    "department": "MLOps",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\MLOps\\5d9f819c-d528-43c0-b216-61599366c087.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\5d9f819c-d528-43c0-b216-61599366c087.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\MLOps\\2026-12-07_16-35-46_MLOps_Test1_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\MLOps\\2026-12-07_16-35-46_MLOps_Test1.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\MLOps\\2026-12-07_16-35-46_MLOps_Test1_report.json"
+  },
+  "2026-12-07_16-36-01_MLOps_Test1": {
+    "department": "MLOps",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\MLOps\\e2d91778-a7a0-471b-80fb-efd0f1791d59.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\e2d91778-a7a0-471b-80fb-efd0f1791d59.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\MLOps\\2026-12-07_16-36-01_MLOps_Test1_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\MLOps\\2026-12-07_16-36-01_MLOps_Test1.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\MLOps\\2026-12-07_16-36-01_MLOps_Test1_report.json"
+  },
+  "2026-12-07_16-41-30_MLOps_Team_Sync": {
+    "department": "MLOps",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\MLOps\\1fda4c75-e1b0-4c1e-9655-bce12c267b30.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\1fda4c75-e1b0-4c1e-9655-bce12c267b30.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\MLOps\\2026-12-07_16-41-30_MLOps_Team_Sync_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\MLOps\\2026-12-07_16-41-30_MLOps_Team_Sync.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\MLOps\\2026-12-07_16-41-30_MLOps_Team_Sync_report.json"
+  },
+  "2026-12-07_16-50-01_GenAI_Team_Sync": {
+    "department": "GenAI",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\cc504f7b-bdb1-434c-b313-22bac2db0a51.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\cc504f7b-bdb1-434c-b313-22bac2db0a51.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\2026-12-07_16-50-01_GenAI_Team_Sync_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\2026-12-07_16-50-01_GenAI_Team_Sync.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\2026-12-07_16-50-01_GenAI_Team_Sync_report.json"
+  },
+  "2026-12-07_16-50-44_GenAI_Team_Sync": {
+    "department": "GenAI",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\73ab3268-a9a4-4b1d-a59e-a62bf06f1783.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\73ab3268-a9a4-4b1d-a59e-a62bf06f1783.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\2026-12-07_16-50-44_GenAI_Team_Sync_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\2026-12-07_16-50-44_GenAI_Team_Sync.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\2026-12-07_16-50-44_GenAI_Team_Sync_report.json"
+  },
+  "2026-12-07_16-52-03_GenAI_Team_Sync": {
+    "department": "GenAI",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\371ca469-dc0a-4567-a7f2-b4aeebf45298.mp3",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.uploads\\371ca469-dc0a-4567-a7f2-b4aeebf45298.mp3",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\2026-12-07_16-52-03_GenAI_Team_Sync_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\2026-12-07_16-52-03_GenAI_Team_Sync.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\2026-12-07_16-52-03_GenAI_Team_Sync_report.json"
+  },
+  "2026-12-07_17-01-51_GenAI_Team_Sync": {
+    "department": "GenAI",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\5cc504e5-a2e2-4d6e-b159-0de1fd506632.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\5cc504e5-a2e2-4d6e-b159-0de1fd506632.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\2026-12-07_17-01-51_GenAI_Team_Sync_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\2026-12-07_17-01-51_GenAI_Team_Sync.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\2026-12-07_17-01-51_GenAI_Team_Sync_report.json"
+  },
+  "2026-12-07_22-15-51_GenAI_Team_Sync": {
+    "department": "GenAI",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\f994e777-5861-4a88-bfdb-eea84c5b064b.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\f994e777-5861-4a88-bfdb-eea84c5b064b.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\2026-12-07_22-15-51_GenAI_Team_Sync_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\2026-12-07_22-15-51_GenAI_Team_Sync.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\2026-12-07_22-15-51_GenAI_Team_Sync_report.json"
+  },
+  "2026-12-07_22-17-01_GenAI_Team_Sync": {
+    "department": "GenAI",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\72a43571-b10c-47c0-89fe-97dc09ce08d0.mp3",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.uploads\\72a43571-b10c-47c0-89fe-97dc09ce08d0.mp3",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\2026-12-07_22-17-01_GenAI_Team_Sync_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\2026-12-07_22-17-01_GenAI_Team_Sync.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\2026-12-07_22-17-01_GenAI_Team_Sync_report.json"
+  },
+  "2026-12-08_19-48-23_GenAI_Team_Sync": {
+    "department": "GenAI",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\fab7b65f-a108-47be-b3a7-7479dc71c841.mp3",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.uploads\\fab7b65f-a108-47be-b3a7-7479dc71c841.mp3",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\2026-12-08_19-48-23_GenAI_Team_Sync_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\2026-12-08_19-48-23_GenAI_Team_Sync.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\2026-12-08_19-48-23_GenAI_Team_Sync_report.json"
+  },
+  "2026-11-27_20-02-17_GenAI_Team_Sync": {
+    "department": "GenAI",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\300891a9-1ac5-440e-8536-03708d37352b.mp3",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.uploads\\300891a9-1ac5-440e-8536-03708d37352b.mp3",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\2026-11-27_20-02-17_GenAI_Team_Sync_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\2026-11-27_20-02-17_GenAI_Team_Sync.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\2026-11-27_20-02-17_GenAI_Team_Sync_report.json"
+  },
+  "2026-12-09_11-36-04_GenAI_Team_Sync": {
+    "department": "GenAI",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\b890ec3d-ce39-4827-ac04-8e36714eed54.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\b890ec3d-ce39-4827-ac04-8e36714eed54.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\2026-12-09_11-36-04_GenAI_Team_Sync_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\2026-12-09_11-36-04_GenAI_Team_Sync.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\2026-12-09_11-36-04_GenAI_Team_Sync_report.json"
+  },
+  "2026-12-10_07-15-27_Solutions_Team_Sync": {
+    "department": "Solutions",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\Solutions\\3f9d5399-7430-4dff-9038-8ac4f588dcff.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\3f9d5399-7430-4dff-9038-8ac4f588dcff.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\Solutions\\2026-12-10_07-15-27_Solutions_Team_Sync_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\Solutions\\2026-12-10_07-15-27_Solutions_Team_Sync.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\Solutions\\2026-12-10_07-15-27_Solutions_Team_Sync_report.json"
+  },
+  "2026-12-10_07-26-44_Solutions_Team_Sync": {
+    "department": "Solutions",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\Solutions\\3588329b-f7c1-46a2-b9ef-b956629e6367.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\3588329b-f7c1-46a2-b9ef-b956629e6367.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\Solutions\\2026-12-10_07-26-44_Solutions_Team_Sync_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\Solutions\\2026-12-10_07-26-44_Solutions_Team_Sync.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\Solutions\\2026-12-10_07-26-44_Solutions_Team_Sync_report.json"
+  },
+  "2026-11-27_10-13-12_Solutions_Jira": {
+    "department": "Solutions",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\Solutions\\e547cce4-3ed1-499e-a728-5f9905146b77.mp3",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.uploads\\e547cce4-3ed1-499e-a728-5f9905146b77.mp3",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\Solutions\\2026-11-27_10-13-12_Solutions_Jira_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\Solutions\\2026-11-27_10-13-12_Solutions_Jira.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\Solutions\\2026-11-27_10-13-12_Solutions_Jira_report.json"
+  },
+  "2026-12-07_10-17-43_Solutions_AWS_S3_Sagamaker": {
+    "department": "Solutions",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\Solutions\\e164dc26-f209-4beb-9566-44f8b203f7f6.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\e164dc26-f209-4beb-9566-44f8b203f7f6.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\Solutions\\2026-12-07_10-17-43_Solutions_AWS_S3_Sagamaker_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\Solutions\\2026-12-07_10-17-43_Solutions_AWS_S3_Sagamaker.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\Solutions\\2026-12-07_10-17-43_Solutions_AWS_S3_Sagamaker_report.json"
+  },
+  "2026-12-08_10-39-04_GenAI_AWS_S3_Sagamaker": {
+    "department": "GenAI",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\0260d983-17c1-447f-b8cb-7fcc000aa39f.mp3",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.uploads\\0260d983-17c1-447f-b8cb-7fcc000aa39f.mp3",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\2026-12-08_10-39-04_GenAI_AWS_S3_Sagamaker_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\2026-12-08_10-39-04_GenAI_AWS_S3_Sagamaker.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\2026-12-08_10-39-04_GenAI_AWS_S3_Sagamaker_report.json"
+  },
+  "AWS_Sagamaker_S3_2026-12-07_11-27-31-851494": {
+    "department": "Solutions",
+    "title": "AWS_Sagamaker_S3",
+    "meeting_date": "2026-12-07",
+    "llm_provider": "azure_openai",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\Solutions\\AWS_Sagamaker_S3_2026-12-07_11-27-31-851494_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\Solutions\\AWS_Sagamaker_S3_2026-12-07_11-27-31-851494.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\Solutions\\AWS_Sagamaker_S3_2026-12-07_11-27-31-851494_report.json",
+    "pipeline_status": "completed_with_fallback",
+    "stage": "indexed",
+    "refinement_pending": true,
+    "chunks_indexed": 857,
+    "completed_at": "2026-12-10T12:10:23",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\Solutions\\AWS_Sagamaker_S3_2026-12-07_11-27-31-851494.mp3",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\audio\\Solutions\\AWS_Sagamaker_S3_2026-12-07_11-27-31-851494.mp3",
+    "stt_engine": "azure"
+  },
+  "AWS_EC2_Lambda_2026-12-08_12-27-49-417370": {
+    "department": "Solutions",
+    "title": "AWS_EC2_Lambda",
+    "meeting_date": "2026-12-08",
+    "stt_engine": "azure",
+    "llm_provider": "azure_openai",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\Solutions\\AWS_EC2_Lambda_2026-12-08_12-27-49-417370.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\f89e2049-9ba6-4f83-8b63-1c455c71ba1b.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\Solutions\\AWS_EC2_Lambda_2026-12-08_12-27-49-417370_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\Solutions\\AWS_EC2_Lambda_2026-12-08_12-27-49-417370.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\Solutions\\AWS_EC2_Lambda_2026-12-08_12-27-49-417370_report.json",
+    "pipeline_status": "completed",
+    "stage": "indexed",
+    "chunks_indexed": 1,
+    "completed_at": "2026-12-10T12:27:49"
+  },
+  "AWS_EC2_Lambda_2026-12-08_12-28-07-829359": {
+    "department": "Solutions",
+    "title": "AWS_EC2_Lambda",
+    "meeting_date": "2026-12-08",
+    "stt_engine": "azure",
+    "llm_provider": "azure_openai",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\Solutions\\AWS_EC2_Lambda_2026-12-08_12-28-07-829359.mp3",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.uploads\\04f0f346-1dd7-426c-a90f-4c0fbd7f5c03.mp3",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\Solutions\\AWS_EC2_Lambda_2026-12-08_12-28-07-829359_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\Solutions\\AWS_EC2_Lambda_2026-12-08_12-28-07-829359.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\Solutions\\AWS_EC2_Lambda_2026-12-08_12-28-07-829359_report.json",
+    "pipeline_status": "completed",
+    "stage": "indexed",
+    "chunks_indexed": 839,
+    "completed_at": "2026-12-10T12:38:29"
+  },
+  "Team_Sync_2026-12-10_13-06-14-776326": {
+    "department": "Solutions",
+    "title": "Team Sync",
+    "meeting_date": "2026-12-10",
+    "stt_engine": "groq",
+    "llm_provider": "azure_openai",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\Solutions\\Team_Sync_2026-12-10_13-06-14-776326.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\c7e2df7c-58a6-4ff6-aed9-f35ffe07c362.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\Solutions\\Team_Sync_2026-12-10_13-06-14-776326_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\Solutions\\Team_Sync_2026-12-10_13-06-14-776326.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\Solutions\\Team_Sync_2026-12-10_13-06-14-776326_report.json",
+    "pipeline_status": "completed",
+    "stage": "indexed",
+    "chunks_indexed": 1,
+    "completed_at": "2026-12-10T13:06:15"
+  },
+  "AWS_GenAI_Deployment_2026-12-09_13-06-52-492971": {
+    "department": "Solutions",
+    "title": "AWS_GenAI_Deployment",
+    "meeting_date": "2026-12-09",
+    "stt_engine": "azure",
+    "llm_provider": "azure_openai",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\Solutions\\AWS_GenAI_Deployment_2026-12-09_13-06-52-492971.mp3",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.uploads\\483d407d-f96b-43b8-95d6-f6edfa418a38.mp3",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\Solutions\\AWS_GenAI_Deployment_2026-12-09_13-06-52-492971_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\Solutions\\AWS_GenAI_Deployment_2026-12-09_13-06-52-492971.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\Solutions\\AWS_GenAI_Deployment_2026-12-09_13-06-52-492971_report.json",
+    "pipeline_status": "completed",
+    "stage": "indexed",
+    "chunks_indexed": 1090,
+    "completed_at": "2026-12-10T13:16:34"
+  },
+  "Team_Sync_2026-12-12_09-44-06-075323": {
+    "department": "GenAI",
+    "title": "Team Sync",
+    "meeting_date": "2026-12-12",
+    "stt_engine": "groq",
+    "llm_provider": "azure_openai",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\Team_Sync_2026-12-12_09-44-06-075323.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\5e390e7b-fe68-4b51-b124-0783e4714a4e.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\Team_Sync_2026-12-12_09-44-06-075323_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\Team_Sync_2026-12-12_09-44-06-075323.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\Team_Sync_2026-12-12_09-44-06-075323_report.json",
+    "pipeline_status": "completed",
+    "stage": "indexed",
+    "chunks_indexed": 2,
+    "completed_at": "2026-12-12T09:44:26"
+  },
+  "AWS_Bedrock_Elastic_Beanstalk_CloudWatch_Rekognition_Polly_2026-12-10_10-17-01-941482": {
+    "department": "Solutions",
+    "title": "AWS_Bedrock_Elastic_Beanstalk_CloudWatch_Rekognition_Polly",
+    "meeting_date": "2026-12-10",
+    "stt_engine": "azure",
+    "llm_provider": "azure_openai",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\Solutions\\AWS_Bedrock_Elastic_Beanstalk_CloudWatch_Rekognition_Polly_2026-12-10_10-17-01-941482.mp3",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.uploads\\bbf23aba-dea4-4609-8863-c5b8b5b05891.mp3",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\Solutions\\AWS_Bedrock_Elastic_Beanstalk_CloudWatch_Rekognition_Polly_2026-12-10_10-17-01-941482_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\Solutions\\AWS_Bedrock_Elastic_Beanstalk_CloudWatch_Rekognition_Polly_2026-12-10_10-17-01-941482.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\Solutions\\AWS_Bedrock_Elastic_Beanstalk_CloudWatch_Rekognition_Polly_2026-12-10_10-17-01-941482_report.json",
+    "pipeline_status": "completed",
+    "stage": "indexed",
+    "chunks_indexed": 1195,
+    "completed_at": "2026-12-12T10:31:15"
+  }
+}

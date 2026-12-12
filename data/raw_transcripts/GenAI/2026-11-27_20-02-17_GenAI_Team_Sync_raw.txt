@@ -1,0 +1,204 @@
+============================================================
+MEETING DATE  : 2026-11-27 (November 27, 2026)
+MEETING TIME  : 20:02:17
+MEETING TITLE : Team Sync
+AUDIO SOURCE  : 300891a9-1ac5-440e-8536-03708d37352b.mp3
+STT ENGINE    : Azure AI Speech (centralindia) (32.02s)
+============================================================
+
+[2026-11-27 | Team Sync | 0.5s-3.6s] YOU (HOST): Kikiya Jobi hum kam kare Delhi.
+[2026-11-27 | Team Sync | 0.5s-3.6s] MEET PARTICIPANT: Kikya Jopi hum kam kare Delhi.
+[2026-11-27 | Team Sync | 4.5s-6.1s] YOU (HOST): What's so iterace who rakiya?
+[2026-11-27 | Team Sync | 4.5s-6.1s] MEET PARTICIPANT: What's iterace who rakya?
+[2026-11-27 | Team Sync | 6.5s-7.6s] YOU (HOST): Oskajo tracker.
+[2026-11-27 | Team Sync | 6.5s-7.6s] MEET PARTICIPANT: Oskajo tracker.
+[2026-11-27 | Team Sync | 8.8s-11.6s] YOU (HOST): Kikiya man was correct correct parte who kia.
+[2026-11-27 | Team Sync | 8.8s-11.6s] MEET PARTICIPANT: Kikya man was correct correct parte who kya.
+[2026-11-27 | Team Sync | 12.3s-13.6s] YOU (HOST): Ye chick karnikili.
+[2026-11-27 | Team Sync | 12.3s-13.6s] MEET PARTICIPANT: Ye chick karnikili.
+[2026-11-27 | Team Sync | 14.9s-16.1s] YOU (HOST): I'm jeera use karte.
+[2026-11-27 | Team Sync | 14.9s-16.1s] MEET PARTICIPANT: I'm Jira use karte.
+[2026-11-27 | Team Sync | 16.4s-16.6s] YOU (HOST): Okay.
+[2026-11-27 | Team Sync | 16.4s-16.6s] MEET PARTICIPANT: Okay.
+[2026-11-27 | Team Sync | 60.7s-79.6s] MEET PARTICIPANT: Guys on it very sight seek to update children where a PC both the hang or IP screen visible Yes, okay, okay
+[2026-11-27 | Team Sync | 60.7s-60.9s] YOU (HOST): Okay.
+[2026-11-27 | Team Sync | 60.9s-64.5s] YOU (HOST): Guys are on it very sights.
+[2026-11-27 | Team Sync | 72.1s-73.4s] YOU (HOST): Screen visible.
+[2026-11-27 | Team Sync | 78.5s-78.9s] YOU (HOST): Okay.
+[2026-11-27 | Team Sync | 79.2s-79.6s] YOU (HOST): Okay.
+[2026-11-27 | Team Sync | 84.9s-87.5s] YOU (HOST): Put on a word file queue new open.
+[2026-11-27 | Team Sync | 85.9s-87.5s] MEET PARTICIPANT: word file queue new open.
+[2026-11-27 | Team Sync | 97.3s-98.4s] YOU (HOST): Take it up to come.
+[2026-11-27 | Team Sync | 97.4s-98.4s] MEET PARTICIPANT: Take it up to come.
+[2026-11-27 | Team Sync | 99.2s-100.1s] MEET PARTICIPANT: Topic start karte.
+[2026-11-27 | Team Sync | 99.2s-100.1s] YOU (HOST): Topic start karte.
+[2026-11-27 | Team Sync | 101.0s-103.5s] MEET PARTICIPANT: Subse pale topic at Amara my team.
+[2026-11-27 | Team Sync | 101.0s-103.5s] YOU (HOST): Subse pale topic at Amara my team.
+[2026-11-27 | Team Sync | 104.3s-105.0s] MEET PARTICIPANT: Keep up.
+[2026-11-27 | Team Sync | 104.4s-105.0s] YOU (HOST): Keep up.
+[2026-11-27 | Team Sync | 107.6s-110.1s] YOU (HOST): Up real time may up akale company karteo.
+[2026-11-27 | Team Sync | 107.6s-110.2s] MEET PARTICIPANT: Up real time me up akele kamne karteo.
+[2026-11-27 | Team Sync | 111.5s-116.5s] YOU (HOST): Apkajo team a host team may let's say first member Akka project manager.
+[2026-11-27 | Team Sync | 111.5s-112.4s] MEET PARTICIPANT: Apkajo team meh.
+[2026-11-27 | Team Sync | 112.6s-116.5s] MEET PARTICIPANT: Most team meh let's say first member Akka project manager.
+[2026-11-27 | Team Sync | 118.7s-119.0s] YOU (HOST): Okay.
+[2026-11-27 | Team Sync | 118.7s-119.0s] MEET PARTICIPANT: Okay.
+[2026-11-27 | Team Sync | 121.2s-125.6s] YOU (HOST): First member a project manager of considered Peroki is person co.
+[2026-11-27 | Team Sync | 121.2s-125.6s] MEET PARTICIPANT: First member a project manager of considered Peroki is person co.
+[2026-11-27 | Team Sync | 128.0s-132.6s] YOU (HOST): He has a data scientist is in co 8 to 10 years experiencing.
+[2026-11-27 | Team Sync | 128.0s-132.6s] MEET PARTICIPANT: Yeah, the data scientist is in co 8 to 10 years experiencing.
+[2026-11-27 | Team Sync | 132.7s-133.0s] YOU (HOST): Okay.
+[2026-11-27 | Team Sync | 132.7s-133.0s] MEET PARTICIPANT: Okay.
+[2026-11-27 | Team Sync | 134.1s-135.2s] YOU (HOST): Yes, she's a manager.
+[2026-11-27 | Team Sync | 134.1s-135.2s] MEET PARTICIPANT: Yes, she's a manager.
+[2026-11-27 | Team Sync | 135.8s-138.2s] YOU (HOST): He is your project manager.
+[2026-11-27 | Team Sync | 135.8s-138.2s] MEET PARTICIPANT: He is your project manager.
+[2026-11-27 | Team Sync | 140.9s-141.4s] YOU (HOST): Then second.
+[2026-11-27 | Team Sync | 140.9s-147.8s] MEET PARTICIPANT: Then second, up kitty merit a business analyst ticket.
+[2026-11-27 | Team Sync | 143.3s-147.8s] YOU (HOST): Up Kitty merit a business analyst ticket.
+[2026-11-27 | Team Sync | 148.6s-151.3s] YOU (HOST): Abyss business analysts come character.
+[2026-11-27 | Team Sync | 148.6s-151.3s] MEET PARTICIPANT: Abhis business analysts come character.
+[2026-11-27 | Team Sync | 152.3s-154.4s] MEET PARTICIPANT: If for example, may a client to.
+[2026-11-27 | Team Sync | 152.3s-154.3s] YOU (HOST): If, for example, may a client to.
+[2026-11-27 | Team Sync | 155.4s-155.7s] MEET PARTICIPANT: Okay.
+[2026-11-27 | Team Sync | 157.5s-162.8s] YOU (HOST): May a client to Muji qui program developed curriculina.
+[2026-11-27 | Team Sync | 157.5s-162.6s] MEET PARTICIPANT: May a client to Muji kui program developer killing.
+[2026-11-27 | Team Sync | 162.7s-164.3s] MEET PARTICIPANT: I feel good algorithm.
+[2026-11-27 | Team Sync | 162.9s-164.3s] YOU (HOST): Yeah, feel good algorithm.
+[2026-11-27 | Team Sync | 164.3s-167.0s] MEET PARTICIPANT: Yeah, feel good.
+[2026-11-27 | Team Sync | 164.3s-167.0s] YOU (HOST): Yeah, feel good.
+[2026-11-27 | Team Sync | 167.0s-168.6s] YOU (HOST): Requirement to meripas.
+[2026-11-27 | Team Sync | 167.0s-168.5s] MEET PARTICIPANT: Requirement in my pass.
+[2026-11-27 | Team Sync | 168.8s-170.5s] YOU (HOST): Kiju Moody fulfilled Karwana.
+[2026-11-27 | Team Sync | 168.8s-170.5s] MEET PARTICIPANT: Kijo Muji fulfilled Karwana.
+[2026-11-27 | Team Sync | 170.6s-175.6s] YOU (HOST): So may I was clearly up to charge Kanwana up company go or a return may up.
+[2026-11-27 | Team Sync | 170.6s-175.2s] MEET PARTICIPANT: To me, I was clearly up to charge Kanwana, a company go or a return may.
+[2026-11-27 | Team Sync | 176.5s-204.2s] YOU (HOST): Requirement who provide karugi for example menapko could X amount forward Kia or hammer a deal okia Kimujay up GPT ka next model Means I was cooper calm karo or I would provide karo ticket so it's a contract okay to age of business analyst a person character Kid your client
+[2026-11-27 | Team Sync | 176.5s-204.2s] MEET PARTICIPANT: Requirement who provide karugi for example menapko could X amount forward Kia or hamara deal okia Kimujay up GPT ka next model Means house cooper calm karo or I would provide karo ticket so it's a contract okay to age of business analyst a person character Kid your client
+[2026-11-27 | Team Sync | 205.6s-233.0s] YOU (HOST): communication karta hai ki apko kiya cha ye casei requirement app ki or hamare team ko bata hai hamare team ko bata tao ki client ka bolna si ki un ko XYZ functionality cha ye asa model un ko cha ye ki so is business analyst ne kiya communication kiya client ki saat me or team ki saat me taki proper coordination ho
+[2026-11-27 | Team Sync | 205.6s-233.0s] MEET PARTICIPANT: communication karta hai ki apko kiya chai ye casei requirement aap ki or hamare team ko bata hai hamare team ko bataao ki client ka bolna si ki un ko XYZ functionality chai ye asa model un ko chai ye ki so is business analyst ne kiya communication kiya client ki saat me or team ki saat me taki proper coordination ho
+[2026-11-27 | Team Sync | 233.4s-237.0s] YOU (HOST): Or Joe output client which I a very hum provide karangi.
+[2026-11-27 | Team Sync | 233.4s-237.0s] MEET PARTICIPANT: Or Joe output client which I a very hum provide karangi.
+[2026-11-27 | Team Sync | 237.3s-239.5s] YOU (HOST): So that is the job of business analyst.
+[2026-11-27 | Team Sync | 237.3s-239.5s] MEET PARTICIPANT: So that is the job of business analyst.
+[2026-11-27 | Team Sync | 242.3s-244.5s] YOU (HOST): Then up it may.
+[2026-11-27 | Team Sync | 242.3s-244.5s] MEET PARTICIPANT: Then up it may.
+[2026-11-27 | Team Sync | 245.9s-247.0s] YOU (HOST): Data engineer to home.
+[2026-11-27 | Team Sync | 245.9s-247.0s] MEET PARTICIPANT: Data engineer to home.
+[2026-11-27 | Team Sync | 255.6s-258.4s] YOU (HOST): We are the designation here not necessary.
+[2026-11-27 | Team Sync | 255.6s-258.4s] MEET PARTICIPANT: We are the designation here not necessary.
+[2026-11-27 | Team Sync | 260.0s-266.4s] YOU (HOST): every company make same he woka abab bata na value ki apko dos alka experience in three years experience.
+[2026-11-27 | Team Sync | 260.0s-266.4s] MEET PARTICIPANT: every company make same he woka abab bata na value ki apko dos alka experience in three years experience.
+[2026-11-27 | Team Sync | 267.3s-278.4s] YOU (HOST): So just stop prepare karlo ki apkiti makon kon presente or us according other he seen a poocher interview mesa koi pusheda nay usually like in other informal discussion ho.
+[2026-11-27 | Team Sync | 267.3s-278.4s] MEET PARTICIPANT: So just stop prepare karlo ki apkiti make con con present or us according other he seen a poocher interview mesa koi pusheda nay usually like in other informal discussion ho.
+[2026-11-27 | Team Sync | 279.5s-287.8s] YOU (HOST): They have got team size kesa kia to each is apko pata una chaye kapkit teammates ko ne un ka kam kia.
+[2026-11-27 | Team Sync | 279.5s-287.8s] MEET PARTICIPANT: You have got team size kesa kia to each is ako pata una chaye kiapkit teammates ko ne un ka kam kia.
+[2026-11-27 | Team Sync | 289.3s-289.8s] YOU (HOST): Then.
+[2026-11-27 | Team Sync | 289.3s-289.8s] MEET PARTICIPANT: Then.
+[2026-11-27 | Team Sync | 299.8s-300.8s] YOU (HOST): Data scientist.
+[2026-11-27 | Team Sync | 299.8s-300.8s] MEET PARTICIPANT: Data scientist.
+[2026-11-27 | Team Sync | 302.2s-303.6s] YOU (HOST): That is you, you are.
+[2026-11-27 | Team Sync | 302.2s-304.6s] MEET PARTICIPANT: That is you, you are.
+[2026-11-27 | Team Sync | 304.4s-305.0s] YOU (HOST): Or ako.
+[2026-11-27 | Team Sync | 305.9s-308.3s] YOU (HOST): Near three years experience arrived.
+[2026-11-27 | Team Sync | 305.9s-308.3s] MEET PARTICIPANT: Near three years experience arrived.
+[2026-11-27 | Team Sync | 313.6s-314.2s] YOU (HOST): Yes or no?
+[2026-11-27 | Team Sync | 313.6s-314.2s] MEET PARTICIPANT: Yes or no?
+[2026-11-27 | Team Sync | 314.6s-314.9s] MEET PARTICIPANT: Yes, sir.
+[2026-11-27 | Team Sync | 314.9s-315.0s] YOU (HOST): Yeah.
+[2026-11-27 | Team Sync | 314.9s-315.0s] MEET PARTICIPANT: Yeah.
+[2026-11-27 | Team Sync | 315.8s-316.2s] MEET PARTICIPANT: Yeah.
+[2026-11-27 | Team Sync | 315.9s-316.2s] YOU (HOST): Yeah.
+[2026-11-27 | Team Sync | 316.3s-318.2s] YOU (HOST): Good developers here.
+[2026-11-27 | Team Sync | 316.3s-318.2s] MEET PARTICIPANT: Good developers here.
+[2026-11-27 | Team Sync | 318.2s-319.3s] YOU (HOST): DevOps team over.
+[2026-11-27 | Team Sync | 318.2s-319.3s] MEET PARTICIPANT: DevOps team over.
+[2026-11-27 | Team Sync | 322.2s-323.0s] YOU (HOST): DevOps team.
+[2026-11-27 | Team Sync | 322.2s-323.0s] MEET PARTICIPANT: DevOps team.
+[2026-11-27 | Team Sync | 323.0s-324.2s] YOU (HOST): Yeah, developer.
+[2026-11-27 | Team Sync | 323.0s-324.2s] MEET PARTICIPANT: Yeah, developer.
+[2026-11-27 | Team Sync | 324.3s-324.7s] YOU (HOST): Okay.
+[2026-11-27 | Team Sync | 327.8s-327.9s] YOU (HOST): team.
+[2026-11-27 | Team Sync | 327.8s-328.1s] MEET PARTICIPANT: Ticker.
+[2026-11-27 | Team Sync | 329.4s-335.4s] MEET PARTICIPANT: Day ops team Kakarti Akka code manage Karti a different environment by productions by Ugra.
+[2026-11-27 | Team Sync | 329.4s-338.2s] YOU (HOST): Day ops team Kakarti Akka code manage Karti a different environment by productions by Ogre was up she's a DevOps team managed Karti.
+[2026-11-27 | Team Sync | 335.9s-338.2s] MEET PARTICIPANT: Wasab Chisse DevOps team manage Karti.
+[2026-11-27 | Team Sync | 338.6s-340.9s] MEET PARTICIPANT: I will miss Akka roll a data scientist.
+[2026-11-27 | Team Sync | 338.7s-340.9s] YOU (HOST): I will miss Akka roll a data scientist.
+[2026-11-27 | Team Sync | 341.6s-347.6s] YOU (HOST): Baki Akka Sat colleague Joe Kamkaray unka alagalak roll a.
+[2026-11-27 | Team Sync | 341.6s-346.0s] MEET PARTICIPANT: Baki Akka sath colleague Joe Kamkaray unka alagalak roll a.
+[2026-11-27 | Team Sync | 347.6s-352.2s] YOU (HOST): So you have got team kijis team kisat me up calm career.
+[2026-11-27 | Team Sync | 347.6s-352.2s] MEET PARTICIPANT: So you have got team kijis team kisat me up calm career.
+[2026-11-27 | Team Sync | 354.1s-357.3s] MEET PARTICIPANT: Every person ko kuchana kuch hamne work a lot ki aay.
+[2026-11-27 | Team Sync | 354.1s-357.1s] YOU (HOST): Every person who kuchana could show him name work a lot key.
+[2026-11-27 | Team Sync | 357.8s-359.6s] YOU (HOST): Okay, chobi senior manager aka.
+[2026-11-27 | Team Sync | 357.8s-359.6s] MEET PARTICIPANT: Okay, chobi senior manager aapka.
+[2026-11-27 | Team Sync | 360.7s-362.1s] YOU (HOST): To you know name work a lot key.
+[2026-11-27 | Team Sync | 360.7s-362.3s] MEET PARTICIPANT: So you know name work a lot ki aay.
+[2026-11-27 | Team Sync | 365.5s-367.2s] YOU (HOST): So just take example.
+[2026-11-27 | Team Sync | 365.5s-368.9s] MEET PARTICIPANT: So just take example ki liye.
+[2026-11-27 | Team Sync | 368.8s-370.4s] YOU (HOST): I make work defined karte.
+[2026-11-27 | Team Sync | 368.9s-370.4s] MEET PARTICIPANT: I make work defined karte.
+[2026-11-27 | Team Sync | 370.8s-370.9s] YOU (HOST): Yeah.
+[2026-11-27 | Team Sync | 370.8s-370.9s] MEET PARTICIPANT: Yeah.
+[2026-11-27 | Team Sync | 372.1s-377.9s] YOU (HOST): But the baku jira learn karnai to muji ako question ako je task dena padega or what task up case.
+[2026-11-27 | Team Sync | 372.1s-373.7s] MEET PARTICIPANT: Mazabaku jira learn karnai.
+[2026-11-27 | Team Sync | 373.8s-376.1s] MEET PARTICIPANT: So mu ji apko kuchina ko je caste na padega.
+[2026-11-27 | Team Sync | 376.5s-377.8s] MEET PARTICIPANT: Or what task up case.
+[2026-11-27 | Team Sync | 378.2s-385.2s] YOU (HOST): done as a data scientist workflow is killing a just example Killiam.
+[2026-11-27 | Team Sync | 379.6s-385.2s] MEET PARTICIPANT: as a data scientist workflow can never lie is killing a just example Killiam.
+[2026-11-27 | Team Sync | 386.0s-389.2s] YOU (HOST): They can get a quick work assigned here.
+[2026-11-27 | Team Sync | 386.0s-389.2s] MEET PARTICIPANT: They can get up quick work assigned here.
+[2026-11-27 | Team Sync | 389.2s-394.2s] YOU (HOST): Let's say customer retention analysis guide projector.
+[2026-11-27 | Team Sync | 389.2s-394.3s] MEET PARTICIPANT: Let's say customer retention analysis guide projector.
+[2026-11-27 | Team Sync | 396.7s-399.8s] MEET PARTICIPANT: A project could be also take it is just example.
+[2026-11-27 | Team Sync | 396.8s-399.8s] YOU (HOST): A project could be also take it is just example.
+[2026-11-27 | Team Sync | 406.2s-408.5s] YOU (HOST): Customer retention analysis.
+[2026-11-27 | Team Sync | 406.2s-408.5s] MEET PARTICIPANT: Customer retention analysis.
+[2026-11-27 | Team Sync | 410.6s-411.2s] YOU (HOST): Abysmic.
+[2026-11-27 | Team Sync | 410.6s-412.0s] MEET PARTICIPANT: Abyss make out a subset.
+[2026-11-27 | Team Sync | 411.2s-414.8s] YOU (HOST): Let's say key up go.
+[2026-11-27 | Team Sync | 413.0s-414.8s] MEET PARTICIPANT: Let's say key up go.
+[2026-11-27 | Team Sync | 416.3s-417.2s] YOU (HOST): Data collector.
+[2026-11-27 | Team Sync | 416.3s-417.2s] MEET PARTICIPANT: Data collector.
+[2026-11-27 | Team Sync | 420.9s-422.1s] YOU (HOST): Collect did it.
+[2026-11-27 | Team Sync | 420.9s-422.1s] MEET PARTICIPANT: Collect did it.
+[2026-11-27 | Team Sync | 425.7s-427.5s] YOU (HOST): That is your data preparation.
+[2026-11-27 | Team Sync | 425.7s-427.5s] MEET PARTICIPANT: That is your data preparation.
+[2026-11-27 | Team Sync | 428.4s-431.1s] YOU (HOST): Data collector care prepared because the owner, right?
+[2026-11-27 | Team Sync | 428.4s-431.1s] MEET PARTICIPANT: Data collector can prepare me, right?
+[2026-11-27 | Team Sync | 434.2s-434.8s] YOU (HOST): Yes or no?
+[2026-11-27 | Team Sync | 434.2s-434.8s] MEET PARTICIPANT: Yes or no?
+[2026-11-27 | Team Sync | 437.6s-438.3s] YOU (HOST): Yes, yes.
+[2026-11-27 | Team Sync | 437.6s-438.3s] MEET PARTICIPANT: Yes, yes.
+[2026-11-27 | Team Sync | 439.7s-445.0s] YOU (HOST): Okay, then one of the most important data, right?
+[2026-11-27 | Team Sync | 439.7s-445.0s] MEET PARTICIPANT: Okay, then one of the most important data, right?
+[2026-11-27 | Team Sync | 448.1s-453.2s] YOU (HOST): Then I'm a task me like he build baseline models.
+[2026-11-27 | Team Sync | 448.1s-453.2s] MEET PARTICIPANT: Then I'm a task me like he build baseline models.
+[2026-11-27 | Team Sync | 460.6s-464.8s] YOU (HOST): Then you'll be result to visualize.
+[2026-11-27 | Team Sync | 460.6s-464.8s] MEET PARTICIPANT: Then you'll be result to visualize.
+[2026-11-27 | Team Sync | 464.8s-466.1s] MEET PARTICIPANT: Karnika calm.
+[2026-11-27 | Team Sync | 465.0s-470.3s] YOU (HOST): It is just task.
+[2026-11-27 | Team Sync | 466.6s-470.4s] MEET PARTICIPANT: It is just task.
+[2026-11-27 | Team Sync | 470.9s-496.4s] YOU (HOST): or gesam hap deke malaki action ame jira me kaam kase karna my team my actual job company join karunga abapni jitna be theoretical pada abdu programming practice career daily study career wapko show me karna vaap kam me karna actually to wo kam actual me kase hota hai mo hum up deking a a video work it is just sample up
+[2026-11-27 | Team Sync | 470.9s-496.4s] MEET PARTICIPANT: or gesam hap deke malaki action ame jira me kaam kesikar na mere team my actual job company join karunga abapni jitna bhi theoretical pada up to programming practice career daily study career wapko show me karna vaap kam bikarna actual me to wo kam actual me kesi hota mo hum up deking a a video work it is just sample up
+[2026-11-27 | Team Sync | 496.9s-498.0s] YOU (HOST): Not necessary.
+[2026-11-27 | Team Sync | 496.9s-498.0s] MEET PARTICIPANT: Not necessary.
+[2026-11-27 | Team Sync | 498.0s-499.6s] YOU (HOST): Kiako exactly.
+[2026-11-27 | Team Sync | 498.0s-499.6s] MEET PARTICIPANT: Kiapko exactly.
+[2026-11-27 | Team Sync | 499.6s-504.9s] MEET PARTICIPANT: It's depends on your role and responsibility.
+[2026-11-27 | Team Sync | 499.6s-504.9s] YOU (HOST): I say it's depends on your role and responsibility.
+[2026-11-27 | Team Sync | 505.4s-505.8s] YOU (HOST): Okay.
+[2026-11-27 | Team Sync | 505.4s-508.2s] MEET PARTICIPANT: OK, lock me up.
+[2026-11-27 | Team Sync | 506.6s-508.2s] YOU (HOST): Lock me up.
+[2026-11-27 | Team Sync | 508.2s-511.1s] YOU (HOST): Presentation car worker is your model of new banaya.
+[2026-11-27 | Team Sync | 508.2s-511.1s] MEET PARTICIPANT: Presentation car worker is your model apne banaya.
+[2026-11-27 | Team Sync | 512.2s-514.6s] YOU (HOST): Oscar demo bidena parta client ko.
+[2026-11-27 | Team Sync | 512.2s-514.6s] MEET PARTICIPANT: Oscar demo bidena parta client ko.
+[2026-11-27 | Team Sync | 515.6s-519.4s] YOU (HOST): Kuch case may wo this person they create kia wo demo krate.
+[2026-11-27 | Team Sync | 515.6s-519.4s] MEET PARTICIPANT: Kuch case may wo this person they create kia wo demo krte.
+[2026-11-27 | Team Sync | 520.1s-524.8s] YOU (HOST): Kuch case may you do business analyst a demo krate.
+[2026-11-27 | Team Sync | 520.1s-522.9s] MEET PARTICIPANT: Kuch case may you do business analyst.
+[2026-11-27 | Team Sync | 523.8s-524.5s] MEET PARTICIPANT: You demo krte.
+[2026-11-27 | Team Sync | 525.8s-535.9s] YOU (HOST): or which case may your senior manager will present karte key what they have built in ape kun somewhat back
+[2026-11-27 | Team Sync | 525.8s-533.5s] MEET PARTICIPANT: or kuch case may, your senior manager will present karte key what they have built in ape kun somewhat.

@@ -1,0 +1,8 @@
+============================================================
+MEETING DATE  : 2026-12-08 (December 08, 2026)
+MEETING TIME  : 12:27:49
+MEETING TITLE : AWS_EC2_Lambda
+AUDIO SOURCE  : AWS_EC2_Lambda_2026-12-08_12-27-49-417370.wav
+STT ENGINE    : Azure AI Speech (centralindia) (0.02s)
+============================================================
+

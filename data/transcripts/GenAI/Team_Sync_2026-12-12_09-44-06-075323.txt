@@ -1,0 +1,9 @@
+============================================================
+MEETING DATE  : 2026-12-12 (December 12, 2026)
+MEETING TIME  : 09:44:06
+MEETING TITLE : Team Sync
+AUDIO SOURCE  : Team_Sync_2026-12-12_09-44-06-075323.wav
+STT ENGINE    : Groq Free (whisper-large-v3) (2.94s)
+============================================================
+
+[2026-12-12 | Team Sync | 0.0s-4.4s] MEET PARTICIPANT: यह पूछे को प्रोशन तो आपके लिए क्या करना पड़ेगा आपको जो अटस्किनिंग है रेट

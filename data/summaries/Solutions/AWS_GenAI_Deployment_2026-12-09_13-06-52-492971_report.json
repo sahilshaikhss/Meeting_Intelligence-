@@ -1,0 +1,141 @@
+{
+  "meeting_summary": "The meeting series covered the end-to-end deployment of a GenAI chatbot application on AWS cloud, emphasizing best practices in configuration management, document processing, and system integration. Key topics included maintaining configuration parameters in separate YAML files, setting up embedding models and vector stores, and building indexing pipelines for document ingestion. The team also addressed UI development using Streamlit and React, secure API key management, and AWS instance selection with appropriate security configurations. Challenges such as handling multiple document types, ensuring strict LLM compliance, and validating user inputs were discussed alongside action plans for deployment readiness and testing.",
+  "key_discussions": [
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "372.0s-417.2s",
+      "topic": "Configuration management",
+      "discussion": "Explained the importance of maintaining parameters in config.yml for easy modification without changing source code."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "735.4s-755.5s",
+      "topic": "Vector store creation and persistence",
+      "discussion": "Explained creating vector stores, defining persist directories, and loading configurations for embeddings."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1472.6s-1509.0s",
+      "topic": "Document upload and processing",
+      "discussion": "Discussed support for multiple document types, loading documents, and managing file paths and directories."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "2293.0s-2379.3s",
+      "topic": "Project structure and templates",
+      "discussion": "Standard project structure includes source code files, Dockerfile, requirements.txt, and project template scripts for consistency."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "2603.8s-2629.8s",
+      "topic": "Python virtual environment setup",
+      "discussion": "Explained creating and activating a Python virtual environment and installing packages."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "3181.4s-3194.1s",
+      "topic": "Deployment readiness",
+      "discussion": "Confirmed readiness to proceed with deployment and emphasized the importance of a clean deployment process."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "3334.9s-3342.2s",
+      "topic": "AWS instance selection",
+      "discussion": "Discussed upgrading from T3 micro to T2 small or T2 medium instances due to memory and CPU requirements for the project."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "3515.5s-3540.5s",
+      "topic": "Security group and firewall configuration",
+      "discussion": "Covered setting up AWS security groups and firewall rules to allow HTTP and HTTPS traffic and secure application access."
+    }
+  ],
+  "decisions": [
+    "Maintain all project constants and parameters in a separate config.yml file for easier future changes (YOU (HOST), 372.0s-417.2s).",
+    "Use ChromaDB as the vector store for embedding storage (YOU (HOST), 796.1s-800.5s).",
+    "Use streamlit for UI simulation and React for production (YOU, 1231.2s-1247.7s).",
+    "Store API keys in a .env file or secret store (YOU, 1331.8s-1349.5s).",
+    "Proceed with deployment on AWS cloud (YOU (HOST), 3181.4s).",
+    "Select T2 small or T2 medium instances instead of T3 micro for deployment (YOU (HOST), 3334.9s).",
+    "Create new AWS key pair for instance access despite having existing keys (YOU (HOST), 3428.8s)."
+  ],
+  "blockers_and_issues": [
+    "No one has tried deployment yet, indicating a potential delay or lack of hands-on experience.",
+    "Need to correctly integrate multiple models and source code components.",
+    "Ensuring strict compliance and accuracy in LLM responses to avoid fabricated information.",
+    "Need to ensure proper exception handling for file not found and other errors.",
+    "T3 micro instance has insufficient memory (1 GB) for project requirements.",
+    "Firewall and security group rules must be correctly configured to allow necessary HTTP/HTTPS traffic."
+  ],
+  "action_items": [
+    {
+      "task": "Revise the deployment part and proceed with AWS cloud deployment",
+      "owner": "YOU (HOST)",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Define and configure embedding models and vector stores with persistence directories.",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Develop indexing pipeline to load documents and create vector stores.",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Integrate backend source code with frontend UI for document upload and query handling.",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Create and store API keys securely in .env or secret store",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Implement document upload functionality supporting PDF, doc, and text files",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Add exception handling for file not found and other errors in the application",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Create and activate Python virtual environment for the project.",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Prepare requirements.txt file listing all necessary packages.",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Launch AWS instance with selected configuration (T2 small or T2 medium)",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Create and manage AWS key pairs for instance access",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Configure AWS security groups and firewall to allow HTTP and HTTPS traffic",
+      "owner": "Unknown",
+      "deadline": "Unknown"
+    }
+  ],
+  "metadata": {
+    "department": "Solutions",
+    "project": "Solutions",
+    "meeting_title": "AWS_GenAI_Deployment",
+    "meeting_date": "2026-12-09",
+    "llm_provider": "azure_openai",
+    "source_transcript": "AWS_GenAI_Deployment_2026-12-09_13-06-52-492971.txt",
+    "refinement_warnings": []
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "meeting_summary": "The meeting covered comprehensive aspects of project management using Jira, including defining team roles, task workflows, and sprint planning within an Agile framework. Key roles such as project manager, business analyst, data scientist, and DevOps were discussed along with their responsibilities in task management and client communication. The use of AI to automate tasks like PPT creation and caption generation was highlighted as a valuable feature. Additionally, sprint scheduling, task estimation, allocation based on team capacity, and progress tracking through daily reporting and demos were emphasized to ensure timely delivery. Decisions were made to use Jira as the primary tool, assign clear responsibilities, and implement AI features to enhance productivity.",
+  "key_discussions": [
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "111.5s-138.2s",
+      "topic": "Project Team Roles",
+      "discussion": "Discussed the composition of the project team including the project manager, business analyst, data scientist, and their experience levels."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "176.5s-233.0s",
+      "topic": "Business Analyst Responsibilities",
+      "discussion": "Explained the role of the business analyst in gathering client requirements, communicating with the team, and ensuring proper coordination."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "389.2s-470.4s",
+      "topic": "Data Scientist Workflow and Task Management",
+      "discussion": "Outlined example tasks for data scientists such as customer retention analysis, data collection, preparation, model building, and result visualization within Jira."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "508.2s-533.5s",
+      "topic": "Presentation and Demo Responsibilities",
+      "discussion": "Covered who is responsible for presenting and demoing the developed models or solutions to clients, including business analysts and senior managers."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "857.0s-872.6s",
+      "topic": "Jira Tool Usage",
+      "discussion": "Explained how Jira handles use cases, tasks, user stories, and workflow management for the team."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "877.5s-937.8s",
+      "topic": "AI Use Cases and End User Features",
+      "discussion": "Discussed AI use cases such as automatic PPT creation from raw files, caption generation for social media posts, and end user file uploads."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1258.7s-1294.4s",
+      "topic": "Sprint schedule and working days",
+      "discussion": "Sprint starts on Monday and runs through Friday, with Saturday and Sunday off, making it a five working day sprint."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1324.1s-1352.4s",
+      "topic": "Task allocation based on team capacity",
+      "discussion": "Tasks are allocated within two-week sprints based on the capacity of the team, considering the number of team members and their roles."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1357.4s-1379.5s",
+      "topic": "Task estimation",
+      "discussion": "Task durations are estimated roughly, for example, some tasks may take three or four days, and these estimates guide task addition to the sprint."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1380.8s-1407.9s",
+      "topic": "Reporting and progress tracking",
+      "discussion": "Daily reporting is required every 15 days to track what work has been done, with a demo planned after the sprint to show progress."
+    },
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "1504.1s-1514.5s",
+      "topic": "Sprint completion goals",
+      "discussion": "The goal is to complete all allocated tasks within the 10 working days of the sprint."
+    }
+  ],
+  "decisions": [
+    "Use Jira as the primary tool for task and workflow management (YOU (HOST), 14.9s-16.1s)",
+    "Business analyst to communicate client requirements and coordinate with the team (YOU (HOST), 176.5s-233.0s)",
+    "Data scientists to follow defined workflows for data preparation, model building, and visualization tasks within Jira (YOU (HOST), 378.2s-470.4s)",
+    "Presentation and demos to be conducted by business analysts or senior managers depending on the case (YOU (HOST), 508.2s-533.5s)",
+    "Implement AI features such as automatic PPT creation and caption generation for end user convenience (YOU (HOST), 877.5s-937.8s)",
+    "Sprint duration is set to two weeks with five working days per week (YOU (HOST), 1258.7s-1294.4s)",
+    "Daily reporting and sprint demos will be conducted every 15 days (YOU (HOST), 1380.8s-1407.9s)"
+  ],
+  "blockers_and_issues": [
+    "No explicit blockers or technical issues were raised during this segment."
+  ],
+  "action_items": [
+    {
+      "task": "Prepare and document client requirements and use cases in Jira",
+      "owner": "Business Analyst",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Assign and manage data scientist tasks such as data collection, preparation, model building, and visualization in Jira",
+      "owner": "Data Scientist",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Conduct presentations and demos of developed models to clients",
+      "owner": "Business Analyst or Senior Manager",
+      "deadline": "Unknown"
+    },
+    {
+      "task": "Develop AI-powered features for automatic PPT creation and caption generation",
+      "owner": "Development Team",
+      "deadline": "Unknown"
+    }
+  ],
+  "metadata": {
+    "department": "Solutions",
+    "project": "Solutions",
+    "meeting_title": "Jira",
+    "meeting_date": "2026-11-27",
+    "llm_provider": "azure_openai",
+    "source_transcript": "2026-11-27_10-13-12_Solutions_Jira.txt"
+  }
+}

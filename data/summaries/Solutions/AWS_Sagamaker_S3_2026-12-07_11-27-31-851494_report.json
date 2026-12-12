@@ -1,0 +1,17 @@
+{
+  "meeting_summary": "The transcript is searchable. Automated report refinement did not complete; see the transcript for full details.",
+  "key_discussions": [],
+  "decisions": [],
+  "blockers_and_issues": [],
+  "action_items": [],
+  "metadata": {
+    "department": "Solutions",
+    "project": "Solutions",
+    "meeting_title": "AWS_Sagamaker_S3",
+    "meeting_date": "2026-12-07",
+    "llm_provider": "azure_openai",
+    "source_transcript": "AWS_Sagamaker_S3_2026-12-07_11-27-31-851494.txt",
+    "refinement_warning": "RuntimeError: Azure report regeneration was blocked by automatic review; transcript retained locally and indexed without external processing.",
+    "refinement_pending": true
+  }
+}

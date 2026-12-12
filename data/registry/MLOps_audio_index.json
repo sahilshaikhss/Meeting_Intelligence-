@@ -1,0 +1,63 @@
+{
+  "by_hash": {
+    "e7a9e844849569eaa59411a13e5ec30334c6329a417922e6100f5c7c125be4d3": {
+      "sha256": "e7a9e844849569eaa59411a13e5ec30334c6329a417922e6100f5c7c125be4d3",
+      "department": "MLOps",
+      "original_filename": "5d9f819c-d528-43c0-b216-61599366c087.wav",
+      "size_bytes": 485504,
+      "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\MLOps\\5d9f819c-d528-43c0-b216-61599366c087.wav",
+      "audio_deleted": false,
+      "ingested_at": 1796641546.981968,
+      "ingested_at_iso": "2026-12-07T11:05:46.981968+00:00",
+      "expires_at": 1796900746.981968,
+      "expires_at_iso": "2026-12-10T11:05:46.981968+00:00",
+      "raw_transcript_txt": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\MLOps\\5d9f819c-d528-43c0-b216-61599366c087_raw.txt",
+      "raw_transcript_json": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\MLOps\\5d9f819c-d528-43c0-b216-61599366c087_raw.json",
+      "llm_transcript_txt": "C:\\Meeting_Intelligence_React\\data\\transcripts\\llm\\MLOps\\5d9f819c-d528-43c0-b216-61599366c087_llm.txt",
+      "llm_transcript_md": "C:\\Meeting_Intelligence_React\\data\\transcripts\\llm\\MLOps\\5d9f819c-d528-43c0-b216-61599366c087_llm.md",
+      "refined_transcript_txt": "C:\\Meeting_Intelligence_React\\data\\transcripts\\MLOps\\5d9f819c-d528-43c0-b216-61599366c087.txt",
+      "summary_report_json": "C:\\Meeting_Intelligence_React\\data\\summaries\\MLOps\\5d9f819c-d528-43c0-b216-61599366c087_report.json"
+    },
+    "c07f016533b1a52461913fd5c5ca5d50a833b20661747ef237dcd3d5867cc8a5": {
+      "sha256": "c07f016533b1a52461913fd5c5ca5d50a833b20661747ef237dcd3d5867cc8a5",
+      "department": "MLOps",
+      "original_filename": "e2d91778-a7a0-471b-80fb-efd0f1791d59.wav",
+      "size_bytes": 310168,
+      "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\MLOps\\e2d91778-a7a0-471b-80fb-efd0f1791d59.wav",
+      "audio_deleted": false,
+      "ingested_at": 1796641561.9581177,
+      "ingested_at_iso": "2026-12-07T11:06:01.958118+00:00",
+      "expires_at": 1796900761.9581177,
+      "expires_at_iso": "2026-12-10T11:06:01.958118+00:00",
+      "raw_transcript_txt": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\MLOps\\e2d91778-a7a0-471b-80fb-efd0f1791d59_raw.txt",
+      "raw_transcript_json": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\MLOps\\e2d91778-a7a0-471b-80fb-efd0f1791d59_raw.json",
+      "llm_transcript_txt": "C:\\Meeting_Intelligence_React\\data\\transcripts\\llm\\MLOps\\e2d91778-a7a0-471b-80fb-efd0f1791d59_llm.txt",
+      "llm_transcript_md": "C:\\Meeting_Intelligence_React\\data\\transcripts\\llm\\MLOps\\e2d91778-a7a0-471b-80fb-efd0f1791d59_llm.md",
+      "refined_transcript_txt": "C:\\Meeting_Intelligence_React\\data\\transcripts\\MLOps\\e2d91778-a7a0-471b-80fb-efd0f1791d59.txt",
+      "summary_report_json": "C:\\Meeting_Intelligence_React\\data\\summaries\\MLOps\\e2d91778-a7a0-471b-80fb-efd0f1791d59_report.json"
+    },
+    "67bcafc03b2fc3a17074665aa8213e6e0e98557d4ee2e4e3d821a2087680de93": {
+      "sha256": "67bcafc03b2fc3a17074665aa8213e6e0e98557d4ee2e4e3d821a2087680de93",
+      "department": "MLOps",
+      "original_filename": "1fda4c75-e1b0-4c1e-9655-bce12c267b30.wav",
+      "size_bytes": 57084,
+      "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\MLOps\\1fda4c75-e1b0-4c1e-9655-bce12c267b30.wav",
+      "audio_deleted": false,
+      "ingested_at": 1796641890.4177558,
+      "ingested_at_iso": "2026-12-07T11:11:30.417756+00:00",
+      "expires_at": 1796901090.4177558,
+      "expires_at_iso": "2026-12-10T11:11:30.417756+00:00",
+      "raw_transcript_txt": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\MLOps\\1fda4c75-e1b0-4c1e-9655-bce12c267b30_raw.txt",
+      "raw_transcript_json": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\MLOps\\1fda4c75-e1b0-4c1e-9655-bce12c267b30_raw.json",
+      "llm_transcript_txt": "C:\\Meeting_Intelligence_React\\data\\transcripts\\llm\\MLOps\\1fda4c75-e1b0-4c1e-9655-bce12c267b30_llm.txt",
+      "llm_transcript_md": "C:\\Meeting_Intelligence_React\\data\\transcripts\\llm\\MLOps\\1fda4c75-e1b0-4c1e-9655-bce12c267b30_llm.md",
+      "refined_transcript_txt": "C:\\Meeting_Intelligence_React\\data\\transcripts\\MLOps\\1fda4c75-e1b0-4c1e-9655-bce12c267b30.txt",
+      "summary_report_json": "C:\\Meeting_Intelligence_React\\data\\summaries\\MLOps\\1fda4c75-e1b0-4c1e-9655-bce12c267b30_report.json"
+    }
+  },
+  "by_name_size": {
+    "5d9f819c-d528-43c0-b216-61599366c087.wav:485504": "e7a9e844849569eaa59411a13e5ec30334c6329a417922e6100f5c7c125be4d3",
+    "e2d91778-a7a0-471b-80fb-efd0f1791d59.wav:310168": "c07f016533b1a52461913fd5c5ca5d50a833b20661747ef237dcd3d5867cc8a5",
+    "1fda4c75-e1b0-4c1e-9655-bce12c267b30.wav:57084": "67bcafc03b2fc3a17074665aa8213e6e0e98557d4ee2e4e3d821a2087680de93"
+  }
+}

@@ -1,0 +1,38 @@
+# Local secrets and Python environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+ENV/
+node_modules/
+**/node_modules/
+apps/web/dist/
+dist/
+build/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.tsbuildinfo
+
+# Recorded audio and temporary uploads
+data/audio/
+data/.runtime/
+data/.uploads/
+
+# Audio files anywhere in the project
+*.[wW][aA][vV]
+*.[mM][pP]3
+*.[mM]4[aA]
+*.[oO][gG][gG]
+*.[fF][lL][aA][cC]
+*.[aA][aA][cC]
+*.[wW][eE][bB][mM]
+*.[wW][mM][aA]
+*.[aA][iI][fF]
+*.[aA][iI][fF][fF]
+*.[oO][pP][uU][sS]
+*.[mM]4[bB]
+*.[mM]4[pP]
+*.[aA][mM][rR]

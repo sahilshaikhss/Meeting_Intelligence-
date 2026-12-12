@@ -1,0 +1,65 @@
+============================================================
+MEETING DATE  : 2026-12-06 (December 06, 2026)
+MEETING TIME  : 15:47:50
+MEETING TITLE : Team Sync
+AUDIO SOURCE  : c1ef0d42-301a-48ae-a9f3-9248be1e46d5.wav
+STT ENGINE    : Azure AI Speech (centralindia) (22.85s)
+============================================================
+
+[2026-12-06 | Team Sync | 0.6s-12.3s] MEET PARTICIPANT: I'd say for edge maker.
+[2026-12-06 | Team Sync | 13.0s-14.0s] MEET PARTICIPANT: I'm doing it.
+[2026-12-06 | Team Sync | 14.7s-14.9s] MEET PARTICIPANT: Okay.
+[2026-12-06 | Team Sync | 15.9s-16.4s] MEET PARTICIPANT: Notebook.
+[2026-12-06 | Team Sync | 16.7s-17.2s] MEET PARTICIPANT: Okay.
+[2026-12-06 | Team Sync | 17.5s-28.8s] MEET PARTICIPANT: Uh in three medium, three large, extra large, right?
+[2026-12-06 | Team Sync | 62.4s-62.7s] MEET PARTICIPANT: Right.
+[2026-12-06 | Team Sync | 63.4s-65.2s] MEET PARTICIPANT: I am copy important.
+[2026-12-06 | Team Sync | 65.8s-66.0s] MEET PARTICIPANT: Right.
+[2026-12-06 | Team Sync | 67.3s-69.1s] MEET PARTICIPANT: I am user or role.
+[2026-12-06 | Team Sync | 69.8s-70.1s] MEET PARTICIPANT: Right.
+[2026-12-06 | Team Sync | 70.3s-74.2s] MEET PARTICIPANT: But the role temporary role.
+[2026-12-06 | Team Sync | 75.0s-78.2s] MEET PARTICIPANT: Why this role is important to execute, to perform these actions.
+[2026-12-06 | Team Sync | 78.8s-79.0s] MEET PARTICIPANT: Right.
+[2026-12-06 | Team Sync | 79.2s-81.1s] MEET PARTICIPANT: So for that purpose, this role is important.
+[2026-12-06 | Team Sync | 81.7s-83.8s] MEET PARTICIPANT: I am role.
+[2026-12-06 | Team Sync | 84.7s-86.4s] MEET PARTICIPANT: Amazon SageMaker execution role.
+[2026-12-06 | Team Sync | 86.8s-87.8s] MEET PARTICIPANT: This role is the right.
+[2026-12-06 | Team Sync | 88.2s-90.4s] MEET PARTICIPANT: So a rule, Q importance of the year.
+[2026-12-06 | Team Sync | 92.0s-94.7s] MEET PARTICIPANT: AWS customer is good connectly, right?
+[2026-12-06 | Team Sync | 95.2s-96.6s] MEET PARTICIPANT: So we have great current.
+[2026-12-06 | Team Sync | 97.2s-100.2s] MEET PARTICIPANT: Execute connectly a role for importance of the role change.
+[2026-12-06 | Team Sync | 104.0s-122.7s] MEET PARTICIPANT: by default but my school full access then at the mail school and Amazon SageMaker also click okay you have a full access with this but execution role is sufficient for executing the any role right inside this AWS SageMaker okay Phylliska is user coming root access they like notebook
+[2026-12-06 | Team Sync | 123.8s-136.4s] MEET PARTICIPANT: Although I'm a root access the night of hero concerned my jacket, you have a notebook to start karke use kasate root access generally right you have a by default optionally this go by default I think it give the user root access to notebook yes.
+[2026-12-06 | Team Sync | 137.2s-142.7s] MEET PARTICIPANT: Here I have it they call encryption happy custom encryption of optionally happy or.
+[2026-12-06 | Team Sync | 142.7s-144.5s] MEET PARTICIPANT: Notebook create career encrypted.
+[2026-12-06 | Team Sync | 145.8s-147.7s] MEET PARTICIPANT: Other car now that the a.
+[2026-12-06 | Team Sync | 148.7s-151.7s] MEET PARTICIPANT: But I'm sorry.
+[2026-12-06 | Team Sync | 153.3s-176.8s] MEET PARTICIPANT: data store encrypted right data in rest store right has great or security of school data other media access rate maker by right this school secret notebook right inclusion product inclusion concept general make
+[2026-12-06 | Team Sync | 178.4s-188.6s] MEET PARTICIPANT: We have the option in network git repository up to git repository up to uh clone karnat medika dunga up about my case of clone katabi cleaning up to busk create node instance.
+[2026-12-06 | Team Sync | 189.9s-193.9s] MEET PARTICIPANT: I mean, yeah, it's gonna be a baki ki option mini as it is by default short there, right?
+[2026-12-06 | Team Sync | 193.9s-194.1s] MEET PARTICIPANT: Yeah.
+[2026-12-06 | Team Sync | 194.7s-195.1s] MEET PARTICIPANT: Take it.
+[2026-12-06 | Team Sync | 195.4s-197.5s] MEET PARTICIPANT: This go up to create notebook instance, create karma.
+[2026-12-06 | Team Sync | 200.3s-201.6s] MEET PARTICIPANT: So for a time layer, right?
+[2026-12-06 | Team Sync | 201.8s-206.8s] MEET PARTICIPANT: Yeah, mother pending statement, mother 2-3 minutes later to start the service, right?
+[2026-12-06 | Team Sync | 207.6s-212.6s] MEET PARTICIPANT: Right, so a bit to come in notebook instance, create karate, take it to a notebook instance.
+[2026-12-06 | Team Sync | 212.6s-213.4s] MEET PARTICIPANT: Jupiter create hoga.
+[2026-12-06 | Team Sync | 214.0s-219.6s] MEET PARTICIPANT: So just say, right, how many polyab notebook, let's suppose the IPN notebook here, right?
+[2026-12-06 | Team Sync | 220.6s-222.1s] MEET PARTICIPANT: Jupiter notebook, right?
+[2026-12-06 | Team Sync | 222.2s-223.0s] MEET PARTICIPANT: Jupiter lab up.
+[2026-12-06 | Team Sync | 223.0s-225.1s] MEET PARTICIPANT: And Jupiter law, right?
+[2026-12-06 | Team Sync | 225.1s-226.6s] MEET PARTICIPANT: You have to search for, right?
+[2026-12-06 | Team Sync | 227.5s-228.4s] MEET PARTICIPANT: Jupiter notebook.
+[2026-12-06 | Team Sync | 231.4s-236.4s] MEET PARTICIPANT: Right, yeah, Jupiter file open hoga.
+[2026-12-06 | Team Sync | 237.1s-237.8s] MEET PARTICIPANT: Jupiter notebook.
+[2026-12-06 | Team Sync | 238.2s-252.0s] MEET PARTICIPANT: Jupiter notebook or you can see Jupiter lab right so that we can do the end to end development in the AWS cloud cloud environment, right?
+[2026-12-06 | Team Sync | 252.0s-253.2s] MEET PARTICIPANT: So let's wait for this.
+[2026-12-06 | Team Sync | 256.5s-257.6s] MEET PARTICIPANT: Okay, it is in state.
+[2026-12-06 | Team Sync | 265.5s-273.3s] MEET PARTICIPANT: Okay, the meantime, make it up or it's called AB bata later up to the features of the right AWS SageMaker component.
+[2026-12-06 | Team Sync | 277.7s-278.3s] MEET PARTICIPANT: Okay, it is a.
+[2026-12-06 | Team Sync | 278.3s-280.8s] MEET PARTICIPANT: It is.
+[2026-12-06 | Team Sync | 281.2s-285.2s] MEET PARTICIPANT: Okay, it's may have a pass AWS.
+[2026-12-06 | Team Sync | 285.6s-287.0s] MEET PARTICIPANT: Okay, Sagemaker service.
+[2026-12-06 | Team Sync | 287.0s-290.8s] MEET PARTICIPANT: Okay, the Jupiter lab.
+[2026-12-06 | Team Sync | 294.9s-320.1s] MEET PARTICIPANT: okay nothing but you can see it is a fully managed right I can see it is a fully managed or you can see right development right models and file right it is the managed comfort right it is a managed comfort right where you can
+[2026-12-06 | Team Sync | 331.3s-353.6s] MEET PARTICIPANT: development work right development work right where you can development work by using the right models right dot we have files or I can see using the dot ip and right dot ip and file okay or it is similar I'll call it I say

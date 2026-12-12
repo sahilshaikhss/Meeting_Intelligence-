@@ -1,0 +1,12 @@
+============================================================
+MEETING DATE  : 2026-12-07 (December 07, 2026)
+MEETING TIME  : 15:57:10
+MEETING TITLE : Self
+AUDIO SOURCE  : ae421107-6cfa-4c7c-a052-d053bb3b5a7c.wav
+STT ENGINE    : Azure AI Speech (centralindia) (0.86s)
+============================================================
+
+[2026-12-07 | Self | 2.5s-3.4s] YOU (HOST): Good morning, everyone.
+[2026-12-07 | Self | 3.6s-5.8s] YOU (HOST): Myself, Sahil Sarikshaikh.
+[2026-12-07 | Self | 6.4s-7.6s] YOU (HOST): I'm from Ahmednagar.
+[2026-12-07 | Self | 8.0s-14.7s] YOU (HOST): I recently graduated in Artificial Intelligence and Data Science, currently working at the Data Science Internet Velocity.

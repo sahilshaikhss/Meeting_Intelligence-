@@ -1,0 +1,22 @@
+{
+  "meeting_summary": "The meeting began with the host introducing himself as Sahil Sarikshaikh from Ahmednagar. He shared his recent graduation in Artificial Intelligence and Data Science and mentioned his current role at Data Science Internet Velocity. This segment served as a brief personal introduction to set the context for the meeting.",
+  "key_discussions": [
+    {
+      "speaker": "YOU (HOST)",
+      "timestamp": "2.5s-14.7s",
+      "topic": "Introduction",
+      "discussion": "The host introduced himself, his background, and current work affiliation."
+    }
+  ],
+  "decisions": [],
+  "blockers_and_issues": [],
+  "action_items": [],
+  "metadata": {
+    "department": "GenAI",
+    "project": "GenAI",
+    "meeting_title": "Self",
+    "meeting_date": "2026-12-07",
+    "llm_provider": "azure_openai",
+    "source_transcript": "2026-12-07_15-57-10_GenAI_Self.txt"
+  }
+}
