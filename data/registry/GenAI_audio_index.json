@@ -251,6 +251,24 @@
       "llm_transcript_md": "C:\\Meeting_Intelligence_React\\data\\transcripts\\llm\\GenAI\\Team_Sync_2026-12-12_09-44-06-075323_llm.md",
       "refined_transcript_txt": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\Team_Sync_2026-12-12_09-44-06-075323.txt",
       "summary_report_json": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\Team_Sync_2026-12-12_09-44-06-075323_report.json"
+    },
+    "e4fd1c0e4b9e168a21d8f8cfe004de8620cbd9da44b81ca8ececde9321fb5598": {
+      "sha256": "e4fd1c0e4b9e168a21d8f8cfe004de8620cbd9da44b81ca8ececde9321fb5598",
+      "department": "GenAI",
+      "original_filename": "test1_2026-12-12_13-46-12-594734.wav",
+      "size_bytes": 222004,
+      "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\test1_2026-12-12_13-46-12-594734.wav",
+      "audio_deleted": false,
+      "ingested_at": 1797063372.6516786,
+      "ingested_at_iso": "2026-12-12T08:16:12.651679+00:00",
+      "expires_at": 1797322572.6516786,
+      "expires_at_iso": "2026-12-15T08:16:12.651679+00:00",
+      "raw_transcript_txt": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\test1_2026-12-12_13-46-12-594734_raw.txt",
+      "raw_transcript_json": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\test1_2026-12-12_13-46-12-594734_raw.json",
+      "llm_transcript_txt": "C:\\Meeting_Intelligence_React\\data\\transcripts\\llm\\GenAI\\test1_2026-12-12_13-46-12-594734_llm.txt",
+      "llm_transcript_md": "C:\\Meeting_Intelligence_React\\data\\transcripts\\llm\\GenAI\\test1_2026-12-12_13-46-12-594734_llm.md",
+      "refined_transcript_txt": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\test1_2026-12-12_13-46-12-594734.txt",
+      "summary_report_json": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\test1_2026-12-12_13-46-12-594734_report.json"
     }
   },
   "by_name_size": {
@@ -267,6 +285,7 @@
     "300891a9-1ac5-440e-8536-03708d37352b.mp3:8574014": "215c682bd94e9bb7218ff432425506fbd0daa3c23b77470ab560c29a1e63e8c6",
     "b890ec3d-ce39-4827-ac04-8e36714eed54.wav:323808": "f8ea1c7c8b4c4eeb62c16c7a0e95cd253dfd8ae0fd3d7dd9d2f6c15233bcb5a3",
     "0260d983-17c1-447f-b8cb-7fcc000aa39f.mp3:149769404": "4556df2db4659ec2f4dcf5c9d82ff32fc84fbf07fd0b933811e00af62578a4c6",
-    "Team_Sync_2026-12-12_09-44-06-075323.wav:283136": "95cffd05c83113c209a8704449aff63cdb402a0c5b6202abce9277b05d16585d"
+    "Team_Sync_2026-12-12_09-44-06-075323.wav:283136": "95cffd05c83113c209a8704449aff63cdb402a0c5b6202abce9277b05d16585d",
+    "test1_2026-12-12_13-46-12-594734.wav:222004": "e4fd1c0e4b9e168a21d8f8cfe004de8620cbd9da44b81ca8ececde9321fb5598"
   }
 }

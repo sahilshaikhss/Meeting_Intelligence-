@@ -1,3 +1,4 @@
+/// <reference types="vite/client" />
 import { FormEvent, useEffect, useRef, useState } from "react";
 import {
   Activity, AudioLines, BookOpen, CalendarDays, CheckCircle2, Clock3, FileText,
@@ -38,7 +39,17 @@ function pipelineStepCaption(job: Job | undefined, step: number, detail: string)
   return "Waiting";
 }
 
+const browserCapture = import.meta.env.PROD;
 function HostPage() {
+  const recorder = useRef<MediaRecorder>();
+  useEffect(() => () => {
+    const current = recorder.current;
+    if (current) {
+      current.onstop = null;
+      if (current.state !== "inactive") current.stop();
+      current.stream.getTracks().forEach(track => track.stop());
+    }
+  }, []);
   const { theme } = useAppearance();
   const { user, setUser, checking } = useSignedIn("host");
   const [title, setTitle] = useState("Team Sync");
@@ -90,6 +101,7 @@ function HostPage() {
   }, [job?.status, recordingStartedAt]);
   useEffect(() => {
     if (job?.status !== "recording") { setMicrophoneLevel(0); setMicrophoneSignal("idle"); return; }
+    if (browserCapture) return;
     let alive = true;
     const poll = async () => {
       try {
@@ -129,11 +141,36 @@ function HostPage() {
   async function startRecording() {
     setError(""); setNotice(""); setUploadFailure(""); setLoading(true);
     try {
+      if (browserCapture) {
+        const mime = ["audio/webm;codecs=opus", "audio/mp4", "audio/ogg"].find(type => MediaRecorder.isTypeSupported(type));
+        if (!mime) throw new Error("Use the audio file upload in this browser.");
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        try {
+          const current = new MediaRecorder(stream, { mimeType: mime });
+          recorder.current = current;
+          const chunks: Blob[] = [];
+          current.ondataavailable = event => { if (event.data.size) chunks.push(event.data); };
+          current.onstop = () => {
+            stream.getTracks().forEach(track => track.stop());
+            recorder.current = undefined;
+            const ext = mime.includes("mp4") ? "m4a" : mime.includes("ogg") ? "ogg" : "webm";
+            void sendAudio(new File(chunks, "meeting." + ext, { type: mime }));
+          };
+          current.start(1000);
+        } catch (err) {
+          stream.getTracks().forEach(track => track.stop());
+          throw err;
+        }
+        setJobId(""); setRecordingStartedAt(Date.now()); setMicrophoneMuted(false); setElapsedSeconds(0);
+        setJob({ job_id: "", status: "recording", message: "Recording your microphone" });
+        return;
+      }
       const result = await api<{ job_id: string }>("/recording/start", postJson({ title, meeting_date: date, stt_engine: stt, llm_provider: llm }));
       setJobId(result.job_id); setLoading(true); setElapsedSeconds(0); setRecordingStartedAt(Date.now()); setMicrophoneMuted(false); setJob({ job_id: result.job_id, status: "recording", message: "Recording microphone and system audio", stage: 1, stage_label: "Capture audio" });
     } catch (err) { setLoading(false); setError(err instanceof Error ? err.message : "Could not start recording."); }
   }
   async function stopRecording() {
+    if (recorder.current) { if (recorder.current.state === "recording") recorder.current.stop(); return; }
     setError("");
     try { const result = await api<{ status?: string }>("/recording/stop", { method: "POST" }); setJob(previous => previous ? { ...previous, status: result.status || "stopping", message: "Saving audio and starting processing" } : previous); }
     catch (err) { setError(err instanceof Error ? err.message : "Could not stop recording."); }
@@ -141,6 +178,10 @@ function HostPage() {
   async function toggleMicrophoneMute() {
     if (muteBusy) return;
     const nextMuted = !microphoneMuted;
+    if (recorder.current) {
+      recorder.current.stream.getAudioTracks().forEach(track => { track.enabled = !nextMuted; });
+      setMicrophoneMuted(nextMuted); return;
+    }
     setMuteBusy(true); setError("");
     try { const result = await api<{ muted: boolean }>("/recording/mute", postJson({ muted: nextMuted })); setMicrophoneMuted(result.muted); }
     catch (err) { setError(err instanceof Error ? err.message : "Could not change microphone mute state."); }
@@ -148,12 +189,15 @@ function HostPage() {
   }
   async function uploadAudio(event: FormEvent) {
     event.preventDefault();
-    if (!audioFile || loading) return;
+    if (audioFile && !loading) await sendAudio(audioFile);
+  }
+  async function sendAudio(file: File) {
+    setAudioFile(file);
     setLoading(true); setError(""); setNotice(""); setJob(undefined); setJobId("");
     setUploadFailure(""); setUpload({ percent: null });
     if (window.matchMedia("(max-width: 760px)").matches) pipelineRef.current?.scrollIntoView({ block: "start" });
     const form = new FormData();
-    form.append("file", audioFile); form.append("title", title); form.append("meeting_date", date); form.append("stt_engine", stt); form.append("llm_provider", llm);
+    form.append("file", file); form.append("title", title); form.append("meeting_date", date); form.append("stt_engine", stt); form.append("llm_provider", llm);
     try {
       const result = await uploadWithProgress<{ job_id: string }>("/meetings/upload", form, percent => setUpload({ percent }));
       setJobId(result.job_id);
@@ -233,11 +277,11 @@ function HostPage() {
           </div>
           <div className={"record-card " + (recording ? "is-recording" : "")}>
             <div className="record-visual"><span className="record-pulse" /><AudioLines size={24} /></div>
-            <div className="record-copy"><strong>{recording ? "Recording in progress" : "Record live audio"}</strong><span>{recording ? microphoneMuted ? "Microphone muted; meeting audio continues to record." : "Microphone and meeting audio are being captured on this computer." : "The Windows recorder captures microphone and meeting audio together."}</span></div>
+            <div className="record-copy"><strong>{recording ? "Recording in progress" : "Record live audio"}</strong><span>{browserCapture ? (microphoneMuted && recording ? "Microphone muted." : "Capture audio from your browser microphone.") : recording ? microphoneMuted ? "Microphone muted; meeting audio continues to record." : "Microphone and meeting audio are being captured on this computer." : "The Windows recorder captures microphone and meeting audio together."}</span></div>
             
             {recording ? <div className="record-actions"><span className="recording-time"><Clock3 size={16} />{formatDuration(elapsedSeconds)}</span><button className={microphoneMuted ? "button mute-button muted" : "button mute-button"} onClick={toggleMicrophoneMute} disabled={muteBusy} aria-pressed={microphoneMuted} title={microphoneMuted ? "Unmute microphone" : "Mute microphone"}>{microphoneMuted ? <MicOff size={16} /> : <Mic size={16} />}{microphoneMuted ? "Unmute mic" : "Mute mic"}</button><button className="button stop-button" onClick={stopRecording}><span className="stop-square" /> Stop</button></div> : <button className="button primary" disabled={active} onClick={startRecording}><span className="record-dot" /> Start recording</button>}
           </div>
-          {recording && <div className={"mic-meter mic-meter-" + microphoneSignal} role="status" aria-live="polite"><span className="mic-meter-label"><Mic size={14} />Mic input</span><span className="mic-meter-track" role="meter" aria-label="Microphone input level" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(microphoneLevel * 1000) / 10}><i style={{ width: Math.min(100, microphoneLevel * 2000) + "%" }} /></span><small>{microphoneSignal === "muted" ? "Muted · excluded from recording" : microphoneSignal === "signal" ? "Audio detected" : microphoneSignal === "unavailable" ? "Mic level unavailable" : "Waiting for voice input"}</small></div>}
+          {recording && !browserCapture && <div className={"mic-meter mic-meter-" + microphoneSignal} role="status" aria-live="polite"><span className="mic-meter-label"><Mic size={14} />Mic input</span><span className="mic-meter-track" role="meter" aria-label="Microphone input level" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(microphoneLevel * 1000) / 10}><i style={{ width: Math.min(100, microphoneLevel * 2000) + "%" }} /></span><small>{microphoneSignal === "muted" ? "Muted · excluded from recording" : microphoneSignal === "signal" ? "Audio detected" : microphoneSignal === "unavailable" ? "Mic level unavailable" : "Waiting for voice input"}</small></div>}
           <div className="divider-label"><span /> OR PROCESS A RECORDING <span /></div>
           <form className="upload-row" onSubmit={uploadAudio}>
             <label className="file-picker"><Upload size={17} /><span>{audioFile?.name || "Choose an audio file"}</span><input ref={audioInput} type="file" disabled={active} accept=".wav,.mp3,.m4a,.ogg,.flac,.aac,.webm" onChange={e => setAudioFile(e.target.files?.[0])} /></label>

@@ -263,5 +263,21 @@
     "stage": "indexed",
     "chunks_indexed": 1195,
     "completed_at": "2026-12-12T10:31:15"
+  },
+  "test1_2026-12-12_13-46-12-594734": {
+    "department": "GenAI",
+    "title": "test1",
+    "meeting_date": "2026-12-12",
+    "stt_engine": "groq",
+    "llm_provider": "azure_openai",
+    "audio_path": "C:\\Meeting_Intelligence_React\\data\\audio\\GenAI\\test1_2026-12-12_13-46-12-594734.wav",
+    "capture_path": "C:\\Meeting_Intelligence_React\\data\\.runtime\\ae062d87-fcd7-4222-8ec0-8965a41f22d9.wav",
+    "raw_transcript_path": "C:\\Meeting_Intelligence_React\\data\\raw_transcripts\\GenAI\\test1_2026-12-12_13-46-12-594734_raw.txt",
+    "transcript_path": "C:\\Meeting_Intelligence_React\\data\\transcripts\\GenAI\\test1_2026-12-12_13-46-12-594734.txt",
+    "report_path": "C:\\Meeting_Intelligence_React\\data\\summaries\\GenAI\\test1_2026-12-12_13-46-12-594734_report.json",
+    "pipeline_status": "completed",
+    "stage": "indexed",
+    "chunks_indexed": 1,
+    "completed_at": "2026-12-12T13:46:13"
   }
 }

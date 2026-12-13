@@ -1,0 +1,8 @@
+============================================================
+MEETING DATE  : 2026-12-12 (December 12, 2026)
+MEETING TIME  : 13:46:12
+MEETING TITLE : test1
+AUDIO SOURCE  : test1_2026-12-12_13-46-12-594734.wav
+STT ENGINE    : Groq Free (whisper-large-v3) (0.47s)
+============================================================
+
