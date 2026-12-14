@@ -992,6 +992,7 @@ def _answer_chat(department: str, payload: ChatRequest):
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
     except Exception as exc:
+        traceback.print_exc()
         raise HTTPException(status_code=502, detail="Search or answer generation failed: " + str(exc)) from exc
     elapsed = round(time.perf_counter() - started, 2)
     sources = [{
