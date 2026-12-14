@@ -994,10 +994,7 @@ def _answer_chat(department: str, payload: ChatRequest):
     except Exception as exc:
         trace = traceback.format_exc()
         logging.error("Chat search or answer generation failed:\n%s", trace)
-        raise HTTPException(
-            status_code=502,
-            detail="Search or answer generation failed: " + str(exc) + "\n" + trace,
-        ) from exc
+        raise HTTPException(status_code=502, detail="Search or answer generation failed: " + str(exc)) from exc
     elapsed = round(time.perf_counter() - started, 2)
     sources = [{
         "source_type": item.get("source_type", "meeting_transcript"), "title": item.get("title", "Meeting"),
