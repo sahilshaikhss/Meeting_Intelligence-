@@ -80,7 +80,7 @@ function ChatPage() {
   const [sourceScope, setSourceScope] = useState("All Sources (Meetings + Docs)");
   const [answerStyle, setAnswerStyle] = useState("Balanced Executive");
   const [llmProviders, setLlmProviders] = useState<ChatFilters["llm_providers"]>([]);
-  const [llmProvider, setLlmProvider] = useState("groq");
+  const [llmProvider, setLlmProvider] = useState(import.meta.env.VITE_AZURE_CHAT_ONLY === "1" ? "azure_openai" : "groq");
   const [includeQuestions, setIncludeQuestions] = useState(true);
   const [includeSources, setIncludeSources] = useState(true);
 

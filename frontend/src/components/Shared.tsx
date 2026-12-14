@@ -65,7 +65,7 @@ export function Topbar({ user, onLogout, compact = false }: { user?: User; onLog
   return <header className="topbar">
     <Brand />
     <nav className="topnav" aria-label="Workspaces">
-      <NavLink to="/host" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}><AudioLines size={16} /><span>Host studio</span></NavLink>
+      {import.meta.env.VITE_AZURE_CHAT_ONLY !== "1" && <NavLink to="/host" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}><AudioLines size={16} /><span>Host studio</span></NavLink>}
       <NavLink to="/chat" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}><MessageSquareText size={16} /><span>Team chat</span></NavLink>
     </nav>
     {!compact && <div className="topbar-right">

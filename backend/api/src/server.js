@@ -13,6 +13,7 @@ const projectRoot = resolve(sourceDir, "../../..");
 if (existsSync(join(projectRoot, ".env"))) process.loadEnvFile?.(join(projectRoot, ".env"));
 const production = process.env.NODE_ENV === "production";
 const demoMode = process.env.MEETING_DEMO_MODE === "1";
+const chatOnly = process.env.MEETING_AZURE_CHAT_ONLY === "1";
 if (production && !process.env.SESSION_SECRET) throw new Error("Set SESSION_SECRET before starting the production API.");
 const app = express();
 const PORT = Number(process.env.API_PORT || 4000);
@@ -116,6 +117,7 @@ app.get("/api/config", (_req, res) => res.json({ demo: demoMode }));
 
 app.post("/api/auth/login", (req, res) => {
   const { role, password, name } = req.body || {};
+  if (chatOnly && role !== "employee") return sendError(res, 403, "Host access is unavailable.");
   const department = demoMode ? "Solutions" : req.body?.department;
   if (demoMode && role !== "employee") return sendError(res, 403, "Host access is unavailable in the demo.");
   if (!["host", "employee"].includes(role) || !departments.has(department)) {
@@ -321,7 +323,7 @@ app.post("/api/chat/sessions/:sessionId/turns", requireRole(["employee", "host"]
   res.json(await workerRequest(path, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ ...req.body, user_name: user.name })
+    body: JSON.stringify({ ...req.body, user_name: user.name, ...(chatOnly ? { llm_provider: "azure_openai" } : {}) })
   }));
 }));
 

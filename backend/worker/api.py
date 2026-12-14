@@ -844,6 +844,36 @@ async def transcribe_chat_voice(file: UploadFile = File(...)):
         raise HTTPException(status_code=400, detail="The recorded voice clip is empty.")
     if len(content) > 25 * 1024 * 1024:
         raise HTTPException(status_code=413, detail="Voice clips must be under 25 MB.")
+    if os.getenv("MEETING_AZURE_CHAT_ONLY") == "1":
+        from src.meeting.transcriber import _ensure_wav_for_loader, _load_channels_float32, _transcribe_channel_azure
+        import tempfile
+        key = (os.getenv("AZURE_SPEECH_KEY") or "").strip()
+        region = (os.getenv("AZURE_SPEECH_REGION") or "").strip()
+        if not key or not region:
+            raise HTTPException(status_code=503, detail="Azure Speech is not configured.")
+        def recognize():
+            with tempfile.TemporaryDirectory() as directory:
+                path = Path(directory) / "voice.webm"
+                path.write_bytes(content)
+                wav, converted = _ensure_wav_for_loader(str(path))
+                try:
+                    left, right, rate = _load_channels_float32(wav)
+                    samples = (left + right) / 2 if len(left) else right
+                    locales = [x.strip() for x in os.getenv("AZURE_SPEECH_LOCALES", "en-US").split(",") if x.strip()]
+                    rows = _transcribe_channel_azure(key, region, os.getenv("AZURE_SPEECH_ENDPOINT", ""), samples, rate, "user", locales=locales)
+                    return " ".join(row[3] for row in sorted(rows)).strip()
+                finally:
+                    if converted:
+                        Path(converted).unlink(missing_ok=True)
+        try:
+            text = await asyncio.to_thread(recognize)
+            if not text:
+                raise HTTPException(status_code=422, detail="No speech was recognized.")
+            return {"text": text}
+        except HTTPException:
+            raise
+        except Exception as exc:
+            raise HTTPException(status_code=502, detail="Azure Speech transcription failed: " + str(exc)) from exc
     api_key = (os.getenv("GROQ_API_KEY") or "").strip()
     if not api_key:
         raise HTTPException(status_code=503, detail="Voice transcription requires GROQ_API_KEY in the server .env file.")
@@ -871,7 +901,7 @@ def chat_filters(department: str):
     providers = []
     if os.getenv("AZURE_OPENAI_API_KEY") and os.getenv("AZURE_OPENAI_ENDPOINT") and os.getenv("AZURE_OPENAI_DEPLOYMENT"):
         providers.append({"value": "azure_openai", "label": "Azure OpenAI"})
-    if os.getenv("GROQ_API_KEY"):
+    if os.getenv("GROQ_API_KEY") and os.getenv("MEETING_AZURE_CHAT_ONLY") != "1":
         providers.append({"value": "groq", "label": "Groq"})
     return {"dates": dates, "source_scopes": ["All Sources (Meetings + Docs)", "Company & Dept Docs Only", "Meeting Reports Only", "Meeting Transcripts Only"], "answer_styles": ["Balanced Executive", "Ultra-Concise TL;DR", "Deep Technical & Citations"], "llm_providers": providers}
 @app.get("/chat/sessions")
@@ -951,7 +981,7 @@ def _answer_chat(department: str, payload: ChatRequest):
         }
         if payload.answer_style not in style_prompts:
             raise HTTPException(status_code=400, detail="Unknown answer style.")
-        if payload.llm_provider == "azure_openai":
+        if payload.llm_provider == "azure_openai" or os.getenv("MEETING_AZURE_CHAT_ONLY") == "1":
             answer = _answer_with_azure(payload.query, chunks, style_prompts[payload.answer_style])
         elif payload.llm_provider == "groq":
             answer = answer_meeting_query(payload.query, chunks, style_instruction=style_prompts[payload.answer_style])
